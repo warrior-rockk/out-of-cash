@@ -26,7 +26,7 @@ endif
 APP  				:= OUTCASH.EXE
 SRC_EXT				:= C
 #project folders
-SRC_DIR				:= ./
+SRC_DIR				:= ./src/
 BUILD_DIR			:= ./build/
 RESOURCES_DIR		:= ./
 STATIC_DIR			:= ./static/
