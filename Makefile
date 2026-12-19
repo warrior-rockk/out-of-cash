@@ -28,7 +28,7 @@ SRC_EXT				:= C
 #project folders
 SRC_DIR				:= ./src/
 BUILD_DIR			:= ./build/
-RESOURCES_DIR		:= ./
+RESOURCES_DIR		:= ./dat/
 STATIC_DIR			:= ./static/
 INCLUDES_DIR		:= ${OS_INC_DIR}
 LIBS_DIR			:= ${OS_LIB_DIR}
