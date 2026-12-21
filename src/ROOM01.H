@@ -50,7 +50,7 @@
 #define R01_NUM_ANIMATIONS  2
 #define R01_ANIM_PLAY_STEREO    r01d_objStereo01, r01d_objStereo03, 2, ANIM_LOOP
 
-#define R01_ANIM_ON_COMPUTER    r01d_objCompBoot5, r01d_objCompBoot5, 35, ANIM_ONCE
+#define R01_ANIM_ON_COMPUTER    r01d_objCompBoot5, r01d_objCompBoot5, 10, ANIM_ONCE
 #define R01_ANIM_BIOS_COMPUTER  r01d_objCompBoot1, r01d_objCompBoot4, 7, ANIM_ONCE
 #define R01_ANIM_W95_COMPUTER   r01d_objCompBoot6, r01d_objCompBoot6, 1, ANIM_LOOP
 #define R01_ANIM_ERROR_COMPUTER r01d_objCompBoot7, r01d_objCompBoot7, 1, ANIM_LOOP

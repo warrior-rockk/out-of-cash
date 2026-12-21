@@ -336,7 +336,7 @@ void r01_update_room_script()
                                 script_play_sound(sd_cassetteSong);
                             break;
                             case 5:
-                                script_wait(110);
+                                script_wait(36);
                             break;
                             case 6:
                                 play_player_animation(ANIM_PLY_SURPRISE);

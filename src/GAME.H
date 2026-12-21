@@ -9,7 +9,7 @@
 
 //Definitions
 #define MAJOR_VERSION   1
-#define MINOR_VERSION   4
+#define MINOR_VERSION   5
 
 //Screen
 #define RES_X  320
