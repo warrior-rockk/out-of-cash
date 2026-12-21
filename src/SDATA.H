@@ -1,6 +1,6 @@
 /* Allegro datafile object indexes, produced by grabber v4.2.1, MSVC */
 /* Datafile: d:\Instalables\Proyectos\Programacion DOS\proyectos\out-of-cash\dat\SDATA.DAT */
-/* Date: Mon Dec 21 17:24:19 2026 */
+/* Date: Mon Dec 21 19:28:49 2026 */
 /* Do not hand edit! */
 
 #define sd_approved                      0        /* SAMP */
