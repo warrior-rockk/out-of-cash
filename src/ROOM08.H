@@ -12,12 +12,13 @@
 #include "anim.h"
 //includ0e room datafile header data
 #include "R08DATA.H"
+#include "MDATA.H"
 
 //define room properties
 #define R08_START_POS_X         245
 #define R08_START_POS_Y         100
 #define R08_ROOM_NUM_OBJS       3
-#define R08_MUSIC_ID            9
+#define R08_MUSIC_ID            md_chunky
 #define R08_FADE                false
 #define R08_LIGHTS_OFF          false
 

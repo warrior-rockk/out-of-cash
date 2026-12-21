@@ -12,12 +12,13 @@
 #include "anim.h"
 //include room datafile header data
 #include "R11DATA.H"
+#include "MDATA.H"
 
 //define room properties
 #define R11_START_POS_X         76
 #define R11_START_POS_Y         99
 #define R11_ROOM_NUM_OBJS       3
-#define R11_MUSIC_ID            10
+#define R11_MUSIC_ID            md_city
 #define R11_FADE                false
 #define R11_LIGHTS_OFF          false
 

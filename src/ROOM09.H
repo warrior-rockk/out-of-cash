@@ -12,14 +12,15 @@
 #include "anim.h"
 //include room datafile header data
 #include "R09DATA.H"
+#include "MDATA.H"
 
 //define room properties
 #define R09_START_POS_X         230
 #define R09_START_POS_Y         109
 #define R09_ROOM_NUM_OBJS       7
-#define R09_MUSIC_ID            7
+#define R09_MUSIC_ID            md_foxtrot2
 #define R09_FADE                false
-#define R09_LIGHTS_OFF                false
+#define R09_LIGHTS_OFF          false
 
 //define room data (compose room properties and function pointers)
 #define R09_DATA R09_START_POS_X, R09_START_POS_Y, R09_ROOM_NUM_OBJS, R09_MUSIC_ID, R09_FADE , R09_LIGHTS_OFF , &r09_room_init, &r09_room_update, &r09_get_hotspot_name, &r09_get_default_hotspot_verb, &r09_get_object_info

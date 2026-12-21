@@ -12,12 +12,13 @@
 #include "anim.h"
 //include room datafile header data
 #include "R06DATA.H"
+#include "MDATA.H"
 
 //define room properties
 #define R06_START_POS_X         57
 #define R06_START_POS_Y         103
 #define R06_ROOM_NUM_OBJS       10
-#define R06_MUSIC_ID            3
+#define R06_MUSIC_ID            md_jazz
 #define R06_FADE                true
 #define R06_LIGHTS_OFF          false
 
