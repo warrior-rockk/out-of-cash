@@ -3,4 +3,5 @@
 .DS_Store
 *.reapeaks
 !static/CWSDPMI.EXE
+!INSTALL.EXE
 build/
