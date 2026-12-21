@@ -2,60 +2,80 @@ OUT OF CASH
 (Sin Blanca)
 ------------
 
-Tu grupo de rock favorito viene a la ciudad, pero no tienes el dinero suficiente para comprarte la entrada. 
-Necesitarás conseguir el dinero, pero que las notas del instituto no te hayan ido muy bien no será de gran ayuda para conseguir tu objetivo.
+Tu grupo de rock favorito viene a la ciudad, pero no tienes el dinero 
+suficiente para comprarte la entrada. 
+Necesitar s conseguir el dinero, pero que las notas del instituto no te 
+hayan ido muy bien no ser  de gran ayuda para conseguir tu objetivo.
 
-Cuando el trabajo duro e "hincar los codos" ya están descartados de tu plan, solo queda utilizar el engaño, la picardía y la "jeta" para poder alcanzar tu sueño.
+Cuando el trabajo duro e "hincar los codos" ya est n descartados de tu plan, 
+solo queda utilizar el enga¤o, la picard¡a y la "jeta" para poder alcanzar
+tu sue¤o.
 
-¿Serás capaz de conseguirlo?
+¨Ser s capaz de conseguirlo?
 
-Out of Cash (Sin Blanca) es una aventura gráfica "point and click" en tono de comedia ambientada en el instituto de EGB-BUP-COU de los años 90 y repleta de referencias culturales de la época.
+Out of Cash (Sin Blanca) es una aventura gr fica "point and click" en tono 
+de comedia ambientada en el instituto de EGB-BUP-COU de los a¤os 90 y repleta
+de referencias culturales de la ‚poca.
 
-COMO JUGAR
+C¢MO JUGAR
 ----------
 
 Movimiento del raton: 	
 
-	-Con el puntero del raton puedes seleccionar un verbo a realizar en la zona inferior de seleccion de verbos y aplicar esa acción sobre un objeto en la zona principal de juego.
+	-Con el puntero del raton puedes seleccionar un verbo a realizar en la 
+	zona inferior de seleccion de verbos y aplicar esa acci¢n sobre un objeto 
+	en la zona principal de juego.
 	
-	-Al pasar el ratón sobre los objetos de la escena, podrás ver una descripción del objeto y haciendo click realizar la acción sobre éste.
+	-Al pasar el rat¢n sobre los objetos de la escena, podr s ver una 
+	descripci¢n del objeto y haciendo click realizar la acci¢n sobre ‚ste.
 
 Click izquierdo:
 
-	-En la zona principal de juego: realiza el verbo seleccionado sobre el objeto apuntado o mientras un personaje está hablando, permite saltar la frase si ya se ha leído
+	-En la zona principal de juego: realiza el verbo seleccionado sobre el 
+	objeto apuntado o mientras un personaje est  hablando, permite saltar la 
+	frase si ya se ha le¡do
 	
-	-En la seleccion de líneas de diálogo: selecciona una linea de diálogo
+	-En la seleccion de l¡neas de di logo: selecciona una linea de di logo
 	
 	-En la zona de verbos: selecciona el verbo apuntado
 	
-	-En las flechas del inventario: sube y baja por las páginas del inventario
+	-En las flechas del inventario: sube y baja por las p ginas del inventario
 	
-	-Sobre el inventario: realiza el verbo seleccionado en el objeto del inventario apuntado
+	-Sobre el inventario: realiza el verbo seleccionado en el objeto del 
+	inventario apuntado
 	
 Click derecho:
 
-	-En la zona principal del juego: Ejecuta el verbo por defecto del objeto apuntado o si no hay objeto apuntado, deselecciona el verbo actual y selecciona por defecto el verbo de IR
+	-En la zona principal del juego: Ejecuta el verbo por defecto del objeto 
+	apuntado o si no hay objeto apuntado, deselecciona el verbo actual y 
+	selecciona por defecto el verbo de IR
 	
-	-En la zona de verbos: deselecciona el verbo y selecciona por defecto el verbo de IR
+	-En la zona de verbos: deselecciona el verbo y selecciona por defecto el 
+	verbo de IR
 	
-	-En las flechas de inventario: mueve a la primera o última página del inventario respectivamente
+	-En las flechas de inventario: mueve a la primera o £ltima p gina del 
+	inventario respectivamente
 	
-	-Sobre el inventario: ejecuta el verbo por defecto del objeto de inventario apuntado
+	-Sobre el inventario: ejecuta el verbo por defecto del objeto de 
+	inventario apuntado
 	
 Doble click:
 	
-	-En la zona principal del juego: con el verbo seleccionado de IR, se mueve a mayor velocidad
+	-En la zona principal del juego: con el verbo seleccionado de IR, se mueve
+	 a mayor velocidad
 	
 Tecla ESC durante la partida:
 	
-	-Muestra el menú del juego para guardar/salvar partida, configurar las opciones, reiniciar partida o salir del juego
+	-Muestra el men£ del juego para guardar/salvar partida, configurar las 
+	opciones, reiniciar partida o salir del juego
 
 Tecla ESPACIO durante la partida:
 	
 	-Pausa el juego
 
 Teclas acceso directo a los verbos:
-	-Durante el juego, puedes pulsar las siguientes teclas para seleccionar los verbos sin tener que bajar a la zona de seleccion de verbos:
+	-Durante el juego, puedes pulsar las siguientes teclas para seleccionar
+	 los verbos sin tener que bajar a la zona de seleccion de verbos:
 
 	-Tecla Q: Selecciona IR
 	-Tecla W: Selecciona MIRAR
@@ -66,3 +86,25 @@ Teclas acceso directo a los verbos:
 	-Tecla Z: Selecciona MOVER
 	-Tecla X: Selecciona DAR
 	-Tecla C: Selecciona HABLAR
+
+------------------------------------------------------------------------------
+
+
+                    .::::::::::::::
+ ::::::::::::::::   :::::::::::::::
+ ::::::::::::::::   ::::..         
+.::                .:::: ::::      
+.::                ::::  ::::      
+ ::                ::::  ::::      
+.::  .::::        :::::  ::::      
+:::   :::::       ::::   ::::      
+:::   :::::   :: :::::   ::::      
+:::    :::::::::::::::   ::::      
+:::    .::::::::::::::   ::::      
+:::     :::::::::::::    ::::      
+:::     :::::::::::::    ::::      
+:::      :::::  :::::    ::::      
+:::                      ::::      
+:::::::::::::::::::::::::::::      
+.:::::::::::::::::::::::::::       
+Warcom soft. 2025
