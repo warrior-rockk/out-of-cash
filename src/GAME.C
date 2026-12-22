@@ -1750,7 +1750,10 @@ DATAFILE* room_load_datafile(uint8_t roomNumber)
 
     //check datafile
     if (!df)
+    {
         abort_on_error("Archivo %s invalido o inexistente", filename);
+        return NULL;
+    }
     else
         return df;
 }

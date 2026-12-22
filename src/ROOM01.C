@@ -185,8 +185,8 @@ tObject* r01_get_object_info(uint8_t numObject)
 void r01_room_init()
 {
     //rewind computer animation
-    r01_animations[R01_COMPUTER_OBJ_ID].frameTime = 0;
-    r01_animations[R01_COMPUTER_OBJ_ID].frame = r01d_objCompBoot1;
+    r01_animations[r01_object[R01_COMPUTER_OBJ_ID].animationId].frameTime = 0;
+    r01_animations[r01_object[R01_COMPUTER_OBJ_ID].animationId].frame = r01d_objCompBoot1;
     
     if (!is_game_flag(GAME_START_FLAG))
         start_script(R01_GAME_START_SCRIPT);

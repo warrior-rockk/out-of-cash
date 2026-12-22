@@ -646,7 +646,7 @@ void start_script(uint16_t scriptNumber)
     //the custom scripts start always > 255 to avoid palette index collisions
     ASSERT(scriptNumber > 255);
     roomScript.object = scriptNumber;
-    roomScript.type == ROOM_SCRIPT_TYPE;
+    roomScript.type = ROOM_SCRIPT_TYPE;
     roomScript.active = true;
     roomScript.scriptAssigned = true;
     roomScript.step = 0;
