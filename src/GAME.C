@@ -39,7 +39,7 @@ static char *verb_text(int verb)
 int main(int argc, char *argv[])
 {
     //language: ES by default, "OUTCASH EN" for English
-    lang_set((argc > 1 && (argv[1][0] == 'e' || argv[1][0] == 'E') && (argv[1][1] == 'n' || argv[1][1] == 'N')) ? LANG_EN : LANG_ES);
+    //lang_set((argc > 1 && (argv[1][0] == 'e' || argv[1][0] == 'E') && (argv[1][1] == 'n' || argv[1][1] == 'N')) ? LANG_EN : LANG_ES);
 
     //initialization
     main_init();
@@ -125,9 +125,9 @@ int main(int argc, char *argv[])
                 cursor_update();
                 game_update();
 
-                //change language on title screen: E = english, S = spanish
-                if (key[KEY_E]) lang_set(LANG_EN);
-                if (key[KEY_S]) lang_set(LANG_ES);
+                //TODO: change language on title screen: E = english, S = spanish
+                if (key[KEY_S]) lang_set(LANG_ES, (char *)gameDataFile[gd_langES].dat);
+                if (key[KEY_E]) lang_set(LANG_EN, (char *)gameDataFile[gd_langEN].dat);
 
                 //draw game title
                 draw_sprite(buffer, (BITMAP *)gameDataFile[gd_title].dat, (C_X) - (((BITMAP *)gameDataFile[gd_title].dat)->w>>1), (GAME_TITLE_POS_Y) - (((BITMAP *)gameDataFile[gd_title].dat)->h>>1));
@@ -289,6 +289,9 @@ void main_init()
     //init game tick
     tick_init();
 
+    //set default lang (ES)
+    lang_set(LANG_ES, (char *)gameDataFile[gd_langES].dat);
+
     //init debug
     #ifdef DEBUGMODE
         //debug.showDebugInfo = true;
@@ -357,7 +360,7 @@ void game_load_resources()
         abort_on_error(txt(GAME_ERR_ARCHIVO_GDATA_DAT_INVALIDO));
 
     printf("\rLoading game resources..");
-    
+
     //loads player data file
     playerDataFile = load_datafile("PDATA.DAT");
     if (!playerDataFile)

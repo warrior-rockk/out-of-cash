@@ -54,7 +54,7 @@ static char *read_file(const char *path)
     return data;
 }
 
-int lang_set(int lang)
+int lang_set_disk(int lang)
 {
     char *data, *line, *next;
     int i;
@@ -68,6 +68,39 @@ int lang_set(int lang)
         return 0;
     }
 
+    free(langData);
+    langData = data;
+
+    line = data;
+    for (i = 0; i < TEXT_COUNT; i++)
+    {
+        next = line + strcspn(line, "\r\n");
+        if (*next == '\r') *next++ = '\0';
+        if (*next == '\n') *next++ = '\0';
+        unescape(line);
+        textTable[i] = line;
+        line = next;
+    }
+
+    currentLang = lang;
+    return 1;
+}
+
+int lang_set(int lang, char *langBuffer)
+{
+    char *data, *line, *next;
+    int i;
+
+    if (lang == currentLang) return 1;
+
+    data = langBuffer;
+    if (!data)
+    {
+        if (currentLang < 0) exit(EXIT_FAILURE);
+        return 0;
+    }
+
+    //if (langData)
     free(langData);
     langData = data;
 
