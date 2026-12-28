@@ -11,6 +11,7 @@
 #include <stdint.h>
 #include "engine.h"
 #include "room00.h"
+#include "lang.h"
 
 //Funtion to return the name of hotspot by color code
 void r00_get_hotspot_name(uint8_t colorCode, char *s)
@@ -19,19 +20,19 @@ void r00_get_hotspot_name(uint8_t colorCode, char *s)
     switch(colorCode)
     {
         case r00_door:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R00_STR_PUERTA));
             break;
         case r00_sign:
-                strcpy(s, "Cartel");
+                strcpy(s, txt(R00_STR_CARTEL));
             break;
         case r00_stationery:
-                strcpy(s, "Papeler¡a");
+                strcpy(s, txt(R00_STR_PAPELERIA));
             break;
         case r00_school:
-                strcpy(s, "Instituto");
+                strcpy(s, txt(R00_STR_INSTITUTO));
             break;
         case r00_shop:
-                strcpy(s, "Tienda");
+                strcpy(s, txt(R00_STR_TIENDA));
             break;
         default:
             strcpy(s, "");
@@ -130,7 +131,7 @@ void r00_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la puerta de entrada a mi casa");
+                                script_say(txt(R00_SAY_ES_LA_PUERTA_DE));
                                 break;
                             default:
                                 end_script();
@@ -164,20 +165,20 @@ void r00_update_room_script()
                             break;
                             case 1:
                                 change_player_dir(DIR_BACK);
-                                script_say("Zurraspa Producciones presenta:");
+                                script_say(txt(R00_SAY_ZURRASPA_PRODUCCIONES_PRESEN));
                             break;
                             case 2:
-                                script_say("\"Reincidientes\" en concierto");
+                                script_say(txt(R00_SAY_REINCIDIENTES_EN_CONCIERTO));
                                 break;
                             case 3:
-                                script_say("Presentando su £ltimo disco en directo");
+                                script_say(txt(R00_SAY_PRESENTANDO_SU_ULTIMO_DISCO));
                                 break;
                             case 4:
-                                script_say("Precio de la entrada: 5000 pesetas");
+                                script_say(txt(R00_SAY_PRECIO_DE_LA_ENTRADA));
                                 break;    
                             case 5:
                                 change_player_dir(DIR_RIGHT);
-                                script_say("Tengo que conseguir el dinero como sea");
+                                script_say(txt(R00_SAY_TENGO_QUE_CONSEGUIR_EL));
                                 break;
                             default:
                                 end_script();
@@ -194,7 +195,7 @@ void r00_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Por all¡ se va a la papeler¡a");
+                                script_say(txt(R00_SAY_POR_ALLI_SE_VA));
                                 break;
                             default:
                                 end_script();
@@ -226,7 +227,7 @@ void r00_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Por ah¡ se va hacia mi instituto");
+                                script_say(txt(R00_SAY_POR_AHI_SE_VA));
                                 break;
                             default:
                                 end_script();
@@ -258,10 +259,10 @@ void r00_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Mi tienda de ordenadores de confianza");
+                                script_say(txt(R00_SAY_MI_TIENDA_DE_ORDENADORES));
                                 break;
                             case 1:
-                                script_say("Aqui me compr‚ mi Pentium 100 por un buen precio");
+                                script_say(txt(R00_SAY_AQUI_ME_COMPRE_MI));
                             default:
                                 end_script();
                                 break;
@@ -272,10 +273,10 @@ void r00_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Nah, ya me gast‚ todo mi dinero en el Pentium");
+                                script_say(txt(R00_SAY_NAH_YA_ME_GASTE));
                                 break;
                             case 1:
-                                script_say("Adem s todo el que consiga lo necesito para ir al concierto");
+                                script_say(txt(R00_SAY_ADEMAS_TODO_EL_QUE));
                             default:
                                 end_script();
                                 break;
@@ -301,45 +302,45 @@ void r00_update_room_script()
                         script_wait(10);
                     break;
                     case 4:
-                        script_say("¨He le¡do bien?");
+                        script_say(txt(R00_SAY_HE_LEIDO_BIEN));
                     break;
                     case 5:
                         script_move_player(80, 120);
                     break;
                     case 6:
                         change_player_dir(DIR_BACK);
-                        script_say("­Concierto de \"Reincidientes\"!");
+                        script_say(txt(R00_SAY_CONCIERTO_DE_REINCIDIENTES));
                     break;
                     case 7:
-                        script_say("­Mola!");
+                        script_say(txt(R00_SAY_MOLA));
                     break;
                     case 8:
-                        script_say("Presentando nuevo disco");
+                        script_say(txt(R00_SAY_PRESENTANDO_NUEVO_DISCO));
                     break;
                     case 9:
-                        script_say("­­Mola!!");
+                        script_say(txt(R00_SAY_MOLA_2));
                     break;
                     case 10:
-                        script_say("5000 pelas la entrada");
+                        script_say(txt(R00_SAY_5000_PELAS_LA_ENTRADA));
                     break;
                     case 11:
                         change_player_dir(DIR_RIGHT);
-                        script_say("­No mola!");
+                        script_say(txt(R00_SAY_NO_MOLA));
                     break;
                     case 12:
-                        script_say("¨5000 pelas la entrada? Yo no tengo tanto dinero");
+                        script_say(txt(R00_SAY_5000_PELAS_LA_ENTRADA_2));
                     break;
                     case 13:
                         script_wait(2);
                     break;
                     case 14:
-                        script_say("Bueno, ni tanto ni tan poco... ­Estoy sin blanca!");
+                        script_say(txt(R00_SAY_BUENO_NI_TANTO_NI));
                     break;
                     case 15:
-                        script_say("Pero he de ir a ese concierto a toda costa");
+                        script_say(txt(R00_SAY_PERO_HE_DE_IR));
                     break;
                     case 16:
-                        script_say("­Tengo que conseguir el dinero como sea!");
+                        script_say(txt(R00_SAY_TENGO_QUE_CONSEGUIR_EL_2));
                     break;
                     default:
                         clear_game_flag(INTRO_FLAG);

@@ -7,6 +7,7 @@
 #include "game.h"
 #include "inv.h"
 #include "player.h"
+#include "lang.h"
 
 //initialize roomScript struct
 void init_room_script()
@@ -408,22 +409,22 @@ void default_verb_action(enum verbs roomVerb)
             switch (rndNumber)
             {
                 case 0:
-                    say("Nada destacable");
+                    say(txt(ENGINE_SAY_NADA_DESTACABLE));
                 break;
                 case 1:
-                    say("No veo nada");
+                    say(txt(ENGINE_SAY_NO_VEO_NADA));
                 break;
                 case 2:
-                    say("Nada de especial");
+                    say(txt(ENGINE_SAY_NADA_DE_ESPECIAL));
                 break;
                 case 3:
-                    say("Nada interesante");
+                    say(txt(ENGINE_SAY_NADA_INTERESANTE));
                 break;
                 case 4:
-                    say("Sin inter‚s");
+                    say(txt(ENGINE_SAY_SIN_INTERES));
                 break;
                 default:
-                    say("No hay nada que ver");
+                    say(txt(ENGINE_SAY_NO_HAY_NADA_QUE));
                     break;
             }
             break;
@@ -431,22 +432,22 @@ void default_verb_action(enum verbs roomVerb)
             switch (rndNumber)
             {
                 case 0:
-                    say("No lo necesito");
+                    say(txt(ENGINE_SAY_NO_LO_NECESITO));
                     break;
                 case 1:
-                    say("Est  bien donde est ");
+                    say(txt(ENGINE_SAY_ESTA_BIEN_DONDE_ESTA));
                     break;
                 case 2:
-                    say("Tampoco voy a llenar el inventario de trastos in£tiles");
+                    say(txt(ENGINE_SAY_TAMPOCO_VOY_A_LLENAR));
                     break;
                 case 3:
-                    say("No quiero llev rmelo");
+                    say(txt(ENGINE_SAY_NO_QUIERO_LLEVARMELO));
                     break;
                 case 4:
-                    say("Mejor que no");
+                    say(txt(ENGINE_SAY_MEJOR_QUE_NO));
                     break;
                 default:
-                    say("No quiero acumular trastos");
+                    say(txt(ENGINE_SAY_NO_QUIERO_ACUMULAR_TRASTOS));
                     break;
             }
             break;
@@ -454,16 +455,16 @@ void default_verb_action(enum verbs roomVerb)
             switch (rndNumber)
             {
                 case 0:
-                    say("Est  bien como est ");
+                    say(txt(ENGINE_SAY_ESTA_BIEN_COMO_ESTA));
                     break;
                 case 1:
-                    say("No es para abrir");
+                    say(txt(ENGINE_SAY_NO_ES_PARA_ABRIR));
                     break;
                 case 2:
-                    say("No es necesario abrirlo");
+                    say(txt(ENGINE_SAY_NO_ES_NECESARIO_ABRIRLO));
                     break;
                 default:
-                    say("No hace falta abrirlo");
+                    say(txt(ENGINE_SAY_NO_HACE_FALTA_ABRIRLO));
                     break;
             }
             break;
@@ -471,16 +472,16 @@ void default_verb_action(enum verbs roomVerb)
             switch (rndNumber)
             {
                 case 0:
-                    say("Est  bien como est ");
+                    say(txt(ENGINE_SAY_ESTA_BIEN_COMO_ESTA));
                     break;
                 case 1:
-                    say("No es para cerrar");
+                    say(txt(ENGINE_SAY_NO_ES_PARA_CERRAR));
                     break;
                 case 2:
-                    say("No es necesario cerrarlo");
+                    say(txt(ENGINE_SAY_NO_ES_NECESARIO_CERRARLO));
                 break;
                 default:
-                    say("No hace falta cerrarlo");
+                    say(txt(ENGINE_SAY_NO_HACE_FALTA_CERRARLO));
                     break;
             }
             break;
@@ -488,16 +489,16 @@ void default_verb_action(enum verbs roomVerb)
             switch (rndNumber)
             {
                 case 0:
-                    say("No parece que funcione");
+                    say(txt(ENGINE_SAY_NO_PARECE_QUE_FUNCIONE));
                     break;
                 case 1:
-                    say("No va bien juntas");
+                    say(txt(ENGINE_SAY_NO_VA_BIEN_JUNTAS));
                     break;
                 case 2:
-                    say("No hace nada");
+                    say(txt(ENGINE_SAY_NO_HACE_NADA));
                 break;
                 default:
-                    say("Esas cosas no combinan");
+                    say(txt(ENGINE_SAY_ESAS_COSAS_NO_COMBINAN));
                     break;
             }
             break;
@@ -505,13 +506,13 @@ void default_verb_action(enum verbs roomVerb)
             switch (rndNumber)
             {
                 case 0:
-                    say("Prefiero qued rmelo");
+                    say(txt(ENGINE_SAY_PREFIERO_QUEDARMELO));
                     break;
                 case 1:
-                    say("Mejor me lo guardo");
+                    say(txt(ENGINE_SAY_MEJOR_ME_LO_GUARDO));
                     break;
                 default:
-                    say("No lo quiere");
+                    say(txt(ENGINE_SAY_NO_LO_QUIERE));
                     break;
             }
             break;
@@ -519,25 +520,25 @@ void default_verb_action(enum verbs roomVerb)
             switch (rndNumber)
             {
                 case 0:
-                    say("No s‚ si quiere hablar");
+                    say(txt(ENGINE_SAY_NO_SE_SI_QUIERE));
                     break;
                 case 1:
-                    say("Mejor estar callado");
+                    say(txt(ENGINE_SAY_MEJOR_ESTAR_CALLADO));
                     break;
                 case 2:
-                    say("Creo que eso no habla");
+                    say(txt(ENGINE_SAY_CREO_QUE_ESO_NO));
                     break;
                 case 3:
-                    say("Me he quedado sin palabras");
+                    say(txt(ENGINE_SAY_ME_HE_QUEDADO_SIN));
                     break;
                 case 4:
-                    say("No creo que conteste");
+                    say(txt(ENGINE_SAY_NO_CREO_QUE_CONTESTE));
                     break;
                 case 5:
-                    say("Las cosas no hablan");
+                    say(txt(ENGINE_SAY_LAS_COSAS_NO_HABLAN));
                     break;
                 default:
-                    say("No tengo nada que decirle");
+                    say(txt(ENGINE_SAY_NO_TENGO_NADA_QUE));
                     break;
             }
             break;
@@ -545,25 +546,25 @@ void default_verb_action(enum verbs roomVerb)
             switch (rndNumber)
             {
                 case 0:
-                    say("No necesito moverlo");
+                    say(txt(ENGINE_SAY_NO_NECESITO_MOVERLO));
                     break;
                 case 1:
-                    say("Est  bien as¡");
+                    say(txt(ENGINE_SAY_ESTA_BIEN_ASI));
                     break;
                 case 2:
-                    say("No me apetece moverlo");
+                    say(txt(ENGINE_SAY_NO_ME_APETECE_MOVERLO));
                     break;
                 case 3:
-                    say("No hace falta mover");
+                    say(txt(ENGINE_SAY_NO_HACE_FALTA_MOVER));
                     break;
                 case 4:
-                    say("Est  mejor quieto");
+                    say(txt(ENGINE_SAY_ESTA_MEJOR_QUIETO));
                     break;
                 case 5:
-                    say("No");
+                    say(txt(ENGINE_SAY_NO));
                     break;    
                 default:
-                    say("No creo que se mueva");
+                    say(txt(ENGINE_SAY_NO_CREO_QUE_SE));
                     break;
             }
             break;
@@ -571,22 +572,22 @@ void default_verb_action(enum verbs roomVerb)
             switch (rndNumber)
             {
                 case 0:
-                    say("No es necesario");
+                    say(txt(ENGINE_SAY_NO_ES_NECESARIO));
                     break;
                 case 1:
-                    say("No tengo nada programado");
+                    say(txt(ENGINE_SAY_NO_TENGO_NADA_PROGRAMADO));
                     break;
                 case 2:
-                    say("Prefiero que no");
+                    say(txt(ENGINE_SAY_PREFIERO_QUE_NO));
                     break;
                 case 3:
-                    say("No s‚ que pretendes que suceda");
+                    say(txt(ENGINE_SAY_NO_SE_QUE_PRETENDES));
                     break;
                 case 4:
-                    say("Creo que eso no funciona");
+                    say(txt(ENGINE_SAY_CREO_QUE_ESO_NO_2));
                     break;
                 default:
-                    say("Tampoco tengo que hacer todo lo que digas...");
+                    say(txt(ENGINE_SAY_TAMPOCO_TENGO_QUE_HACER));
                     break;
             }
             break;

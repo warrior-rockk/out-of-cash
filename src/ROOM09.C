@@ -11,6 +11,7 @@
 #include <stdint.h>
 #include "engine.h"
 #include "room09.h"
+#include "lang.h"
 
 //Funtion to return the name of hotspot by color code
 void r09_get_hotspot_name(uint8_t colorCode, char *s)
@@ -19,20 +20,20 @@ void r09_get_hotspot_name(uint8_t colorCode, char *s)
     switch(colorCode)
     {
         case r09_door:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R09_STR_PUERTA));
             break;
         case r09_bench:
-                strcpy(s, "Banco");
+                strcpy(s, txt(R09_STR_BANCO));
             break;
         case r09_shirt:
             if (!r09_object[R09_SHIRT_OBJ_ID].active)
             {
-                strcpy(s, "Taquilla");
+                strcpy(s, txt(R09_STR_TAQUILLA));
                 break;
             }
             else
             {
-                strcpy(s, "Camiseta");
+                strcpy(s, txt(R09_STR_CAMISETA));
                 break;
             }
         case r09_books:
@@ -40,18 +41,18 @@ void r09_get_hotspot_name(uint8_t colorCode, char *s)
                 strcpy(s, "");
             else
             {
-                strcpy(s, "Libros");
+                strcpy(s, txt(R09_STR_LIBROS));
                 break;
             }
         case r09_locker1:
-                strcpy(s, "Taquilla");
+                strcpy(s, txt(R09_STR_TAQUILLA));
             break;
         case r09_poster:
             if (!is_game_flag(LOCKER_2_OPEN_FLAG))
                 strcpy(s, "");
             else
             {
-                strcpy(s, "Poster");
+                strcpy(s, txt(R09_STR_POSTER));
                 break;
             }
         case r09_shoes:
@@ -59,7 +60,7 @@ void r09_get_hotspot_name(uint8_t colorCode, char *s)
                 strcpy(s, "");
             else
             {
-                strcpy(s, "Zapatillas");
+                strcpy(s, txt(R09_STR_ZAPATILLAS));
                 break;
             }
         case r09_bag:
@@ -67,21 +68,21 @@ void r09_get_hotspot_name(uint8_t colorCode, char *s)
                 strcpy(s, "");
             else
             {
-                strcpy(s, "Mochila");
+                strcpy(s, txt(R09_STR_MOCHILA));
                 break;
             }
         case r09_locker2:
-                strcpy(s, "Taquilla");
+                strcpy(s, txt(R09_STR_TAQUILLA));
             break;
         case r09_jeans:
             if (!r09_object[R09_JEANS_OBJ_ID].active)
             {
-                strcpy(s, "Taquilla");
+                strcpy(s, txt(R09_STR_TAQUILLA));
                 break;
             }
             else
             {
-                strcpy(s, "Pantalones");
+                strcpy(s, txt(R09_STR_PANTALONES));
                 break;
             }
         case r09_box:
@@ -89,14 +90,14 @@ void r09_get_hotspot_name(uint8_t colorCode, char *s)
                 strcpy(s, "");
             else
             {
-                strcpy(s, "Caja");
+                strcpy(s, txt(R09_STR_CAJA));
                 break;
             }
         case r09_locker3:
-                strcpy(s, "Taquilla");
+                strcpy(s, txt(R09_STR_TAQUILLA));
             break;
         case r09_locker4:
-                strcpy(s, "Taquilla");
+                strcpy(s, txt(R09_STR_TAQUILLA));
             break;
         default:
             strcpy(s, "");
@@ -254,7 +255,7 @@ void r09_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la puerta que da al pasillo del instituto");
+                                script_say(txt(R09_SAY_ES_LA_PUERTA_QUE));
                                 break;
                             default:
                                 end_script();
@@ -295,7 +296,7 @@ void r09_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un banco para sentarse y poder cambiarse");
+                                script_say(txt(R09_SAY_UN_BANCO_PARA_SENTARSE));
                                 break;
                             default:
                                 end_script();
@@ -307,7 +308,7 @@ void r09_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Me gusta estar de pie");
+                                script_say(txt(R09_SAY_ME_GUSTA_ESTAR_DE));
                                 break;
                             default:
                                 end_script();
@@ -326,7 +327,7 @@ void r09_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("Una camiseta roja muy parecida a la m¡a");
+                                    script_say(txt(R09_SAY_UNA_CAMISETA_ROJA_MUY));
                                     break;
                                 default:
                                     end_script();
@@ -360,7 +361,7 @@ void r09_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una taquilla com£n de instituto");
+                                script_say(txt(R09_SAY_UNA_TAQUILLA_COMUN_DE));
                                 break;
                             default:
                                 end_script();
@@ -376,7 +377,7 @@ void r09_update_room_script()
                                     script_move_player_to_target();
                                 else
                                 {
-                                    script_say("Ya est  abierta");
+                                    script_say(txt(R09_SAY_YA_ESTA_ABIERTA));
                                     end_script();
                                 }
                                 break;
@@ -402,7 +403,7 @@ void r09_update_room_script()
                                     script_move_player_to_target();
                                 else
                                 {
-                                    script_say("Ya est  cerrada");
+                                    script_say(txt(R09_SAY_YA_ESTA_CERRADA));
                                     end_script();
                                 }
                                 break;
@@ -428,7 +429,7 @@ void r09_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("Parecen libros de algunas asignaturas");
+                                    script_say(txt(R09_SAY_PARECEN_LIBROS_DE_ALGUNAS));
                                     break;
                                 default:
                                     end_script();
@@ -440,7 +441,7 @@ void r09_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("No tengo ning£n inter‚s en tener esos libros");
+                                    script_say(txt(R09_SAY_NO_TENGO_NINGUN_INTERES));
                                     break;
                                 default:
                                     end_script();
@@ -460,7 +461,7 @@ void r09_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("Un bonito poster de los Village People");
+                                    script_say(txt(R09_SAY_UN_BONITO_POSTER_DE));
                                     break;
                                 default:
                                     end_script();
@@ -480,7 +481,7 @@ void r09_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("Buaj...Estas zapatillas huelen fatal");
+                                    script_say(txt(R09_SAY_BUAJ_ESTAS_ZAPATILLAS_HUELEN));
                                     break;
                                 default:
                                     end_script();
@@ -500,7 +501,7 @@ void r09_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("La mochila de alg£n estudiante");
+                                    script_say(txt(R09_SAY_LA_MOCHILA_DE_ALGUN));
                                     break;
                                 default:
                                     end_script();
@@ -512,7 +513,7 @@ void r09_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("¨Por qui‚n me tomas? No soy un ladr¢n");
+                                    script_say(txt(R09_SAY_POR_QUIEN_ME_TOMAS));
                                     break;
                                 default:
                                     end_script();
@@ -530,7 +531,7 @@ void r09_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una taquilla est ndar de instituto");
+                                script_say(txt(R09_SAY_UNA_TAQUILLA_ESTANDAR_DE));
                                 break;
                             default:
                                 end_script();
@@ -546,7 +547,7 @@ void r09_update_room_script()
                                     script_move_player_to_target();
                                 else
                                 {
-                                    script_say("Ya est  abierta");
+                                    script_say(txt(R09_SAY_YA_ESTA_ABIERTA));
                                     end_script();
                                 }
                                 break;
@@ -572,7 +573,7 @@ void r09_update_room_script()
                                     script_move_player_to_target();
                                 else
                                 {
-                                    script_say("Ya est  cerrada");
+                                    script_say(txt(R09_SAY_YA_ESTA_CERRADA));
                                     end_script();
                                 }
                                 break;
@@ -598,10 +599,10 @@ void r09_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("Unos pantalones vaqueros perfectamente doblados");
+                                    script_say(txt(R09_SAY_UNOS_PANTALONES_VAQUEROS_PER));
                                     break;
                                 default:
-                                    script_say("Yo uso la misma marca");
+                                    script_say(txt(R09_SAY_YO_USO_LA_MISMA));
                                     end_script();
                                     break;
                             }
@@ -639,7 +640,7 @@ void r09_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("¨Quien guardar¡a una caja vac¡a en una taquilla?");
+                                    script_say(txt(R09_SAY_QUIEN_GUARDARIA_UNA_CAJA));
                                     break;
                                 default:
                                     end_script();
@@ -657,7 +658,7 @@ void r09_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una taquilla normal de instituto");
+                                script_say(txt(R09_SAY_UNA_TAQUILLA_NORMAL_DE));
                                 break;
                             default:
                                 end_script();
@@ -673,7 +674,7 @@ void r09_update_room_script()
                                     script_move_player_to_target();
                                 else
                                 {
-                                    script_say("Ya est  abierta");
+                                    script_say(txt(R09_SAY_YA_ESTA_ABIERTA));
                                     end_script();
                                 }
                                 break;
@@ -699,7 +700,7 @@ void r09_update_room_script()
                                     script_move_player_to_target();
                                 else
                                 {
-                                    script_say("Ya est  cerrada");
+                                    script_say(txt(R09_SAY_YA_ESTA_CERRADA));
                                     end_script();
                                 }
                                 break;
@@ -723,7 +724,7 @@ void r09_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una taquilla cl sica de instituto");
+                                script_say(txt(R09_SAY_UNA_TAQUILLA_CLASICA_DE));
                                 break;
                             default:
                                 end_script();
@@ -738,10 +739,10 @@ void r09_update_room_script()
                                 script_move_player_to_target();
                             break;
                             case 1:
-                                script_say("Esta bloqueada. No se puede abrir");
+                                script_say(txt(R09_SAY_ESTA_BLOQUEADA_NO_SE));
                             break;
                             default:
-                                script_say("Y tampoco tengo mucho inter‚s en abrirla");
+                                script_say(txt(R09_SAY_Y_TAMPOCO_TENGO_MUCHO));
                                 end_script();
                             break;
                         }
@@ -751,7 +752,7 @@ void r09_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Ya est  cerrada");
+                                script_say(txt(R09_SAY_YA_ESTA_CERRADA));
                                 break;
                             default:
                                 end_script();

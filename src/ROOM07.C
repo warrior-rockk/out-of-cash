@@ -11,6 +11,7 @@
 #include <stdint.h>
 #include "engine.h"
 #include "room07.h"
+#include "lang.h"
 
 //Funtion to return the name of hotspot by color code
 void r07_get_hotspot_name(uint8_t colorCode, char *s)
@@ -19,43 +20,43 @@ void r07_get_hotspot_name(uint8_t colorCode, char *s)
     switch(colorCode)
     {
         case r07_door:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R07_STR_PUERTA));
             break;
         case r07_blackBoard:
-                strcpy(s, "Pizarra");
+                strcpy(s, txt(R07_STR_PIZARRA));
             break;
         case r07_notes:
-                strcpy(s, "Apuntes");
+                strcpy(s, txt(R07_STR_APUNTES));
             break;
         case r07_brain:
             if (!is_game_flag(GOT_BRAIN_FLAG))
-                strcpy(s, "Cerebro");
+                strcpy(s, txt(R07_STR_CEREBRO));
             else
                 strcpy(s, "");
             break;
         case r07_washer1:
-                strcpy(s, "Pica");
+                strcpy(s, txt(R07_STR_PICA));
             break;
         case r07_testTube:
-                strcpy(s, "Probetas");
+                strcpy(s, txt(R07_STR_PROBETAS));
             break;
         case r07_sheets:
-                strcpy(s, "Hojas");
+                strcpy(s, txt(R07_STR_HOJAS));
             break;
         case r07_washer2:
-                strcpy(s, "Pica");
+                strcpy(s, txt(R07_STR_PICA));
             break;
         case r07_glass:
-                strcpy(s, "Vaso");
+                strcpy(s, txt(R07_STR_VASO));
             break;
         case r07_knife:
             if (!is_game_flag(GOT_KNIFE_FLAG))
-                strcpy(s, "Bistur¡");
+                strcpy(s, txt(R07_STR_BISTURI));
             else
                 strcpy(s, "");
             break;
         case r07_labMaterial:
-                strcpy(s, "Material laboratorio");
+                strcpy(s, txt(R07_STR_MATERIAL_LABORATORIO));
             break;
         default:
             strcpy(s, "");
@@ -170,7 +171,7 @@ void r07_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la puerta que da al pasillo del instituto");
+                                script_say(txt(R07_SAY_ES_LA_PUERTA_QUE));
                                 break;
                             default:
                                 end_script();
@@ -211,7 +212,7 @@ void r07_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Creo que en esa f¢rmula han olvidado que se llevan una");
+                                script_say(txt(R07_SAY_CREO_QUE_EN_ESA));
                                 break;
                             default:
                                 end_script();
@@ -228,10 +229,10 @@ void r07_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Apuntes sobre alguna clase de ciencias que no logro comprender");
+                                script_say(txt(R07_SAY_APUNTES_SOBRE_ALGUNA_CLASE));
                                 break;
                             default:
-                                script_say("Al menos la letra es bonita");
+                                script_say(txt(R07_SAY_AL_MENOS_LA_LETRA));
                                 end_script();
                                 break;
                         }
@@ -246,16 +247,16 @@ void r07_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un cerebro humano flotando en formol");
+                                script_say(txt(R07_SAY_UN_CEREBRO_HUMANO_FLOTANDO));
                                 break;
                             case 1:
-                                script_say("Triste analog¡a de la efeversencia del pensamiento");
+                                script_say(txt(R07_SAY_TRISTE_ANALOGIA_DE_LA));
                                 break;
                             case 2:
                                 script_wait(10);
                                 break;
                             default:
-                                script_say("Lo le¡ en una servilleta");
+                                script_say(txt(R07_SAY_LO_LEI_EN_UNA));
                                 end_script();
                                 break;
                         }
@@ -271,7 +272,7 @@ void r07_update_room_script()
                                 script_take_object(&r07_object[R07_BRAIN_OBJ_ID].active, GOT_BRAIN_FLAG, id_brain);
                                 break;
                             case 2:
-                                script_say("Buajj....");
+                                script_say(txt(R07_SAY_BUAJJ));
                                 break;
                             default:
                                 end_script();
@@ -288,7 +289,7 @@ void r07_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("A£n se puede oler el £ltimo experimento que vertieron al desague");
+                                script_say(txt(R07_SAY_AUN_SE_PUEDE_OLER));
                                 break;
                             default:
                                 end_script();
@@ -305,10 +306,10 @@ void r07_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Siempre he sentido fascinaci¢n por el material de laboratorio");
+                                script_say(txt(R07_SAY_SIEMPRE_HE_SENTIDO_FASCINACI));
                                 break;
                             default:
-                                script_say("Creo que viene de la frustaci¢n de que mis padres no me dejaran jugar con el Quimicefa");
+                                script_say(txt(R07_SAY_CREO_QUE_VIENE_DE));
                                 end_script();
                                 break;
                         }
@@ -323,7 +324,7 @@ void r07_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Hojas y hojas llenadas de garabatos que significaran algo para alguien");
+                                script_say(txt(R07_SAY_HOJAS_Y_HOJAS_LLENADAS));
                                 break;
                             default:
                                 end_script();
@@ -340,7 +341,7 @@ void r07_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Esta pica esta impoluta");
+                                script_say(txt(R07_SAY_ESTA_PICA_ESTA_IMPOLUTA));
                                 break;
                             default:
                                 end_script();
@@ -357,7 +358,7 @@ void r07_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una matraz de laboratorio para realizar mezclas");
+                                script_say(txt(R07_SAY_UNA_MATRAZ_DE_LABORATORIO));
                                 break;
                             default:
                                 end_script();
@@ -374,7 +375,7 @@ void r07_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Este bistur¡ est  muy afilado");
+                                script_say(txt(R07_SAY_ESTE_BISTURI_ESTA_MUY));
                                 break;
                             default:
                                 end_script();
@@ -406,7 +407,7 @@ void r07_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Material diverso de laboratorio sin ning£n inter‚s aparente");
+                                script_say(txt(R07_SAY_MATERIAL_DIVERSO_DE_LABORATO));
                                 break;
                             default:
                                 end_script();

@@ -10,6 +10,7 @@
 #include <stdint.h>
 #include "engine.h"
 #include "room10.h"
+#include "lang.h"
 
 //Funtion to return the name of hotspot by color code
 void r10_get_hotspot_name(uint8_t colorCode, char *s)
@@ -18,18 +19,18 @@ void r10_get_hotspot_name(uint8_t colorCode, char *s)
     switch(colorCode)
     {
         case r10_door:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R10_STR_PUERTA));
             break;
         case r10_switch:
-                strcpy(s, "Interruptor");
+                strcpy(s, txt(R10_STR_INTERRUPTOR));
             break;
         case r10_spiderWeb:
-                strcpy(s, "Telara¤a");
+                strcpy(s, txt(R10_STR_TELARANA));
             break;
         case r10_paintBucket:
             if (r10_object[R10_PAINTBUCKET_OBJ_ID].active)
             {
-                strcpy(s, "Cubo de pintura");
+                strcpy(s, txt(R10_STR_CUBO_DE_PINTURA));
                 break;
             }
             else
@@ -37,7 +38,7 @@ void r10_get_hotspot_name(uint8_t colorCode, char *s)
         case r10_broom:
             if (is_game_flag(MAINT_CLOSET_OPEN_FLAG))
             {
-                strcpy(s, "Escoba");
+                strcpy(s, txt(R10_STR_ESCOBA));
                 break;
             }
             else
@@ -45,13 +46,13 @@ void r10_get_hotspot_name(uint8_t colorCode, char *s)
         case r10_box:
             if (is_game_flag(MAINT_CLOSET_OPEN_FLAG))
             {
-                strcpy(s, "Caja");
+                strcpy(s, txt(R10_STR_CAJA));
                 break;
             }
             else
                 strcpy(s, "");
         case r10_closet:
-                strcpy(s, "Armario");
+                strcpy(s, txt(R10_STR_ARMARIO));
             break;
         default:
             strcpy(s, "");
@@ -164,7 +165,7 @@ void r10_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Por esa puerta se va al pasillo del instituto");
+                                script_say(txt(R10_SAY_POR_ESA_PUERTA_SE));
                                 break;
                             default:
                                 end_script();
@@ -195,7 +196,7 @@ void r10_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("¨Cual ser  la funci¢n de este interruptor?");
+                                script_say(txt(R10_SAY_CUAL_SERA_LA_FUNCION));
                                 break;
                             default:
                                 end_script();
@@ -235,7 +236,7 @@ void r10_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Quien dir¡a que pudiera haber ara¤as en este cuarto de mantenimiento tan aseado");
+                                script_say(txt(R10_SAY_QUIEN_DIRIA_QUE_PUDIERA));
                                 break;
                             default:
                                 end_script();
@@ -254,7 +255,7 @@ void r10_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("Un cubo de pintura negra");
+                                    script_say(txt(R10_SAY_UN_CUBO_DE_PINTURA));
                                     break;
                                 default:
                                     end_script();
@@ -288,7 +289,7 @@ void r10_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("No entiendo porque hay tantas cajas vac¡as en este juego...");
+                                    script_say(txt(R10_SAY_NO_ENTIENDO_PORQUE_HAY));
                                     break;
                                 default:
                                     end_script();
@@ -308,7 +309,7 @@ void r10_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("No me hagas mucho caso pero dir¡a que es una escoba");
+                                    script_say(txt(R10_SAY_NO_ME_HAGAS_MUCHO));
                                     break;
                                 default:
                                     end_script();
@@ -326,7 +327,7 @@ void r10_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Parece el armario donde el personal de mantenimiento guarda el material");
+                                script_say(txt(R10_SAY_PARECE_EL_ARMARIO_DONDE));
                                 break;
                             default:
                                 end_script();
@@ -340,7 +341,7 @@ void r10_update_room_script()
                                 begin_script();
                                 if (is_game_flag(MAINT_CLOSET_OPEN_FLAG))
                                 {
-                                    script_say("Ya est  abierto");
+                                    script_say(txt(R10_SAY_YA_ESTA_ABIERTO));
                                     end_script();
                                 }
                                 else                                
@@ -368,7 +369,7 @@ void r10_update_room_script()
                                 begin_script();
                                 if (!is_game_flag(MAINT_CLOSET_OPEN_FLAG))
                                 {
-                                    script_say("Ya est  cerrado");
+                                    script_say(txt(R10_SAY_YA_ESTA_CERRADO));
                                     end_script();
                                 }
                                 else                                

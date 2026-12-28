@@ -11,6 +11,7 @@
 #include <stdint.h>
 #include "engine.h"
 #include "room04.h"
+#include "lang.h"
 
 //Funtion to return the name of hotspot by color code
 void r04_get_hotspot_name(uint8_t colorCode, char *s)
@@ -19,42 +20,42 @@ void r04_get_hotspot_name(uint8_t colorCode, char *s)
     switch(colorCode)
     {
         case r04_corridor:
-                strcpy(s, "Pasillo");
+                strcpy(s, txt(R04_STR_PASILLO));
             break;
         case r04_fridge:
-                strcpy(s, "Nevera");
+                strcpy(s, txt(R04_STR_NEVERA));
             break;
         case r04_father:
-                strcpy(s, "Pap ");
+                strcpy(s, txt(R04_STR_PAPA));
             break;
         case r04_trash:
-                strcpy(s, "Papelera");
+                strcpy(s, txt(R04_STR_PAPELERA));
             break;
         case r04_paper:
-                strcpy(s, "Papel de cocina");
+                strcpy(s, txt(R04_STR_PAPEL_DE_COCINA));
             break;
         case r04_oven:
-                strcpy(s, "Horno");
+                strcpy(s, txt(R04_STR_HORNO));
             break;
         case r04_spatula:
-                strcpy(s, "Esp tula");
+                strcpy(s, txt(R04_STR_ESPATULA));
             break;
         case r04_clock:
                 if (!is_game_flag(GOT_CLOCK_FLAG))
-                    strcpy(s, "Reloj de cocina");
+                    strcpy(s, txt(R04_STR_RELOJ_DE_COCINA));
                 else
                     strcpy(s, "");
             break;
         case r04_oat:
                 if (is_game_flag(KITCHEN_CLOSET_OPEN_FLAG) && !is_game_flag(GOT_OAT_FLAG))
                 {
-                    strcpy(s, "Caja avena");
+                    strcpy(s, txt(R04_STR_CAJA_AVENA));
                     break;
                 }
                 else
                     strcpy(s, "");
         case r04_closet:
-            strcpy(s, "Armario");
+            strcpy(s, txt(R04_STR_ARMARIO));
             break;
         default:
             strcpy(s, "");
@@ -172,31 +173,31 @@ void r04_update_dialog_selection()
                         stop_dialog();
                     break;
                     case 1:
-                        dialog_add("¨Por qu‚ siempre estas leyendo el peri¢dico?", 1);
-                        dialog_add("¨Por qu‚ hay una habitaci¢n que nunca abrimos?", 1);
+                        dialog_add(txt(R04_DLG_POR_QUE_SIEMPRE_ESTAS), 1);
+                        dialog_add(txt(R04_DLG_POR_QUE_HAY_UNA), 1);
                         if (!is_game_flag(FATHER_SAY_MONEY_FLAG))
-                            dialog_add("Tengo que pedirte una cosa...", 2);
+                            dialog_add(txt(R04_DLG_TENGO_QUE_PEDIRTE_UNA), 2);
                         else if (!is_game_flag(MATH_APPROVED_FLAG) || !is_game_flag(HISTORY_APPROVED_FLAG) || !is_game_flag(PE_APPROVED_FLAG))
-                            dialog_add("¨Qu‚ ten¡a que hacer para que me des el dinero?", 4);
+                            dialog_add(txt(R04_DLG_QUE_TENIA_QUE_HACER), 4);
                         else
-                            dialog_add("­YA HE APROBADO TODO!", 0);
-                        dialog_add("Da igual...", 0);
+                            dialog_add(txt(R04_DLG_YA_HE_APROBADO_TODO), 0);
+                        dialog_add(txt(R04_DLG_DA_IGUAL), 0);
                     break;
                     case 2:
-                        dialog_add("Hay un concierto al que quiero ir...", 3);
-                        dialog_add("¨Me das pasta, viejo?", 2);
-                        dialog_add("En realidad no era nada...", 1);
+                        dialog_add(txt(R04_DLG_HAY_UN_CONCIERTO_AL), 3);
+                        dialog_add(txt(R04_DLG_ME_DAS_PASTA_VIEJO), 2);
+                        dialog_add(txt(R04_DLG_EN_REALIDAD_NO_ERA), 1);
                     break;
                     case 3:
-                        dialog_add("Vaaa, porfavor... Me hace mucha ilusi¢n", 4);
-                        dialog_add("¨De verdad no quieres ser el mejor padre?", 4);
-                        dialog_add("­­Vengaa!! ­Har‚ lo que sea!", 4);
+                        dialog_add(txt(R04_DLG_VAAA_PORFAVOR_ME_HACE), 4);
+                        dialog_add(txt(R04_DLG_DE_VERDAD_NO_QUIERES), 4);
+                        dialog_add(txt(R04_DLG_VENGAA_HARE_LO_QUE), 4);
                     break;
                     case 4:
-                        dialog_add("­Pero es que las Matem ticas son muy dif¡ciles!", 4);
-                        dialog_add("­Pero es que Historia es un rollo!", 4);
-                        dialog_add("¨Educaci¢n F¡sica? ¨Para qu‚ me sirve?", 4);
-                        dialog_add("Pues vaya rollo...", 1);
+                        dialog_add(txt(R04_DLG_PERO_ES_QUE_LAS), 4);
+                        dialog_add(txt(R04_DLG_PERO_ES_QUE_HISTORIA), 4);
+                        dialog_add(txt(R04_DLG_EDUCACION_FISICA_PARA_QUE), 4);
+                        dialog_add(txt(R04_DLG_PUES_VAYA_ROLLO), 1);
                     break;
                 }
             break;
@@ -221,7 +222,7 @@ void r04_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Por esa puerta se va al pasillo");
+                                script_say(txt(R04_SAY_POR_ESA_PUERTA_SE));
                                 break;
                             default:
                                 end_script();
@@ -251,7 +252,7 @@ void r04_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("La nevera de la cocina rellena de rica comida");
+                                script_say(txt(R04_SAY_LA_NEVERA_DE_LA));
                                 break;
                             default:
                                 end_script();
@@ -264,7 +265,7 @@ void r04_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No tengo hambre");
+                                script_say(txt(R04_SAY_NO_TENGO_HAMBRE));
                                 break;
                             default:
                                 end_script();
@@ -281,7 +282,7 @@ void r04_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Creo que tengo mas recuerdos de mi padre leyendo el peri¢dico que jugando conmigo");
+                                script_say(txt(R04_SAY_CREO_QUE_TENGO_MAS));
                                 break;
                             default:
                                 end_script();
@@ -295,7 +296,7 @@ void r04_update_room_script()
                                 begin_script();
                                 if (is_game_flag(GOT_MONEY_FLAG))
                                 {
-                                    script_say("Ya tengo el dinero. No necesito hablar nada con ‚l");
+                                    script_say(txt(R04_SAY_YA_TENGO_EL_DINERO));
                                     end_script();
                                 }
                                 else
@@ -303,7 +304,7 @@ void r04_update_room_script()
                                 break;
                             case 1:
                                 change_player_dir(DIR_RIGHT);
-                                script_say("Ejem... ¨Pap ?");
+                                script_say(txt(R04_SAY_EJEM_PAPA));
                             break;
                             default:
                                 script_start_dialog(1);                                
@@ -322,10 +323,10 @@ void r04_update_room_script()
                                         begin_script();
                                         set_game_flag(FATHER_TALKING_FLAG);
                                         if (is_game_flag(FATHER_SAY_MONEY_FLAG))
-                                            script_say_actor("Veamos...", &r04_dialogActor);
+                                            script_say_actor(txt(R04_ACT_VEAMOS), &r04_dialogActor);
                                         else
                                         {
-                                            script_say("Uf... Mejor deber¡a hablar con mi padre primero antes de ense¤arle las notas");
+                                            script_say(txt(R04_SAY_UF_MEJOR_DEBERIA_HABLAR));
                                             end_script();
                                         }
                                     break;
@@ -338,11 +339,11 @@ void r04_update_room_script()
                                             start_script(R04_ALL_APPROVED_SCRIPT);
                                     break;
                                     case 2:
-                                        script_say_actor("Todav¡a tienes que aprobar:", &r04_dialogActor);
+                                        script_say_actor(txt(R04_ACT_TODAVIA_TIENES_QUE_APROBAR), &r04_dialogActor);
                                     break;
                                     case 3:
                                         if (!is_game_flag(MATH_APPROVED_FLAG))
-                                            script_say_actor("Matem ticas", &r04_dialogActor);
+                                            script_say_actor(txt(R04_ACT_MATEMATICAS), &r04_dialogActor);
                                         else
                                             roomScript.step++;
                                     break;
@@ -350,9 +351,9 @@ void r04_update_room_script()
                                         if (!is_game_flag(HISTORY_APPROVED_FLAG))
                                         {
                                             if (!is_game_flag(PE_APPROVED_FLAG))
-                                                script_say_actor("Historia", &r04_dialogActor);
+                                                script_say_actor(txt(R04_ACT_HISTORIA), &r04_dialogActor);
                                             else
-                                                script_say_actor("e Historia", &r04_dialogActor);
+                                                script_say_actor(txt(R04_ACT_E_HISTORIA), &r04_dialogActor);
                                         }
                                         else
                                             roomScript.step++;
@@ -361,15 +362,15 @@ void r04_update_room_script()
                                         if (!is_game_flag(PE_APPROVED_FLAG))
                                         {
                                             if (is_game_flag(MATH_APPROVED_FLAG) && is_game_flag(HISTORY_APPROVED_FLAG))
-                                                script_say_actor("Educaci¢n f¡sica", &r04_dialogActor);
+                                                script_say_actor(txt(R04_ACT_EDUCACION_FISICA), &r04_dialogActor);
                                             else
-                                                script_say_actor("y Educaci¢n f¡sica", &r04_dialogActor);
+                                                script_say_actor(txt(R04_ACT_Y_EDUCACION_FISICA), &r04_dialogActor);
                                         }
                                         else
                                             roomScript.step++;
                                     break;
                                     case 6:
-                                        script_say_actor("Hasta que no lo apruebes todo no te dar‚ el dinero", &r04_dialogActor);
+                                        script_say_actor(txt(R04_ACT_HASTA_QUE_NO_LO), &r04_dialogActor);
                                         end_script();
                                     break;
                                     default:
@@ -383,19 +384,19 @@ void r04_update_room_script()
                                 switch (rand() % 4)
                                 {
                                     case 0:
-                                        script_say_actor("Hijo, guarda tus cosas", &r04_dialogActor);
+                                        script_say_actor(txt(R04_ACT_HIJO_GUARDA_TUS_COSAS), &r04_dialogActor);
                                     break;
                                     case 1:
-                                        script_say_actor("Estoy leyendo. No me interrumpas", &r04_dialogActor);
+                                        script_say_actor(txt(R04_ACT_ESTOY_LEYENDO_NO_ME), &r04_dialogActor);
                                     break;
                                     case 2:
-                                        script_say_actor("No quiero nada de eso", &r04_dialogActor);
+                                        script_say_actor(txt(R04_ACT_NO_QUIERO_NADA_DE), &r04_dialogActor);
                                     break;
                                     case 3:
-                                        script_say_actor("Muy bonito, pero para ti", &r04_dialogActor);
+                                        script_say_actor(txt(R04_ACT_MUY_BONITO_PERO_PARA), &r04_dialogActor);
                                     break;
                                     case 4:
-                                        script_say_actor("No molestes, hijo", &r04_dialogActor);
+                                        script_say_actor(txt(R04_ACT_NO_MOLESTES_HIJO), &r04_dialogActor);
                                     break;
                                 }
                                 end_script();
@@ -412,7 +413,7 @@ void r04_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("La papelera donde tiramos la basura de la cocina");
+                                script_say(txt(R04_SAY_LA_PAPELERA_DONDE_TIRAMOS));
                                 break;
                             default:
                                 end_script();
@@ -425,10 +426,10 @@ void r04_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Est  vac¡a");
+                                script_say(txt(R04_SAY_ESTA_VACIA));
                                 break;
                             default:
-                                script_say("Acabo de tirar la basura hace poco");
+                                script_say(txt(R04_SAY_ACABO_DE_TIRAR_LA));
                                 end_script();
                                 break;
                         }
@@ -443,10 +444,10 @@ void r04_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un rollo de papel de cocina");
+                                script_say(txt(R04_SAY_UN_ROLLO_DE_PAPEL));
                                 break;
                             case 1:
-                                script_say("Que raro que est‚ en la cocina");
+                                script_say(txt(R04_SAY_QUE_RARO_QUE_ESTE));
                             break;
                             default:
                                 end_script();
@@ -463,7 +464,7 @@ void r04_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Mmm...A£n huele a pizza");
+                                script_say(txt(R04_SAY_MMM_AUN_HUELE_A));
                                 break;
                             default:
                                 end_script();
@@ -475,7 +476,7 @@ void r04_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Si tuviera hambre, me har¡a una pizza");
+                                script_say(txt(R04_SAY_SI_TUVIERA_HAMBRE_ME));
                                 break;
                             default:
                                 end_script();
@@ -487,12 +488,12 @@ void r04_update_room_script()
                         {
                             case id_starClock:
                                 begin_script();
-                                script_say("Si pretend¡as carbonizar el reloj, no es buena idea");
+                                script_say(txt(R04_SAY_SI_PRETENDIAS_CARBONIZAR_EL));
                                 end_script();
                             break;
                             case id_brain:
                                 begin_script();
-                                script_say("Si pretend¡as carbonizar el cerebro, no es buena idea");
+                                script_say(txt(R04_SAY_SI_PRETENDIAS_CARBONIZAR_EL_2));
                                 end_script();
                             break;
                         }
@@ -507,13 +508,13 @@ void r04_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una esp tula para reposter¡a");
+                                script_say(txt(R04_SAY_UNA_ESPATULA_PARA_REPOSTERIA));
                             break;
                             case 1:
-                                script_say("Sirve para extender el chocolate en las tartas, por ejemplo");
+                                script_say(txt(R04_SAY_SIRVE_PARA_EXTENDER_EL));
                             break;
                             default:
-                                script_say("O cualquier cosa viscosa");
+                                script_say(txt(R04_SAY_O_CUALQUIER_COSA_VISCOSA));
                                 end_script();
                             break;
                         }
@@ -542,7 +543,7 @@ void r04_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un est£pido reloj de cocina en forma de estrella que compraron mis padres de viaje");
+                                script_say(txt(R04_SAY_UN_ESTUPIDO_RELOJ_DE));
                                 break;
                             default:
                                 end_script();
@@ -575,7 +576,7 @@ void r04_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("Una caja de copos de avena");
+                                    script_say(txt(R04_SAY_UNA_CAJA_DE_COPOS));
                                     break;
                                 default:
                                     end_script();
@@ -606,7 +607,7 @@ void r04_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un armario de la cocina");
+                                script_say(txt(R04_SAY_UN_ARMARIO_DE_LA));
                                 break;
                             default:
                                 end_script();
@@ -620,7 +621,7 @@ void r04_update_room_script()
                                 begin_script();
                                 if (is_game_flag(KITCHEN_CLOSET_OPEN_FLAG))
                                 {
-                                    script_say("Ya est  abierto");
+                                    script_say(txt(R04_SAY_YA_ESTA_ABIERTO));
                                     end_script();
                                 }
                                 else
@@ -646,7 +647,7 @@ void r04_update_room_script()
                                 begin_script();
                                 if (!is_game_flag(KITCHEN_CLOSET_OPEN_FLAG))
                                 {
-                                    script_say("Ya est  cerrado");
+                                    script_say(txt(R04_SAY_YA_ESTA_CERRADO));
                                     end_script();
                                 }
                                 else
@@ -671,32 +672,32 @@ void r04_update_room_script()
                 {
                     case 0:
                         set_game_flag(FATHER_TALKING_FLAG);
-                        script_say_actor("­Muy bien hijo!", &r04_dialogActor);
+                        script_say_actor(txt(R04_ACT_MUY_BIEN_HIJO), &r04_dialogActor);
                     break;
                     case 1:
-                        script_say_actor("Al final con trabajo y esfuerzo se consiguen metas", &r04_dialogActor);
+                        script_say_actor(txt(R04_ACT_AL_FINAL_CON_TRABAJO), &r04_dialogActor);
                     break;
                     case 2:
-                        script_say_actor("Aqu¡ tienes el dinero", &r04_dialogActor);
+                        script_say_actor(txt(R04_ACT_AQUI_TIENES_EL_DINERO), &r04_dialogActor);
                     break;
                     case 3:
                         play_sound(sd_money);
                         script_combine_inv_object(id_califications, 0, id_money);
                     break;
                     case 4:
-                        script_say("Pero pap , aqui solo hay 4900 pelas");
+                        script_say(txt(R04_SAY_PERO_PAPA_AQUI_SOLO));
                     break;
                     case 5:
-                        script_say("­La entrada del concierto vale 5000!");
+                        script_say(txt(R04_SAY_LA_ENTRADA_DEL_CONCIERTO));
                     break;
                     case 6:
-                        script_say_actor("Hijo, toma lo que te dan y suspira por lo que queda", &r04_dialogActor);
+                        script_say_actor(txt(R04_ACT_HIJO_TOMA_LO_QUE), &r04_dialogActor);
                     break;
                     case 7:
-                        script_say("Ser  hijop...");                        
+                        script_say(txt(R04_SAY_SERA_HIJOP));                        
                     break;
                     case 8:
-                        script_say_actor("Esa boca...", &r04_dialogActor);
+                        script_say_actor(txt(R04_ACT_ESA_BOCA), &r04_dialogActor);
                         set_game_flag(GOT_MONEY_FLAG);
                     break;
                     default:
@@ -728,13 +729,13 @@ void r04_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("En la vida hay que estar informado, muchacho", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_EN_LA_VIDA_HAY), &r04_dialogActor);
                         break;
                         case 2:
-                            script_say_actor("Y el peri¢dico es el £nico modo de enterarme de la verdad", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_Y_EL_PERIODICO_ES), &r04_dialogActor);
                         break;
                         case 3:
-                            script_say_actor("Y no de esas bazofias que dicen por la tele", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_Y_NO_DE_ESAS), &r04_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -746,13 +747,13 @@ void r04_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Si te lo dijera tendr¡a que matarte", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_SI_TE_LO_DIJERA), &r04_dialogActor);
                         break;
                         case 2:
-                            script_say_actor("Adem s, no lo s‚", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_ADEMAS_NO_LO_SE), &r04_dialogActor);
                         break;
                         case 3:
-                            script_say_actor("Eso lo lleva tu madre", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_ESO_LO_LLEVA_TU), &r04_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -766,10 +767,10 @@ void r04_update_room_script()
                         case 1:
                             if (is_game_flag(MATH_APPROVED_FLAG) && is_game_flag(HISTORY_APPROVED_FLAG) && is_game_flag(PE_APPROVED_FLAG))
                             {
-                                script_say_actor("Hasta que no vea tus notas no lo creer‚", &r04_dialogActor);
+                                script_say_actor(txt(R04_ACT_HASTA_QUE_NO_VEA), &r04_dialogActor);
                             }
                             else if (is_game_flag(FATHER_SAY_MONEY_FLAG))
-                                script_say_actor("Aprueba Matem ticas, Historia y Educaci¢n f¡sica y te dar‚ el dinero", &r04_dialogActor);
+                                script_say_actor(txt(R04_ACT_APRUEBA_MATEMATICAS_HISTORIA), &r04_dialogActor);
                             else
                                 roomScript.step++;
                         break;
@@ -783,19 +784,19 @@ void r04_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say("Es de mi grupo favorito");
+                            script_say(txt(R04_SAY_ES_DE_MI_GRUPO));
                         break;
                         case 2:
-                            script_say("Acaban de sacar disco y vienen a la ciudad a presentarlo");
+                            script_say(txt(R04_SAY_ACABAN_DE_SACAR_DISCO));
                         break;
                         case 3:
-                            script_say("El problema es que no tengo dinero y la entrada vale 5000 pelas");
+                            script_say(txt(R04_SAY_EL_PROBLEMA_ES_QUE));
                         break;
                         case 4:
-                            script_say("Ser¡as el mejor padre del mundo si me dejas el dinero");
+                            script_say(txt(R04_SAY_SERIAS_EL_MEJOR_PADRE));
                         break;
                         case 5:
-                            script_say_actor("Ni lo sue¤es", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_NI_LO_SUENES), &r04_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -807,7 +808,7 @@ void r04_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("­Modera tu lenguaje jovenzuelo!", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_MODERA_TU_LENGUAJE_JOVENZUEL), &r04_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -821,16 +822,16 @@ void r04_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Mmmm...", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_MMMM), &r04_dialogActor);
                         break;
                         case 2:
-                            script_say_actor("Vamos a hacer un trato", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_VAMOS_A_HACER_UN), &r04_dialogActor);
                         break;
                         case 3:
-                            script_say_actor("Si apruebas las asignaturas que has suspendido, te dar‚ el dinero", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_SI_APRUEBAS_LAS_ASIGNATURAS), &r04_dialogActor);
                         break;
                         case 4:
-                            script_say_actor("Para ello tendr s que aprobar Matem ticas, Historia y Educaci¢n F¡sica", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_PARA_ELLO_TENDRAS_QUE), &r04_dialogActor);
                             set_game_flag(FATHER_SAY_MONEY_FLAG);
                         break;
                         default:
@@ -843,7 +844,7 @@ void r04_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Es tu obligaci¢n aprender las Matem ticas", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_ES_TU_OBLIGACION_APRENDER), &r04_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -855,7 +856,7 @@ void r04_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Para afrontar el futuro tienes que conocer bien el pasado", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_PARA_AFRONTAR_EL_FUTURO), &r04_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -867,13 +868,13 @@ void r04_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Hijo", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_HIJO), &r04_dialogActor);
                         break;
                         case 2:
-                            script_say_actor("Educaci¢n F¡sica es una asignatura tan respetable e importante como las dem s", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_EDUCACION_FISICA_ES_UNA), &r04_dialogActor);
                         break;
                         case 3:
-                            script_say_actor("Adem s te est s poniendo fond¢n", &r04_dialogActor);
+                            script_say_actor(txt(R04_ACT_ADEMAS_TE_ESTAS_PONIENDO), &r04_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();

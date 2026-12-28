@@ -11,6 +11,7 @@
 #include <stdint.h>
 #include "engine.h"
 #include "room03.h"
+#include "lang.h"
 
 //Funtion to return the name of hotspot by color code
 void r03_get_hotspot_name(uint8_t colorCode, char *s)
@@ -21,35 +22,35 @@ void r03_get_hotspot_name(uint8_t colorCode, char *s)
         case r03_gel:
             if (r03_object[R03_GEL_OBJ_ID].active)
             {
-                strcpy(s, "Gel");
+                strcpy(s, txt(R03_STR_GEL));
                 break;
             }
             else
                 strcpy(s, "");
             //break;
         case r03_closet:
-                strcpy(s, "Armario");
+                strcpy(s, txt(R03_STR_ARMARIO));
             break;
         case r03_washbowl:
-                strcpy(s, "Lavabo");
+                strcpy(s, txt(R03_STR_LAVABO));
             break;
         case r03_mirror:
-                strcpy(s, "Espejo");
+                strcpy(s, txt(R03_STR_ESPEJO));
             break;
         case r03_towel:
-                strcpy(s, "Toalla");
+                strcpy(s, txt(R03_STR_TOALLA));
             break;
         case r03_bathMat:
             if (r03_object[R03_BATHMAT_OBJ_ID].active)
-                strcpy(s, "Alfombrilla");
+                strcpy(s, txt(R03_STR_ALFOMBRILLA));
             else
                 strcpy(s, "");
             break;
         case r03_switch:
-                strcpy(s, "Interruptor");
+                strcpy(s, txt(R03_STR_INTERRUPTOR));
             break;
         case r03_door:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R03_STR_PUERTA));
             break;
         default:
             strcpy(s, "");
@@ -165,10 +166,10 @@ void r03_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("Un bote de gel de ducha");
+                                    script_say(txt(R03_SAY_UN_BOTE_DE_GEL));
                                     break;
                                 case 1:
-                                    script_say("Parece muy viscoso...");
+                                    script_say(txt(R03_SAY_PARECE_MUY_VISCOSO));
                                 default:
                                     end_script();
                                     break;
@@ -199,7 +200,7 @@ void r03_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("El cl sico armario del ba¤o donde acabas acumulando cientos de productos");
+                                script_say(txt(R03_SAY_EL_CLASICO_ARMARIO_DEL));
                                 break;
                             default:
                                 end_script();
@@ -213,7 +214,7 @@ void r03_update_room_script()
                                 begin_script();
                                 if (is_game_flag(BATH_CLOSET_OPEN_FLAG))
                                 {
-                                    script_say("Ya est  abierto");
+                                    script_say(txt(R03_SAY_YA_ESTA_ABIERTO));
                                     end_script();
                                 }
                                 else                                
@@ -241,7 +242,7 @@ void r03_update_room_script()
                                 begin_script();
                                 if (!is_game_flag(BATH_CLOSET_OPEN_FLAG))
                                 {
-                                    script_say("Ya est  cerrado");
+                                    script_say(txt(R03_SAY_YA_ESTA_CERRADO));
                                     end_script();
                                 }
                                 else                                
@@ -272,7 +273,7 @@ void r03_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No olviden lavarse las manos antes de reincorporarse al trabajo...");
+                                script_say(txt(R03_SAY_NO_OLVIDEN_LAVARSE_LAS));
                                 break;
                             default:
                                 end_script();
@@ -285,7 +286,7 @@ void r03_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No tengo las manos sucias");
+                                script_say(txt(R03_SAY_NO_TENGO_LAS_MANOS));
                                 break;
                             default:
                                 end_script();
@@ -300,10 +301,10 @@ void r03_update_room_script()
                                 {
                                     case 0:
                                         begin_script();
-                                        script_say("No deberia mojar los granos de avena con agua");
+                                        script_say(txt(R03_SAY_NO_DEBERIA_MOJAR_LOS));
                                         break;
                                     default:
-                                        script_say("Deber¡a usar algo mas viscoso");
+                                        script_say(txt(R03_SAY_DEBERIA_USAR_ALGO_MAS));
                                         end_script();
                                         break;
                                 }
@@ -328,13 +329,13 @@ void r03_update_room_script()
                                 switch (get_game_var(MIRROR_MSG_COUNT_VAR))
                                 {
                                     case 1:
-                                        script_say("El programador del juego ha sido tan vago como para no programar los reflejos...");
+                                        script_say(txt(R03_SAY_EL_PROGRAMADOR_DEL_JUEGO));
                                         break;
                                     case 2:
-                                        script_say("Otro espejo con reflejo sin programar...");
+                                        script_say(txt(R03_SAY_OTRO_ESPEJO_CON_REFLEJO));
                                         break;
                                     case 3:
-                                        script_say("Con lo poco que cuesta programar los reflejos...");
+                                        script_say(txt(R03_SAY_CON_LO_POCO_QUE));
                                         break;
                                 }
                                 break;
@@ -353,10 +354,10 @@ void r03_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Esta toalla lleva en la familia muchos a¤os");
+                                script_say(txt(R03_SAY_ESTA_TOALLA_LLEVA_EN));
                                 break;
                             case 1:
-                                script_say("Deberiamos pensar en lavarla...");
+                                script_say(txt(R03_SAY_DEBERIAMOS_PENSAR_EN_LAVARLA));
                             default:
                                 end_script();
                                 break;
@@ -372,10 +373,10 @@ void r03_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("La alfombrilla para secarte los pies despu‚s de la ducha");
+                                script_say(txt(R03_SAY_LA_ALFOMBRILLA_PARA_SECARTE));
                                 break;
                             case 1:
-                                script_say("Tambi‚n es un nido de microbios y moho");
+                                script_say(txt(R03_SAY_TAMBIEN_ES_UN_NIDO));
                             default:
                                 end_script();
                                 break;
@@ -405,7 +406,7 @@ void r03_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Hay algo placentero en el sonido de un interruptor accion ndose");
+                                script_say(txt(R03_SAY_HAY_ALGO_PLACENTERO_EN));
                                 break;
                             default:
                                 end_script();
@@ -447,7 +448,7 @@ void r03_update_room_script()
                                 begin_script();
                                 if (!is_game_flag(BATH_DOOR_OPEN_FLAG))
                                 {
-                                    script_say("La puerta est  cerrada");
+                                    script_say(txt(R03_SAY_LA_PUERTA_ESTA_CERRADA));
                                     end_script();
                                 }
                                 else
@@ -466,7 +467,7 @@ void r03_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("La puerta del ba¤o que da al pasillo");
+                                script_say(txt(R03_SAY_LA_PUERTA_DEL_BANO));
                                 break;
                             default:
                                 end_script();
@@ -480,7 +481,7 @@ void r03_update_room_script()
                                 begin_script();
                                 if (is_game_flag(BATH_DOOR_OPEN_FLAG))
                                 {
-                                    script_say("Ya est  abierta");
+                                    script_say(txt(R03_SAY_YA_ESTA_ABIERTA));
                                     end_script();
                                 }
                                 else                                
@@ -502,7 +503,7 @@ void r03_update_room_script()
                                 begin_script();
                                 if (!is_game_flag(BATH_DOOR_OPEN_FLAG))
                                 {
-                                    script_say("Ya est  cerrada");
+                                    script_say(txt(R03_SAY_YA_ESTA_CERRADA));
                                     end_script();
                                 }
                                 else                                

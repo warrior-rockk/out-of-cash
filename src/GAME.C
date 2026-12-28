@@ -16,9 +16,31 @@
 #include "IDATA.H"
 #include "SDATA.H"
 #include "MDATA.H"
+#include "lang.h"
 
-int main()
+//translated name of a verb (replaces verbName[] on screen)
+static char *verb_text(int verb)
 {
+    switch (verb)
+    {
+        case GO: return txt(VERB_NAME_IR_A);
+        case LOOK: return txt(VERB_NAME_MIRAR);
+        case TAKE: return txt(VERB_NAME_COGER);
+        case TALK: return txt(VERB_NAME_HABLAR_CON);
+        case USE: return txt(VERB_NAME_USAR);
+        case USE_WITH: return txt(VERB_NAME_USAR);
+        case GIVE: return txt(VERB_NAME_DAR);
+        case OPEN: return txt(VERB_NAME_ABRIR);
+        case CLOSE: return txt(VERB_NAME_CERRAR);
+        default: return verbName[verb];
+    }
+}
+
+int main(int argc, char *argv[])
+{
+    //language: ES by default, "OUTCASH EN" for English
+    lang_set((argc > 1 && (argv[1][0] == 'e' || argv[1][0] == 'E') && (argv[1][1] == 'n' || argv[1][1] == 'N')) ? LANG_EN : LANG_ES);
+
     //initialization
     main_init();
     game_init();
@@ -70,13 +92,13 @@ int main()
                 switch (seq.step)
                 {
                     case 0:
-                        game_write("Corr¡a el a¤o 1995 en una ciudad cualquiera", C_X, C_Y, 2, makecol(GAME_TEXT_COLOR), BLACK_COLOR);
+                        game_write(txt(GAME_TXT_CORRIA_EL_ANO_1995), C_X, C_Y, 2, makecol(GAME_TEXT_COLOR), BLACK_COLOR);
                     break;
                     case 1:
-                        game_write("Nuestro protagonista pasea despreocupado\npor la calle como cualquier otro d¡a", C_X, C_Y, 2, makecol(GAME_TEXT_COLOR), BLACK_COLOR);
+                        game_write(txt(GAME_TXT_NUESTRO_PROTAGONISTA_PASEA_D), C_X, C_Y, 2, makecol(GAME_TEXT_COLOR), BLACK_COLOR);
                     break;
                     case 2:
-                        game_write("Nada parece importarle en la vida hasta\nque una noticia llama poderosamente su atenci¢n", C_X, C_Y, 2, makecol(GAME_TEXT_COLOR), BLACK_COLOR);
+                        game_write(txt(GAME_TXT_NADA_PARECE_IMPORTARLE_EN), C_X, C_Y, 2, makecol(GAME_TEXT_COLOR), BLACK_COLOR);
                     break;
                 }
             break;
@@ -103,10 +125,14 @@ int main()
                 cursor_update();
                 game_update();
 
+                //change language on title screen: E = english, S = spanish
+                if (key[KEY_E]) lang_set(LANG_EN);
+                if (key[KEY_S]) lang_set(LANG_ES);
+
                 //draw game title
                 draw_sprite(buffer, (BITMAP *)gameDataFile[gd_title].dat, (C_X) - (((BITMAP *)gameDataFile[gd_title].dat)->w>>1), (GAME_TITLE_POS_Y) - (((BITMAP *)gameDataFile[gd_title].dat)->h>>1));
-                game_write("(SIN BLANCA)", C_X, GAME_TITLE_ESP_POS_Y, 2, WHITE_COLOR, 0);
-                game_write("Haz click para comenzar", C_X, GAME_TITLE_FOOTER_POS_Y, 2, makecol(255,233,12), 0);
+                game_write(txt(GAME_TXT_SIN_BLANCA), C_X, GAME_TITLE_ESP_POS_Y, 2, WHITE_COLOR, 0);
+                game_write(txt(GAME_TXT_HAZ_CLICK_PARA_COMENZAR), C_X, GAME_TITLE_FOOTER_POS_Y, 2, makecol(255,233,12), 0);
                 cursor_draw();
                 
             break;
@@ -162,7 +188,7 @@ int main()
                 room_draw();
                 player_draw();
                 room_front_layer_draw();
-                game_write("JUEGO EN PAUSA", C_X, C_Y, 4, makecol(GAME_TEXT_COLOR), BLACK_COLOR);
+                game_write(txt(GAME_TXT_JUEGO_EN_PAUSA), C_X, C_Y, 4, makecol(GAME_TEXT_COLOR), BLACK_COLOR);
 
             break;
             case MENU_STATE:
@@ -232,13 +258,13 @@ void main_init()
     //initialize and install modules
     allegro_init();
     if (install_timer() != 0)
-        abort_on_error("Error iniciando el modulo timer");
+        abort_on_error(txt(GAME_ERR_ERROR_INICIANDO_EL_MODULO));
     if (install_mouse() < 0)
-        abort_on_error("Error iniciando el mouse");
+        abort_on_error(txt(GAME_ERR_ERROR_INICIANDO_EL_MOUSE));
     if (install_keyboard() != 0)
-        abort_on_error("Error iniciando el teclado");
+        abort_on_error(txt(GAME_ERR_ERROR_INICIANDO_EL_TECLADO));
     if (install_sound(DIGI_AUTODETECT, MIDI_AUTODETECT, 0) != 0)
-        abort_on_error("Error iniciando el sonido");
+        abort_on_error(txt(GAME_ERR_ERROR_INICIANDO_EL_SONIDO));
 
     TRACE("All system and modules initialized\n");
 
@@ -248,7 +274,7 @@ void main_init()
     //set video mode
     set_color_depth(8);
     if (set_gfx_mode(GFX_AUTODETECT, RES_X, RES_Y, 0, 0) != 0)
-        abort_on_error("Error seteando modo grafico");
+        abort_on_error(txt(GAME_ERR_ERROR_SETEANDO_MODO_GRAFICO));
 
      //screen buffer creation
     buffer = create_bitmap(RES_X, RES_Y);
@@ -328,35 +354,35 @@ void game_load_resources()
     //loads game main data file
     gameDataFile = load_datafile("GDATA.DAT");
     if (!gameDataFile)
-        abort_on_error("Archivo GDATA.DAT invalido o inexistente");
+        abort_on_error(txt(GAME_ERR_ARCHIVO_GDATA_DAT_INVALIDO));
 
     printf("\rLoading game resources..");
     
     //loads player data file
     playerDataFile = load_datafile("PDATA.DAT");
     if (!playerDataFile)
-        abort_on_error("Archivo PDATA.DAT invalido o inexistente");
+        abort_on_error(txt(GAME_ERR_ARCHIVO_PDATA_DAT_INVALIDO));
 
     printf("\rLoading game resources...");
 
     //loads inventory data file
     inventoryDataFile = load_datafile("IDATA.DAT");
     if (!inventoryDataFile)
-        abort_on_error("Archivo IDATA.DAT invalido o inexistente");
+        abort_on_error(txt(GAME_ERR_ARCHIVO_IDATA_DAT_INVALIDO));
         
     printf("\rLoading game resources....");
     
     //creates music dat file index to load individual music objects
     actualRoom.musicDataFileIndex = create_datafile_index("MDATA.DAT");
     if (!actualRoom.musicDataFileIndex)
-        abort_on_error("Archivo MDATA.DAT invalido o inexistente");
+        abort_on_error(txt(GAME_ERR_ARCHIVO_MDATA_DAT_INVALIDO));
 
     printf("\rLoading game resources.....");
     
     //loads sound fata file
     soundDataFile = load_datafile("SDATA.DAT");
     if (!soundDataFile)
-        abort_on_error("Archivo SDATA.DAT invalido o inexistente");
+        abort_on_error(txt(GAME_ERR_ARCHIVO_SDATA_DAT_INVALIDO));
 
     printf("\rLoading game resources......");
     
@@ -891,7 +917,7 @@ void game_save(uint8_t slot)
 
     //write the savegame file
     if (!fwrite(&savegame, sizeof(struct savegame), 1, saveFile))
-        abort_on_error("Error escribiendo el archivo de guardado");
+        abort_on_error(txt(GAME_ERR_ERROR_ESCRIBIENDO_EL_ARCHIVO));
     else
         TRACE("Saved game on slot %i with date: %s\n", (slot + 1), savegame.saveDate);
 
@@ -923,11 +949,11 @@ void game_load(uint8_t slot)
         
     //read contents of savegame file
     if (!fread(&savegame, sizeof(struct savegame), 1, loadFile))
-        abort_on_error("Error leyendo el archivo de guardado");
+        abort_on_error(txt(GAME_ERR_ERROR_LEYENDO_EL_ARCHIVO));
 
     //check version
     if (savegame.version != SAVEGAME_FILE_VERSION)
-        abort_on_error("Version de archivo de guardado incompatible");
+        abort_on_error(txt(GAME_ERR_VERSION_DE_ARCHIVO_DE));
 
     //writes savegame data to game
     playTime    = savegame.playTime;
@@ -1576,11 +1602,11 @@ void status_bar_draw()
     {
         //check if the verb is USE_WITH to print object inventory or not
         if (cursor.selectedVerb == USE_WITH)
-            textprintf_centre_ex(buffer, font, STATUS_BAR_X, STATUS_BAR_TEXT_Y, makecol(255,255,255), -1, "%s %s con %s", verbName[cursor.selectedVerb], cursor.invObjName, cursor.objectName);
+            textprintf_centre_ex(buffer, font, STATUS_BAR_X, STATUS_BAR_TEXT_Y, makecol(255,255,255), -1, "%s %s %s %s", verb_text(cursor.selectedVerb), cursor.invObjName, txt(GAME_FMT_CON), cursor.objectName);
         else if (cursor.selectedVerb == GIVE && cursor.invObjName[0] != '\0')
-            textprintf_centre_ex(buffer, font, STATUS_BAR_X, STATUS_BAR_TEXT_Y, makecol(255,255,255), -1, "%s %s a %s", verbName[cursor.selectedVerb], cursor.invObjName, cursor.objectName);
+            textprintf_centre_ex(buffer, font, STATUS_BAR_X, STATUS_BAR_TEXT_Y, makecol(255,255,255), -1, "%s %s %s %s", verb_text(cursor.selectedVerb), cursor.invObjName, txt(GAME_FMT_A), cursor.objectName);
         else
-            textprintf_centre_ex(buffer, font, STATUS_BAR_X, STATUS_BAR_TEXT_Y, makecol(255,255,255), -1, "%s %s", verbName[cursor.selectedVerb], cursor.objectName);
+            textprintf_centre_ex(buffer, font, STATUS_BAR_X, STATUS_BAR_TEXT_Y, makecol(255,255,255), -1, "%s %s", verb_text(cursor.selectedVerb), cursor.objectName);
     }
 }
 
@@ -1751,7 +1777,7 @@ DATAFILE* room_load_datafile(uint8_t roomNumber)
     //check datafile
     if (!df)
     {
-        abort_on_error("Archivo %s invalido o inexistente", filename);
+        abort_on_error(txt(GAME_ERR_ARCHIVO_S_INVALIDO_O), filename);
         return NULL;
     }
     else
@@ -1909,7 +1935,7 @@ void room_objects_draw(uint8_t layer)
         obj = roomData[game.actualRoom].room_get_object_info(i);
         //check null pointer
         if (obj == NULL)
-            abort_on_error("Error accediendo a indice de objecto no existente");
+            abort_on_error(txt(GAME_ERR_ERROR_ACCEDIENDO_A_INDICE));
         //check object active and layer
         else if (obj->active && obj->layer == layer)
         {
@@ -2204,7 +2230,7 @@ void gui_draw()
             break;
         case GUI_ABOUT_STATE:
             //draw gui contents
-            game_write("Out Of Cash\n(Sin Blanca)\n \nProgramado por Warrior\n \nWarcom Soft.2025", gui.x + GUI_CONTENT_X + (GUI_CONTENT_W>>1), gui.y + GUI_CONTENT_Y, 2, 74, 170);
+            game_write(txt(GAME_TXT_OUT_OF_CASH_SIN), gui.x + GUI_CONTENT_X + (GUI_CONTENT_W>>1), gui.y + GUI_CONTENT_Y, 2, 74, 170);
             //game version
             textprintf_right_ex(buffer, gameFont[2], gui.x + GUI_CONTENT_X + (GUI_CONTENT_W), gui.y + GUI_CONTENT_Y + GUI_CONTENT_H - text_height(gameFont[2]), 74, -1, "v%i.%i", MAJOR_VERSION, MINOR_VERSION);
             //draw button highlighted
@@ -2495,30 +2521,30 @@ void stop_music()
 //function to init credits
 void credits_init()
 {
-    strcpy(credits.line[0], "Un juego de:");
-    strcpy(credits.line[1], "Warrior");
-    strcpy(credits.line[2], "Programaci¢n");
-    strcpy(credits.line[3], "Warrior");
-    strcpy(credits.line[4], "Gr ficos");
-    strcpy(credits.line[5], "Warrior");
-    strcpy(credits.line[6], "M£sica");
-    strcpy(credits.line[7], "Warrior");
-    strcpy(credits.line[8], "Sonido");
-    strcpy(credits.line[9], "Warrior");
-    strcpy(credits.line[10], "Productor ejecutivo");
-    strcpy(credits.line[11], "Emm... Warrior");
-    strcpy(credits.line[12], "Productor asociado");
-    strcpy(credits.line[13], "Umm ¨Warrior?");
-    strcpy(credits.line[14], "Marketing");
-    strcpy(credits.line[15], "­Ah si! Warrior");
-    strcpy(credits.line[16], "Contabilidad");
-    strcpy(credits.line[17], "Calculadora Casio");
-    strcpy(credits.line[18], "Control de calidad");
-    strcpy(credits.line[19], "Control de...¨qu‚?");
-    strcpy(credits.line[20], "Agradecimientos especiales");
-    strcpy(credits.line[21], "Cris Cros\nProfesor P¡xel\nJota\nMeraki\nLuqquino");
+    strcpy(credits.line[0], txt(GAME_STR_UN_JUEGO_DE));
+    strcpy(credits.line[1], txt(GAME_STR_WARRIOR));
+    strcpy(credits.line[2], txt(GAME_STR_PROGRAMACION));
+    strcpy(credits.line[3], txt(GAME_STR_WARRIOR));
+    strcpy(credits.line[4], txt(GAME_STR_GRAFICOS));
+    strcpy(credits.line[5], txt(GAME_STR_WARRIOR));
+    strcpy(credits.line[6], txt(GAME_STR_MUSICA));
+    strcpy(credits.line[7], txt(GAME_STR_WARRIOR));
+    strcpy(credits.line[8], txt(GAME_STR_SONIDO));
+    strcpy(credits.line[9], txt(GAME_STR_WARRIOR));
+    strcpy(credits.line[10], txt(GAME_STR_PRODUCTOR_EJECUTIVO));
+    strcpy(credits.line[11], txt(GAME_STR_EMM_WARRIOR));
+    strcpy(credits.line[12], txt(GAME_STR_PRODUCTOR_ASOCIADO));
+    strcpy(credits.line[13], txt(GAME_STR_UMM_WARRIOR));
+    strcpy(credits.line[14], txt(GAME_STR_MARKETING));
+    strcpy(credits.line[15], txt(GAME_STR_AH_SI_WARRIOR));
+    strcpy(credits.line[16], txt(GAME_STR_CONTABILIDAD));
+    strcpy(credits.line[17], txt(GAME_STR_CALCULADORA_CASIO));
+    strcpy(credits.line[18], txt(GAME_STR_CONTROL_DE_CALIDAD));
+    strcpy(credits.line[19], txt(GAME_STR_CONTROL_DE_QUE));
+    strcpy(credits.line[20], txt(GAME_STR_AGRADECIMIENTOS_ESPECIALES));
+    strcpy(credits.line[21], txt(GAME_STR_CRIS_CROS_PROFESOR_PIXEL));
     
-    strcpy(credits.line[22], "GRACIAS POR JUGAR");
+    strcpy(credits.line[22], txt(GAME_STR_GRACIAS_POR_JUGAR));
 
     //init credits position and color
     for (int i = 0; i < CREDITS_NUM - 1; i+=2)

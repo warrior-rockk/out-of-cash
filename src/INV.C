@@ -8,6 +8,7 @@
 #include "globals.h"
 #include "engine.h"
 #include "IDATA.H"
+#include "lang.h"
 
 //initialization of inventory
 void inventory_init()
@@ -71,7 +72,7 @@ void inventory_add(uint8_t numObject)
     }
     else
         //this should not happen...
-        say("No me caben mas objetos\n en el inventario...");
+        say(txt(INV_SAY_NO_ME_CABEN_MAS));
 }
 
 //remove object to inventory
@@ -180,103 +181,103 @@ void get_inv_obj_name(uint8_t objIndex, char *s)
         switch (inventory.objIndex[objIndex - 1] - 1)
         {
             case id_answers:
-                strcpy(s, "Hoja respuestas");
+                strcpy(s, txt(INV_STR_HOJA_RESPUESTAS));
             break;
             case id_bathMat             :
-                strcpy(s, "Alfombrilla");
+                strcpy(s, txt(INV_STR_ALFOMBRILLA));
             break;
             case id_blackBrain          :
-                    strcpy(s, "Cerebro Negro");
+                    strcpy(s, txt(INV_STR_CEREBRO_NEGRO));
                 break;
             case id_blackStarClock      :
-                    strcpy(s, "Reloj Negro");
+                    strcpy(s, txt(INV_STR_RELOJ_NEGRO));
                 break;
             case id_book                :
-                    strcpy(s, "Libro");
+                    strcpy(s, txt(INV_STR_LIBRO));
                 break;
             case id_bookSheets          :
-                    strcpy(s, "Hojas libro");
+                    strcpy(s, txt(INV_STR_HOJAS_LIBRO));
                 break;
             case id_brain               :
-                    strcpy(s, "Cerebro");
+                    strcpy(s, txt(INV_STR_CEREBRO));
                 break;
             case id_califications       :
-                    strcpy(s, "Notas");
+                    strcpy(s, txt(INV_STR_NOTAS));
                 break;
             case id_cassette            :
-                    strcpy(s, "Casete");
+                    strcpy(s, txt(INV_STR_CASETE));
                 break;
             case id_coin                :
-                    strcpy(s, "Moneda");
+                    strcpy(s, txt(INV_STR_MONEDA));
                 break;
             case id_emptyCartridge      :
-                    strcpy(s, "Cartucho vac¡o");
+                    strcpy(s, txt(INV_STR_CARTUCHO_VACIO));
                 break;
             case id_folder              :
-                    strcpy(s, "Carpeta");
+                    strcpy(s, txt(INV_STR_CARPETA));
                 break;
             case id_fullCartridge       :
-                    strcpy(s, "Cartucho lleno");
+                    strcpy(s, txt(INV_STR_CARTUCHO_LLENO));
                 break;
             case id_fullFolder          :
-                    strcpy(s, "Carpeta llena");
+                    strcpy(s, txt(INV_STR_CARPETA_LLENA));
                 break;
             case id_gel                 :
-                    strcpy(s, "Gel");
+                    strcpy(s, txt(INV_STR_GEL));
                 break;
             case id_guitar              :
-                    strcpy(s, "Guitarra");
+                    strcpy(s, txt(INV_STR_GUITARRA));
                 break;
             case id_jeans               :
-                    strcpy(s, "Pantalones");
+                    strcpy(s, txt(INV_STR_PANTALONES));
                 break;
             case id_key                 :
-                    strcpy(s, "Llave");
+                    strcpy(s, txt(INV_STR_LLAVE));
                 break;
             case id_knife               :
-                    strcpy(s, "Escalpelo");
+                    strcpy(s, txt(INV_STR_ESCALPELO));
                 break;
             case id_money               :
-                    strcpy(s, "Dinero");
+                    strcpy(s, txt(INV_STR_DINERO));
                 break;
             case id_oat                 :
-                    strcpy(s, "Avena");
+                    strcpy(s, txt(INV_STR_AVENA));
                 break;
             case id_openedEmptyCartridge:
-                    strcpy(s, "Cartucho vac¡o");
+                    strcpy(s, txt(INV_STR_CARTUCHO_VACIO));
                 break;
             case id_openedFullCartridge :
-                    strcpy(s, "Cartucho lleno");
+                    strcpy(s, txt(INV_STR_CARTUCHO_LLENO));
                 break;
             case id_paintBucket         :
-                    strcpy(s, "Bote pintura");
+                    strcpy(s, txt(INV_STR_BOTE_PINTURA));
                 break;
             case id_photocopy           :
-                    strcpy(s, "Fotocopia");
+                    strcpy(s, txt(INV_STR_FOTOCOPIA));
                 break;
             case id_photocopySchedule   :
-                    strcpy(s, "Fotocopia");
+                    strcpy(s, txt(INV_STR_FOTOCOPIA));
                 break;
             case id_schedule            :
-                    strcpy(s, "Horario");
+                    strcpy(s, txt(INV_STR_HORARIO));
                 break;
             case id_sheet               :
-                    strcpy(s, "Hoja");
+                    strcpy(s, txt(INV_STR_HOJA));
                 break;
             case id_shirt               :
-                    strcpy(s, "Camiseta");
+                    strcpy(s, txt(INV_STR_CAMISETA));
                 break;
             case id_spatula             :
-                    strcpy(s, "Esp tula");
+                    strcpy(s, txt(INV_STR_ESPATULA));
                 break;
             case id_starClock           :
-                    strcpy(s, "Reloj");
+                    strcpy(s, txt(INV_STR_RELOJ));
                 break;
             case id_starShirt           :
-                    strcpy(s, "Camiseta");
+                    strcpy(s, txt(INV_STR_CAMISETA));
                 break;
             case id_oatMixed:
-                    strcpy(s, "Avena viscosa");
+                    strcpy(s, txt(INV_STR_AVENA_VISCOSA));
                 break;
             default:
                 strcpy(s, "");
@@ -302,7 +303,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Son las respuestas del examen de matem ticas");
+                                script_say(txt(INV_SAY_SON_LAS_RESPUESTAS_DEL));
                                 break;
                             default:
                                 end_script();
@@ -319,7 +320,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la alfombrilla del ba¤o");
+                                script_say(txt(INV_SAY_ES_LA_ALFOMBRILLA_DEL));
                                 break;
                             default:
                                 end_script();
@@ -336,7 +337,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un cerebro pintado de negro");
+                                script_say(txt(INV_SAY_UN_CEREBRO_PINTADO_DE));
                                 break;
                             default:
                                 end_script();
@@ -353,10 +354,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("El reloj de cocina en forma de estrella pintado de negro");
+                                script_say(txt(INV_SAY_EL_RELOJ_DE_COCINA));
                                 break;
                             case 1:
-                                script_say("A£n gotea la pintura");
+                                script_say(txt(INV_SAY_AUN_GOTEA_LA_PINTURA));
                                 break;
                             default:
                                 end_script();
@@ -382,7 +383,7 @@ void inventory_update()
                             case 0:
                                 begin_script();
                                 if (get_game_var(SPORT_BOOK_VAR) == 0)
-                                    script_say("\"Del deporte tambi‚n se sale\"");
+                                    script_say(txt(INV_SAY_DEL_DEPORTE_TAMBIEN_SE));
                                 else
                                     roomScript.step++;
                             break;
@@ -390,13 +391,13 @@ void inventory_update()
                                 switch (get_game_var(SPORT_BOOK_VAR))
                                 {
                                     case 0:
-                                        script_say("Cap¡tulo 1: La pereza es tu aliada");
+                                        script_say(txt(INV_SAY_CAPITULO_1_LA_PEREZA));
                                     break;
                                     case 1:
-                                        script_say("Cap¡tulo 2: Cuida tus rodillas");
+                                        script_say(txt(INV_SAY_CAPITULO_2_CUIDA_TUS));
                                     break;
                                     case 2:
-                                        script_say("Cap¡tulo 3: Enfermedades deportivas");
+                                        script_say(txt(INV_SAY_CAPITULO_3_ENFERMEDADES_DEPO));
                                     break;
                                 }
                             break;
@@ -404,13 +405,13 @@ void inventory_update()
                                 switch (get_game_var(SPORT_BOOK_VAR))
                                 {
                                     case 0:
-                                        script_say("Todo aquello que supone un esfuerzo es susceptible de aplazarlo");
+                                        script_say(txt(INV_SAY_TODO_AQUELLO_QUE_SUPONE));
                                     break;
                                     case 1:
-                                        script_say("Recientes estudios demuestran la relaci¢n entre hacer deporte y el deterioro de tus rodillas");
+                                        script_say(txt(INV_SAY_RECIENTES_ESTUDIOS_DEMUESTRA));
                                     break;
                                     case 2:
-                                        script_say("La mejor manera de librarse del deporte es con una enfermedad que te impida realizarla");
+                                        script_say(txt(INV_SAY_LA_MEJOR_MANERA_DE));
                                     break;
                                 }
                             break;
@@ -418,13 +419,13 @@ void inventory_update()
                                 switch (get_game_var(SPORT_BOOK_VAR))
                                 {
                                     case 0:
-                                        script_say("Deja para ma¤ana lo que no quieras hacer hoy");
+                                        script_say(txt(INV_SAY_DEJA_PARA_MANANA_LO));
                                     break;
                                     case 1:
-                                        script_say("Un cuerpo sano es un cuerpo descansado");
+                                        script_say(txt(INV_SAY_UN_CUERPO_SANO_ES));
                                     break;
                                     case 2:
-                                        script_say("Las enfermedades de la piel pueden presentar una textura grumosa y en algunos casos viscosa");
+                                        script_say(txt(INV_SAY_LAS_ENFERMEDADES_DE_LA));
                                     break;
                                 }
                             break;
@@ -450,7 +451,7 @@ void inventory_update()
                                 play_sound(sd_paper);
                                 break;
                             case 2:
-                                script_say("He arrancado las hojas del libro que me parec¡an interesantes");
+                                script_say(txt(INV_SAY_HE_ARRANCADO_LAS_HOJAS));
                                 break;
                             default:
                                 end_script();
@@ -467,7 +468,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Son las hojas arrancadas del libro de deporte");
+                                script_say(txt(INV_SAY_SON_LAS_HOJAS_ARRANCADAS));
                                 break;
                             default:
                                 end_script();
@@ -492,7 +493,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("¨Ser  este cerebro de alg£n antiguo alumno?");
+                                script_say(txt(INV_SAY_SERA_ESTE_CEREBRO_DE));
                                 break;
                             default:
                                 end_script();
@@ -510,10 +511,10 @@ void inventory_update()
                                 {
                                     case 0:
                                         begin_script();
-                                        script_say("Puede ser buena idea pintar el cerebro");
+                                        script_say(txt(INV_SAY_PUEDE_SER_BUENA_IDEA));
                                     break;
                                     case 1:
-                                        script_say("Pero en el cartucho no hay suficiente pintura para pintarlo");
+                                        script_say(txt(INV_SAY_PERO_EN_EL_CARTUCHO));
                                     break;
                                     default:
                                         end_script();
@@ -532,30 +533,30 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Son mis notas del instituto");
+                                script_say(txt(INV_SAY_SON_MIS_NOTAS_DEL));
                                 break;
                             case 1:
                                 if (is_game_flag(HISTORY_APPROVED_FLAG) &&
                                     is_game_flag(MATH_APPROVED_FLAG) &&
                                     is_game_flag(PE_APPROVED_FLAG))
                                 {
-                                    script_say("­He aprobado todo!");
+                                    script_say(txt(INV_SAY_HE_APROBADO_TODO));
                                     end_script();
                                 }
                                 else
-                                    script_say("He suspendido Matem ticas, Historia y Educaci¢n F¡sica");
+                                    script_say(txt(INV_SAY_HE_SUSPENDIDO_MATEMATICAS_HI));
                                 break;
                             case 2:
                                 if (is_game_flag(HISTORY_APPROVED_FLAG) ||
                                     is_game_flag(MATH_APPROVED_FLAG) ||
                                     is_game_flag(PE_APPROVED_FLAG))
-                                    script_say("Pero ya he aprobado:");
+                                    script_say(txt(INV_SAY_PERO_YA_HE_APROBADO));
                                 else
                                     end_script();
                                 break;    
                             case 3:
                                 if (is_game_flag(MATH_APPROVED_FLAG))
-                                    script_say("Matem ticas");
+                                    script_say(txt(INV_SAY_MATEMATICAS));
                                 else
                                     roomScript.step++;
                                 break;
@@ -563,11 +564,11 @@ void inventory_update()
                                 if (is_game_flag(HISTORY_APPROVED_FLAG))
                                 {
                                     if (is_game_flag(PE_APPROVED_FLAG))
-                                        script_say("Historia");
+                                        script_say(txt(INV_SAY_HISTORIA));
                                     else if (is_game_flag(MATH_APPROVED_FLAG))
-                                        script_say("e Historia");
+                                        script_say(txt(INV_SAY_E_HISTORIA));
                                     else
-                                        script_say("Historia");
+                                        script_say(txt(INV_SAY_HISTORIA));
                                 }
                                 else
                                     roomScript.step++;
@@ -576,9 +577,9 @@ void inventory_update()
                                 if (is_game_flag(PE_APPROVED_FLAG))
                                 {
                                     if (is_game_flag(MATH_APPROVED_FLAG) || is_game_flag(HISTORY_APPROVED_FLAG))
-                                        script_say("y Educaci¢n F¡sica");
+                                        script_say(txt(INV_SAY_Y_EDUCACION_FISICA));
                                     else
-                                        script_say("Educaci¢n F¡sica");
+                                        script_say(txt(INV_SAY_EDUCACION_FISICA));
                                 }
                                 else
                                     roomScript.step++;
@@ -598,7 +599,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un casete del £ltimo disco de \"Reincidientes\"");
+                                script_say(txt(INV_SAY_UN_CASETE_DEL_ULTIMO));
                                 break;
                             default:
                                 end_script();
@@ -615,10 +616,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una moneda de 100 pesetas");
+                                script_say(txt(INV_SAY_UNA_MONEDA_DE_100));
                                 break;
                             case 1:
-                                script_say("No es una fortuna pero por algo se empieza");
+                                script_say(txt(INV_SAY_NO_ES_UNA_FORTUNA));
                                 break;
                             default:
                                 end_script();
@@ -652,7 +653,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un cartucho de tinta de impresora vac¡o");
+                                script_say(txt(INV_SAY_UN_CARTUCHO_DE_TINTA));
                                 break;
                             default:
                                 end_script();
@@ -677,7 +678,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una carpeta verde muy bonita");
+                                script_say(txt(INV_SAY_UNA_CARPETA_VERDE_MUY));
                                 break;
                             default:
                                 end_script();
@@ -702,10 +703,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un cartucho de tinta de impresora");
+                                script_say(txt(INV_SAY_UN_CARTUCHO_DE_TINTA_2));
                                 break;
                             case 1:
-                                script_say("Parece que a£n tiene tinta");
+                                script_say(txt(INV_SAY_PARECE_QUE_AUN_TIENE));
                                 break;
                             default:
                                 end_script();
@@ -717,10 +718,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Est  muy duro. No puedo con las manos");
+                                script_say(txt(INV_SAY_ESTA_MUY_DURO_NO));
                                 break;
                             case 1:
-                                script_say("Necesitar¡a utilizar algo");
+                                script_say(txt(INV_SAY_NECESITARIA_UTILIZAR_ALGO));
                                 break;
                             default:
                                 end_script();
@@ -735,7 +736,7 @@ void inventory_update()
                             break;
                             case id_starClock:
                                 begin_script();
-                                script_say("Deberia abrir de alguna forma el cartucho para poder usar la tinta de dentro");
+                                script_say(txt(INV_SAY_DEBERIA_ABRIR_DE_ALGUNA));
                                 end_script();
                             break;
                         }
@@ -750,7 +751,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("La carpeta est  llena de las hojas del libro de deporte");
+                                script_say(txt(INV_SAY_LA_CARPETA_ESTA_LLENA));
                                 break;
                             default:
                                 end_script();
@@ -767,10 +768,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un bote lleno de gel de ducha");
+                                script_say(txt(INV_SAY_UN_BOTE_LLENO_DE));
                                 break;
                             case 1:
-                                script_say("Parece bastante viscoso");
+                                script_say(txt(INV_SAY_PARECE_BASTANTE_VISCOSO));
                                 break;
                             default:
                                 end_script();
@@ -795,7 +796,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Guitarra");
+                                script_say(txt(INV_SAY_GUITARRA));
                                 break;
                             default:
                                 end_script();
@@ -812,7 +813,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Espero que nadie necesitara estos pantalones...");
+                                script_say(txt(INV_SAY_ESPERO_QUE_NADIE_NECESITARA));
                                 break;
                             default:
                                 end_script();
@@ -829,7 +830,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("La llave del almac‚n de mantenimiento");
+                                script_say(txt(INV_SAY_LA_LLAVE_DEL_ALMACEN));
                                 break;
                             default:
                                 end_script();
@@ -846,7 +847,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un escalpelo afilado");
+                                script_say(txt(INV_SAY_UN_ESCALPELO_AFILADO));
                                 break;
                             default:
                                 end_script();
@@ -874,10 +875,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("4900 pelas que mi padre me ha dado por aprobar las asignaturas");
+                                script_say(txt(INV_SAY_4900_PELAS_QUE_MI));
                                 break;
                             case 1:
-                                script_say("­Me faltan 100 pesetas para poder comprar la entrada!");
+                                script_say(txt(INV_SAY_ME_FALTAN_100_PESETAS));
                                 break;
                             default:
                                 end_script();
@@ -911,10 +912,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una caja de copos de avena");
+                                script_say(txt(INV_SAY_UNA_CAJA_DE_COPOS));
                                 break;
                             case 1:
-                                script_say("Pone que son copos pero a mi me parecen granos");
+                                script_say(txt(INV_SAY_PONE_QUE_SON_COPOS));
                                 break;
                             default:
                                 end_script();
@@ -926,10 +927,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Estos granos de avena est n un poco secos");
+                                script_say(txt(INV_SAY_ESTOS_GRANOS_DE_AVENA));
                                 break;
                             case 1:
-                                script_say("Deber¡a mezclarlos con algo");
+                                script_say(txt(INV_SAY_DEBERIA_MEZCLARLOS_CON_ALGO));
                                 break;
                             default:
                                 end_script();
@@ -953,7 +954,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un cartucho de tinta de impresora vac¡o y abierto");
+                                script_say(txt(INV_SAY_UN_CARTUCHO_DE_TINTA_3));
                                 break;
                             default:
                                 end_script();
@@ -965,7 +966,7 @@ void inventory_update()
                         {
                             case id_starClock:
                                 begin_script();
-                                script_say("El cartucho no tiene tinta para pintarlo");
+                                script_say(txt(INV_SAY_EL_CARTUCHO_NO_TIENE));
                                 end_script();
                             break;
                         }
@@ -980,7 +981,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un cartucho de tinta de impresora abierto y con tinta");
+                                script_say(txt(INV_SAY_UN_CARTUCHO_DE_TINTA_4));
                                 break;
                             default:
                                 end_script();
@@ -998,10 +999,10 @@ void inventory_update()
                                 {
                                     case 0:
                                         begin_script();
-                                        script_say("Puede ser buena idea pintar el cerebro");
+                                        script_say(txt(INV_SAY_PUEDE_SER_BUENA_IDEA));
                                     break;
                                     case 1:
-                                        script_say("Pero en el cartucho no hay suficiente pintura para pintarlo");
+                                        script_say(txt(INV_SAY_PERO_EN_EL_CARTUCHO));
                                     break;
                                     default:
                                         end_script();
@@ -1020,7 +1021,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es un bote de pintura negra");
+                                script_say(txt(INV_SAY_ES_UN_BOTE_DE));
                                 break;
                             default:
                                 end_script();
@@ -1038,10 +1039,10 @@ void inventory_update()
                                 {
                                     case 0:
                                         begin_script();
-                                        script_say("La idea de pintar el reloj en forma de estrella no es mala");
+                                        script_say(txt(INV_SAY_LA_IDEA_DE_PINTAR));
                                     break;
                                     case 1:
-                                        script_say("Pero no necesito tanta pintura para ello y seguro que me hace falta para otra cosa");
+                                        script_say(txt(INV_SAY_PERO_NO_NECESITO_TANTA));
                                     break;
                                     default:
                                         end_script();
@@ -1060,10 +1061,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una fotocopia de la serie Dragon Ball");
+                                script_say(txt(INV_SAY_UNA_FOTOCOPIA_DE_LA));
                                 break;
                             case 1:
-                                script_say("­Ademas creo que es de Goku!");
+                                script_say(txt(INV_SAY_ADEMAS_CREO_QUE_ES));
                                 break;
                             default:
                                 end_script();
@@ -1080,7 +1081,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es una fotocopia de Dragon Ball con el horario del instituto impreso por encima");
+                                script_say(txt(INV_SAY_ES_UNA_FOTOCOPIA_DE));
                                 break;
                             default:
                                 end_script();
@@ -1097,10 +1098,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es el horario del instituto impreso por ambas caras");
+                                script_say(txt(INV_SAY_ES_EL_HORARIO_DEL));
                                 break;
                             case 1:
-                                script_say("No s‚ para que lo quiero. No pienso ir a clase");
+                                script_say(txt(INV_SAY_NO_SE_PARA_QUE));
                             break;
                             default:
                                 end_script();
@@ -1117,7 +1118,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una hoja vac¡a");
+                                script_say(txt(INV_SAY_UNA_HOJA_VACIA));
                                 break;
                             default:
                                 end_script();
@@ -1134,7 +1135,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Yo tengo una camiseta del mismo color");
+                                script_say(txt(INV_SAY_YO_TENGO_UNA_CAMISETA));
                                 break;
                             default:
                                 end_script();
@@ -1153,34 +1154,34 @@ void inventory_update()
                                     case 0:
                                         begin_script();
                                         change_player_dir(DIR_FRONT);
-                                        script_say("¨Ya est ?");
+                                        script_say(txt(INV_SAY_YA_ESTA));
                                     break;
                                     case 1:
-                                        script_say("¨Eso es lo que se te ocurre?");
+                                        script_say(txt(INV_SAY_ESO_ES_LO_QUE));
                                     break;
                                     case 2:
                                         script_wait(5);
                                     break;
                                     case 3:
-                                        script_say("¨Esperabas que por juntar un reloj con una camiseta se convierta en una camiseta con estrella?");
+                                        script_say(txt(INV_SAY_ESPERABAS_QUE_POR_JUNTAR));
                                     break;
                                     case 4:
                                         script_wait(5);
                                     break;
                                     case 5:
-                                        script_say("¨Asi por arte de magia?");
+                                        script_say(txt(INV_SAY_ASI_POR_ARTE_DE));
                                     break;
                                     case 6:
                                         script_wait(5);
                                     break;
                                     case 7:
-                                        script_say("¨Que por acercarlo se transfiera su silueta?");
+                                        script_say(txt(INV_SAY_QUE_POR_ACERCARLO_SE));
                                     break;
                                     case 8:
                                         script_wait(5);
                                     break;
                                     case 9:
-                                        script_say("Creo que no");
+                                        script_say(txt(INV_SAY_CREO_QUE_NO));
                                     break;
                                     default:
                                         change_player_dir(DIR_RIGHT);
@@ -1200,10 +1201,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una esp tula de cocina para aplicar mejunges");
+                                script_say(txt(INV_SAY_UNA_ESPATULA_DE_COCINA));
                             break;
                             case 1:
-                                script_say("O cualquier cosa viscosa");
+                                script_say(txt(INV_SAY_O_CUALQUIER_COSA_VISCOSA));
                             break;
                             default:
                                 end_script();
@@ -1228,7 +1229,7 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un est£pido reloj de cocina en forma de estrella");
+                                script_say(txt(INV_SAY_UN_ESTUPIDO_RELOJ_DE));
                                 break;
                             default:
                                 end_script();
@@ -1243,17 +1244,17 @@ void inventory_update()
                             break;
                             case id_shirt:
                                 begin_script();
-                                script_say("¨Esperabas que por juntar un reloj con una camiseta se convierta en una camiseta con estrella?");
+                                script_say(txt(INV_SAY_ESPERABAS_QUE_POR_JUNTAR));
                                 end_script();
                             break;
                             case id_fullCartridge:
                                 begin_script();
-                                script_say("Deberia abrir de alguna forma el cartucho para poder usar la tinta de dentro");
+                                script_say(txt(INV_SAY_DEBERIA_ABRIR_DE_ALGUNA));
                                 end_script();
                             break;
                             case id_openedEmptyCartridge:
                                 begin_script();
-                                script_say("El cartucho no tiene tinta para pintarlo");
+                                script_say(txt(INV_SAY_EL_CARTUCHO_NO_TIENE));
                                 end_script();
                             break;
                             case id_paintBucket:
@@ -1261,10 +1262,10 @@ void inventory_update()
                                 {
                                     case 0:
                                         begin_script();
-                                        script_say("La idea de pintar el reloj en forma de estrella no es mala");
+                                        script_say(txt(INV_SAY_LA_IDEA_DE_PINTAR));
                                     break;
                                     case 1:
-                                        script_say("Pero no necesito tanta pintura para ello y seguro que me hace falta para otra cosa");
+                                        script_say(txt(INV_SAY_PERO_NO_NECESITO_TANTA));
                                     break;
                                     default:
                                         end_script();
@@ -1283,10 +1284,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una camiseta con una estrella negra impresa en medio");
+                                script_say(txt(INV_SAY_UNA_CAMISETA_CON_UNA));
                                 break;
                             case 1:
-                                script_say("Ahora si que es clavadita a la m¡a");
+                                script_say(txt(INV_SAY_AHORA_SI_QUE_ES));
                                 break;
                             default:
                                 end_script();
@@ -1303,10 +1304,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Son los copos de avena mezclados con el gel de ducha");
+                                script_say(txt(INV_SAY_SON_LOS_COPOS_DE));
                                 break;
                             case 1:
-                                script_say("Han formado una masa viscosa grumosa");
+                                script_say(txt(INV_SAY_HAN_FORMADO_UNA_MASA));
                                 break;
                             default:
                                 end_script();
@@ -1318,10 +1319,10 @@ void inventory_update()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No querr¡a tocar esta masa con las manos");
+                                script_say(txt(INV_SAY_NO_QUERRIA_TOCAR_ESTA));
                                 break;
                             case 1:
-                                script_say("Necesitar¡a algo con lo que aplicarlo");
+                                script_say(txt(INV_SAY_NECESITARIA_ALGO_CON_LO));
                                 break;
                             default:
                                 end_script();
@@ -1347,7 +1348,7 @@ void inventory_update()
                         script_combine_inv_object(id_brain, id_paintBucket, id_blackBrain);
                     break;
                     case 1:
-                        script_say("Ahora tengo un bonito cerebro pintado de negro");
+                        script_say(txt(INV_SAY_AHORA_TENGO_UN_BONITO));
                     break;
                     default:
                         end_script();
@@ -1363,10 +1364,10 @@ void inventory_update()
                         script_combine_inv_object(id_starClock, id_openedFullCartridge, id_blackStarClock);
                     break;
                     case 1:
-                        script_say("El reloj con forma de estrella ahora est  cubierto de pintura negra");
+                        script_say(txt(INV_SAY_EL_RELOJ_CON_FORMA));
                     break;
                     case 3:
-                        script_say("Y la pintura a£n mancha...");
+                        script_say(txt(INV_SAY_Y_LA_PINTURA_AUN));
                     break;
                     default:
                         end_script();
@@ -1381,7 +1382,7 @@ void inventory_update()
                         script_combine_inv_object(id_fullCartridge, 0, id_openedFullCartridge);
                     break;
                     case 1:
-                        script_say("He podido abrir el cartucho y est  lleno de tinta negra");
+                        script_say(txt(INV_SAY_HE_PODIDO_ABRIR_EL));
                     break;
                     default:
                         end_script();
@@ -1397,7 +1398,7 @@ void inventory_update()
                         script_combine_inv_object(id_shirt, id_blackStarClock, id_starShirt);
                     break;
                     case 1:
-                        script_say("El reloj cubierto de tinta ha dejado una mancha en la camiseta en forma de estrella");
+                        script_say(txt(INV_SAY_EL_RELOJ_CUBIERTO_DE));
                     break;
                     default:
                         end_script();
@@ -1413,7 +1414,7 @@ void inventory_update()
                         script_combine_inv_object(id_gel, id_oat, id_oatMixed);
                     break;
                     case 1:
-                        script_say("Los copos de avena mezclados con el gel han formado una masa viscosa y grumosa");
+                        script_say(txt(INV_SAY_LOS_COPOS_DE_AVENA));
                     break;
                     default:
                         end_script();
@@ -1429,7 +1430,7 @@ void inventory_update()
                         play_sound(sd_paper);
                     break;
                     case 1:
-                        script_say("He metido las hojas del libro de deporte en la carpeta");
+                        script_say(txt(INV_SAY_HE_METIDO_LAS_HOJAS));
                     break;
                     default:
                         end_script();
@@ -1443,19 +1444,19 @@ void inventory_update()
                         begin_script();
                         if (!is_game_flag(INFO_SPORT_WORK_FLAG))
                         {
-                            script_say("La idea de pringarme con avena no es mala pero, ¨cual es el motivo de hacerlo?");
+                            script_say(txt(INV_SAY_LA_IDEA_DE_PRINGARME));
                             end_script();
                         }
                         else if (get_actual_room() != PE_OFFICE_ROOM_NUM)
                         {
-                            script_say("Si me pongo esta masa grumosa en el cuerpo quiz s pueda simular una enfermedad");
+                            script_say(txt(INV_SAY_SI_ME_PONGO_ESTA));
                         }
                         else
                             script_remove_inv_object(id_oatMixed);
                     break;
                     case 1:
                         if (get_actual_room() != PE_OFFICE_ROOM_NUM)
-                            script_say("Pero no deber¡a hacer esto aqu¡");
+                            script_say(txt(INV_SAY_PERO_NO_DEBERIA_HACER));
                         else
                             script_move_player(200, 142);
                     break;
@@ -1493,10 +1494,10 @@ void inventory_update()
                         script_combine_inv_object(id_money, id_coin, id_guitar);
                     break;
                     case 1:
-                        script_say("­POR FIN!");
+                        script_say(txt(INV_SAY_POR_FIN));
                     break;
                     case 2:
-                        script_say("­YA TENGO EL DINERO PARA LA ENTRADA!");
+                        script_say(txt(INV_SAY_YA_TENGO_EL_DINERO));
                     break;
                     case 3:
                         set_game_flag(GAME_END_FLAG);
@@ -1515,10 +1516,10 @@ void inventory_update()
                         script_combine_inv_object(id_emptyCartridge, 0, id_openedEmptyCartridge);
                     break;
                     case 1:
-                        script_say("He podido abrir el cartucho pero no tiene tinta");
+                        script_say(txt(INV_SAY_HE_PODIDO_ABRIR_EL_2));
                     break;
                     case 2:
-                        script_say("No creo que me sirva de mucho");
+                        script_say(txt(INV_SAY_NO_CREO_QUE_ME));
                     break;
                     default:
                         end_script();

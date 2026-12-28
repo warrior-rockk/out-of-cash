@@ -11,6 +11,7 @@
 #include <stdint.h>
 #include "engine.h"
 #include "room05.h"
+#include "lang.h"
 
 //Funtion to return the name of hotspot by color code
 void r05_get_hotspot_name(uint8_t colorCode, char *s)
@@ -19,52 +20,52 @@ void r05_get_hotspot_name(uint8_t colorCode, char *s)
     switch(colorCode)
     {
         case r05_door:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R05_STR_PUERTA));
             break;
         case r05_folders:
-                strcpy(s, "Carpetas");
+                strcpy(s, txt(R05_STR_CARPETAS));
             break;
         case r05_stationeryMaterial:
-                strcpy(s, "Material papeler¡a");
+                strcpy(s, txt(R05_STR_MATERIAL_PAPELERIA));
             break;
         case r05_photocopies:
             if (!r05_object[R05_PHOTOCOPY_OBJ_ID].active)
                 strcpy(s, "");
             else
-                strcpy(s, "Fotocopias");
+                strcpy(s, txt(R05_STR_FOTOCOPIAS));
             break;
         case r05_paper:
             if (r05_object[R05_SHEETS_OBJ_ID].active || r05_object[R05_SHEETSPHOTO_OBJ_ID].active)
-                strcpy(s, "Papel");
+                strcpy(s, txt(R05_STR_PAPEL));
             else
                 strcpy(s, "");
             break;
         case r05_printer:
-                strcpy(s, "Impresora");
+                strcpy(s, txt(R05_STR_IMPRESORA));
             break;    
         case r05_cartridge:
             if (is_game_flag(FULL_CARTRIDGE_NOT_ON_PRINTER_FLAG) && !is_game_flag(EMPTY_CARTRIDGE_ON_PRINTER_FLAG))
                 strcpy(s, "");
             else
-                strcpy(s, "Cartucho ");
+                strcpy(s, txt(R05_STR_CARTUCHO));
             break;
         case r05_printedPaper:
             if (is_game_flag(PRINTED_SCHOOL_SCHEDULE_FLAG) ||
                 is_game_flag(PRINTED_SCHOOL_SCHEDULE_PHOTO_FLAG) ||
                 is_game_flag(PRINTED_PHOTOCOPY_FLAG) ||
                 is_game_flag(PRINTED_SHEET_FLAG))
-                strcpy(s, "Papel impreso");
+                strcpy(s, txt(R05_STR_PAPEL_IMPRESO));
             else
                 strcpy(s, "");
             break;
         case r05_mouse:
-                strcpy(s, "Rat¢n");
+                strcpy(s, txt(R05_STR_RATON));
             break;
         case r05_monitor:
-                strcpy(s, "Monitor");
+                strcpy(s, txt(R05_STR_MONITOR));
             break;
         case r05_employee:
-            strcpy(s, "Dependiente");
+            strcpy(s, txt(R05_STR_DEPENDIENTE));
             break;
         default:
             strcpy(s, "");
@@ -192,21 +193,21 @@ void r05_update_dialog_selection()
                         stop_dialog();
                     break;
                     case 1:
-                        dialog_add("Bonita papeler¡a...",1);
-                        dialog_add("¨Puedo llevarme una carpeta?",1);
-                        dialog_add("¨Qu‚ son estas fotocopias que ten‚is?",3);
+                        dialog_add(txt(R05_DLG_BONITA_PAPELERIA),1);
+                        dialog_add(txt(R05_DLG_PUEDO_LLEVARME_UNA_CARPETA),1);
+                        dialog_add(txt(R05_DLG_QUE_SON_ESTAS_FOTOCOPIAS),3);
                         if (!is_game_flag(SCHEDULE_INFO_FLAG))
-                            dialog_add("¨Para qu‚ es la impresora?",1);
+                            dialog_add(txt(R05_DLG_PARA_QUE_ES_LA),1);
                         else
-                            dialog_add("¨Me puedes imprimir un horario?",0);
-                        dialog_add("No necesito nada, gracias",0);
+                            dialog_add(txt(R05_DLG_ME_PUEDES_IMPRIMIR_UN),0);
+                        dialog_add(txt(R05_DLG_NO_NECESITO_NADA_GRACIAS),0);
                     break;
                     case 3:
-                        dialog_add("Me gustar¡a llevarme una fotocopia de Dragon Ball",4);
+                        dialog_add(txt(R05_DLG_ME_GUSTARIA_LLEVARME_UNA),4);
                     break;
                     case 4:
-                        dialog_add("No tengo dinero...",1);
-                        dialog_add("No me interesa, gracias", 0);
+                        dialog_add(txt(R05_DLG_NO_TENGO_DINERO),1);
+                        dialog_add(txt(R05_DLG_NO_ME_INTERESA_GRACIAS), 0);
                     break;
                     
                 }
@@ -237,13 +238,13 @@ void r05_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Gracias", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_GRACIAS), &r05_dialogActor);
                         break;
                         case 2:
-                            script_say_actor("Es un negocio familiar de hace muchos a¤os y le ponemos mucho cari¤o", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_ES_UN_NEGOCIO_FAMILIAR), &r05_dialogActor);
                         break;
                         case 3:
-                            script_say_actor("Queremos que nuestros clientes est‚n siempre satisfechos", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_QUEREMOS_QUE_NUESTROS_CLIENT), &r05_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -255,13 +256,13 @@ void r05_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Por supuesto", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_POR_SUPUESTO), &r05_dialogActor);
                         break;
                         case 2:
-                            script_say_actor("Tenemos tanta confianza en nuestras carpetas que puedes llevarte una para probarla", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_TENEMOS_TANTA_CONFIANZA_EN), &r05_dialogActor);
                         break;
                         case 3:
-                            script_say_actor("Tambi‚n imprimimos los horarios del instituto gratis", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_TAMBIEN_IMPRIMIMOS_LOS_HORAR), &r05_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -273,13 +274,13 @@ void r05_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Son fotocopias de la serie anime del momento: Dragon Ball", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_SON_FOTOCOPIAS_DE_LA), &r05_dialogActor);
                         break;
                         case 2:
-                            script_say_actor("Son muy codiciadas por su valor coleccionista", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_SON_MUY_CODICIADAS_POR), &r05_dialogActor);
                         break;
                         case 3:
-                            script_say_actor("Adem s a la gente les gusta calcarlas y pintarlas por ellos mismos", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_ADEMAS_A_LA_GENTE), &r05_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -293,10 +294,10 @@ void r05_update_room_script()
                         switch (roomScript.step)
                         {
                             case 1:
-                                script_say_actor("Tenemos un convenio con el instituto e imprimimos los horarios a quien lo necesite", &r05_dialogActor);
+                                script_say_actor(txt(R05_ACT_TENEMOS_UN_CONVENIO_CON), &r05_dialogActor);
                             break;
                             case 2:
-                                script_say_actor("Lo hacemos sin coste alguno para los alumnos", &r05_dialogActor);
+                                script_say_actor(txt(R05_ACT_LO_HACEMOS_SIN_COSTE), &r05_dialogActor);
                             break;
                             default:
                                 script_next_dialog_node();
@@ -310,7 +311,7 @@ void r05_update_room_script()
                        switch (roomScript.step)
                        {
                            case 1:
-                               script_say_actor("Por supuesto", &r05_dialogActor);
+                               script_say_actor(txt(R05_ACT_POR_SUPUESTO), &r05_dialogActor);
                            break;
                            case 2:
                                if (is_game_flag(PHOTOCOPY_ON_PRINTER_FLAG) && !is_game_flag(FULL_CARTRIDGE_NOT_ON_PRINTER_FLAG))
@@ -324,7 +325,7 @@ void r05_update_room_script()
                                }
                            break;
                            case 3:
-                               script_say_actor("Te lo imprimo ahora mismo", &r05_dialogActor);
+                               script_say_actor(txt(R05_ACT_TE_LO_IMPRIMO_AHORA), &r05_dialogActor);
                                set_game_flag(EMPLOYEE_AT_COMPUTER_FLAG);
                                set_game_flag(EMPLOYEE_USING_COMPUTER_FLAG);
                            break;
@@ -333,11 +334,11 @@ void r05_update_room_script()
                            break;
                            case 5:
                                if (is_game_flag(PRINTED_SCHOOL_SCHEDULE_FLAG) || is_game_flag(PRINTED_SCHOOL_SCHEDULE_PHOTO_FLAG) || is_game_flag(PRINTED_PHOTOCOPY_FLAG))
-                                   script_say_actor("­Oh vaya! Creo que ya hay un horario impreso de antes", &r05_dialogActor);
+                                   script_say_actor(txt(R05_ACT_OH_VAYA_CREO_QUE), &r05_dialogActor);
                                else if (is_game_flag(SHEETS_NOT_ON_PRINTER_FLAG) && !is_game_flag(PHOTOCOPY_ON_PRINTER_FLAG))
-                                   script_say_actor("Ummm... Lo siento, me he quedado sin hojas en la impresora", &r05_dialogActor);
+                                   script_say_actor(txt(R05_ACT_UMMM_LO_SIENTO_ME), &r05_dialogActor);
                                else if (is_game_flag(FULL_CARTRIDGE_NOT_ON_PRINTER_FLAG) && !is_game_flag(EMPTY_CARTRIDGE_ON_PRINTER_FLAG))
-                                   script_say_actor("Ummm... Lo siento, la impresora me dice error de cartucho", &r05_dialogActor);
+                                   script_say_actor(txt(R05_ACT_UMMM_LO_SIENTO_LA), &r05_dialogActor);
                                else
                                {
                                    roomScript.step = 20;
@@ -386,16 +387,16 @@ void r05_update_room_script()
                                }
                            break;
                            case 21:
-                               script_say_actor("Ya lo tienes", &r05_dialogActor);
+                               script_say_actor(txt(R05_ACT_YA_LO_TIENES), &r05_dialogActor);
                                r05_object[R05_PRINTER_OBJ_ID].active = false;
                                r05_animations[r05_object[R05_PRINTER_OBJ_ID].animationId - 1].frame = 0;
                            break;
                            case 10:
-                               script_say("­Espera!... mejor no, gracias");
+                               script_say(txt(R05_SAY_ESPERA_MEJOR_NO_GRACIAS));
                            break;
                            case 11:
                                change_player_dir(DIR_FRONT);
-                               script_say("Si imprimo el horario sobre la fotocopia de Dragon Ball la voy a estropear");
+                               script_say(txt(R05_SAY_SI_IMPRIMO_EL_HORARIO));
                            break;
                            default:
                                change_player_dir(DIR_RIGHT);
@@ -416,7 +417,7 @@ void r05_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Cada fotocopia vale 25 pesetas", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_CADA_FOTOCOPIA_VALE_25), &r05_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -428,10 +429,10 @@ void r05_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Lo siento. No te puedo regalar una fotocopia", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_LO_SIENTO_NO_TE), &r05_dialogActor);
                         break;
                         case 2:
-                            script_say_actor("Es un art¡culo muy preciado", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_ES_UN_ARTICULO_MUY), &r05_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -461,7 +462,7 @@ void r05_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Puerta");
+                                script_say(txt(R05_SAY_PUERTA));
                                 break;
                             default:
                                 end_script();
@@ -477,7 +478,7 @@ void r05_update_room_script()
                             break;
                             case 1:
                                 if ((is_game_flag(GOT_PHOTOCOPY_STOLEN_FLAG) || is_game_flag(GOT_PHOTOCOPY_FLAG)) && !is_game_flag(EMPLOYEER_STOLEN_ADVICE_FLAG))
-                                    script_say_actor("­Oye! ¨Que llevas ah¡?", &r05_dialogActor);
+                                    script_say_actor(txt(R05_ACT_OYE_QUE_LLEVAS_AHI), &r05_dialogActor);
                                 else
                                 {
                                     change_room_pos(STREET_ROOM_NUM, 258, 138);
@@ -487,18 +488,18 @@ void r05_update_room_script()
                             case 2:
                                 change_player_dir(DIR_RIGHT);
                                 if (is_game_flag(GOT_PHOTOCOPY_STOLEN_FLAG))
-                                    script_say_actor("Disculpa pero no puedes llevarte las fotocopias de Dragon Ball sin pagar", &r05_dialogActor);
+                                    script_say_actor(txt(R05_ACT_DISCULPA_PERO_NO_PUEDES), &r05_dialogActor);
                                 else
-                                    script_say("Nada. Llevo la hoja del horario del instituto que me has impreso");
+                                    script_say(txt(R05_SAY_NADA_LLEVO_LA_HOJA));
                             break;
                             case 3:
                                 if (is_game_flag(GOT_PHOTOCOPY_STOLEN_FLAG))
                                 {
-                                    script_say_actor("Si no tienes dinero te agradecer¡a que me las devolvieras", &r05_dialogActor);
+                                    script_say_actor(txt(R05_ACT_SI_NO_TIENES_DINERO), &r05_dialogActor);
                                     end_script();
                                 }
                                 else
-                                    script_say_actor("Ah si perdona. No me acordaba", &r05_dialogActor);
+                                    script_say_actor(txt(R05_ACT_AH_SI_PERDONA_NO), &r05_dialogActor);
                                 break;
                             case 4:
                                 set_game_flag(EMPLOYEER_STOLEN_ADVICE_FLAG);
@@ -520,13 +521,13 @@ void r05_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Unas bonitas carpetas para meter folios");
+                                script_say(txt(R05_SAY_UNAS_BONITAS_CARPETAS_PARA));
                                 break;
                             case 1:
-                                script_say("Y de muy alta calidad y acabados");
+                                script_say(txt(R05_SAY_Y_DE_MUY_ALTA));
                                 break;
                             case 2:
-                                script_say_actor("Puedes llevarte una gratis para probarla y asegurarte de su calidad", &r05_dialogActor);
+                                script_say_actor(txt(R05_ACT_PUEDES_LLEVARTE_UNA_GRATIS), &r05_dialogActor);
                                 break;
                             default:
                                 end_script();
@@ -540,7 +541,7 @@ void r05_update_room_script()
                                     begin_script();
                                     if (is_game_flag(GOT_FOLDER_FLAG))
                                     {
-                                        script_say("El dependiente ha dicho que solo me puedo llevar una gratis");
+                                        script_say(txt(R05_SAY_EL_DEPENDIENTE_HA_DICHO));
                                         end_script();
                                     }
                                     else
@@ -550,7 +551,7 @@ void r05_update_room_script()
                                     script_take_object(NULL, GOT_FOLDER_FLAG, id_folder);
                                     break;
                                 case 2:
-                                    script_say_actor("Tenemos tanta confianza en nuestras carpetas que puedes llevarte una gratis para probarla", &r05_dialogActor);
+                                    script_say_actor(txt(R05_ACT_TENEMOS_TANTA_CONFIANZA_EN_2), &r05_dialogActor);
                                     break;
                                 default:
                                     end_script();
@@ -567,13 +568,13 @@ void r05_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Siempre me han encantado las papeler¡as y las cosas que venden en ellas");
+                                script_say(txt(R05_SAY_SIEMPRE_ME_HAN_ENCANTADO));
                                 break;
                             case 1:
-                                script_say("Pero no me interesa nada de lo que tienen aqu¡");
+                                script_say(txt(R05_SAY_PERO_NO_ME_INTERESA));
                                 break;
                             case 2:
-                                script_say_actor("Todo nuestro material es de primera y a unos precios incre¡bles", &r05_dialogActor);
+                                script_say_actor(txt(R05_ACT_TODO_NUESTRO_MATERIAL_ES), &r05_dialogActor);
                                 break;
                             default:
                                 end_script();
@@ -590,13 +591,13 @@ void r05_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Son unas fotocopias con dibujos de la serie Dragon Ball");
+                                script_say(txt(R05_SAY_SON_UNAS_FOTOCOPIAS_CON));
                                 break;
                             case 1:
-                                script_say_actor("Todo chaval del instituto sabe que lo mas mol¢n es tener estas fotocopias", &r05_dialogActor);
+                                script_say_actor(txt(R05_ACT_TODO_CHAVAL_DEL_INSTITUTO), &r05_dialogActor);
                                 break;
                             case 2:
-                                script_say_actor("Por 25 pesetas puedes llevarte la que mas te guste", &r05_dialogActor);
+                                script_say_actor(txt(R05_ACT_POR_25_PESETAS_PUEDES), &r05_dialogActor);
                                 break;
                             default:
                                 end_script();
@@ -629,14 +630,14 @@ void r05_update_room_script()
                                 begin_script();
                                 if (is_game_flag(PHOTOCOPY_ON_PRINTER_FLAG))
                                 {
-                                    script_say("He sustituido las hojas de la impresora por una fotocopia de Dragon Ball");
+                                    script_say(txt(R05_SAY_HE_SUSTITUIDO_LAS_HOJAS));
                                     end_script();
                                 }
                                 else
-                                    script_say("Es el papel que hay cargado en la impresora");
+                                    script_say(txt(R05_SAY_ES_EL_PAPEL_QUE));
                                 break;
                             default:
-                                script_say("Un A4 est ndar...");
+                                script_say(txt(R05_SAY_UN_A4_ESTANDAR));
                                 end_script();
                                 break;
                         }
@@ -676,13 +677,13 @@ void r05_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es el cartucho de tinta de la impresora");
+                                script_say(txt(R05_SAY_ES_EL_CARTUCHO_DE));
                                 break;
                             default:
                                 if (!is_game_flag(FULL_CARTRIDGE_NOT_ON_PRINTER_FLAG))
-                                    script_say("Parece lleno");
+                                    script_say(txt(R05_SAY_PARECE_LLENO));
                                 else if (is_game_flag(EMPTY_CARTRIDGE_ON_PRINTER_FLAG))
-                                    script_say("Parece vac¡o");
+                                    script_say(txt(R05_SAY_PARECE_VACIO));
                                 end_script();
                                 break;
                         }
@@ -725,7 +726,7 @@ void r05_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la impresora de la papeler¡a");
+                                script_say(txt(R05_SAY_ES_LA_IMPRESORA_DE));
                                 break;
                             default:
                                 end_script();
@@ -764,7 +765,7 @@ void r05_update_room_script()
                                             script_move_player_to_target();
                                         else
                                         {
-                                            script_say("Mejor me la guardo");
+                                            script_say(txt(R05_SAY_MEJOR_ME_LA_GUARDO));
                                             end_script();
                                         }
                                     break;
@@ -790,7 +791,7 @@ void r05_update_room_script()
                                         begin_script();
                                         if (!is_game_flag(FULL_CARTRIDGE_NOT_ON_PRINTER_FLAG))
                                         {
-                                            script_say("Ya hay un cartucho en la impresora");
+                                            script_say(txt(R05_SAY_YA_HAY_UN_CARTUCHO));
                                             end_script();
                                         }
                                         else
@@ -817,7 +818,7 @@ void r05_update_room_script()
                                         begin_script();
                                         if (is_game_flag(EMPTY_CARTRIDGE_ON_PRINTER_FLAG))
                                         {
-                                            script_say("Ya hay un cartucho en la impresora");
+                                            script_say(txt(R05_SAY_YA_HAY_UN_CARTUCHO));
                                             end_script();
                                         }
                                         else
@@ -850,13 +851,13 @@ void r05_update_room_script()
                             case 0:
                                 begin_script();
                                 if (is_game_flag(PRINTED_SCHOOL_SCHEDULE_FLAG))
-                                    script_say("La impresora ha impreso el horario del instituto por las 2 caras");
+                                    script_say(txt(R05_SAY_LA_IMPRESORA_HA_IMPRESO));
                                 else if (is_game_flag(PRINTED_SCHOOL_SCHEDULE_PHOTO_FLAG))
-                                    script_say("La impresora ha impreso el horario del instituto encima de la fotocopia de Dragon Ball");
+                                    script_say(txt(R05_SAY_LA_IMPRESORA_HA_IMPRESO_2));
                                 else if (is_game_flag(PRINTED_PHOTOCOPY_FLAG))
-                                    script_say("Como el cartucho no tenia tinta, la impresora ha sacado la fotocopia de Dragon Ball sin ning£n da¤o");
+                                    script_say(txt(R05_SAY_COMO_EL_CARTUCHO_NO));
                                 else if (is_game_flag(PRINTED_SHEET_FLAG))
-                                    script_say("Como el cartucho no tenia tinta, la impresora ha sacado el folio sin imprimir nada");
+                                    script_say(txt(R05_SAY_COMO_EL_CARTUCHO_NO_2));
                                 else
                                     end_script();
                                 break;
@@ -910,7 +911,7 @@ void r05_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es el rat¢n del ordenador de la papeler¡a");
+                                script_say(txt(R05_SAY_ES_EL_RATON_DEL));
                                 break;
                             default:
                                 end_script();
@@ -927,7 +928,7 @@ void r05_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es el monitor del ordenador de la papeler¡a");
+                                script_say(txt(R05_SAY_ES_EL_MONITOR_DEL));
                                 break;
                             default:
                                 end_script();
@@ -944,7 +945,7 @@ void r05_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es el servicial dependiente de la papeler¡a");
+                                script_say(txt(R05_SAY_ES_EL_SERVICIAL_DEPENDIENTE));
                                 break;
                             default:
                                 end_script();
@@ -960,7 +961,7 @@ void r05_update_room_script()
                             break;
                             case 1:
                                 change_player_dir(DIR_RIGHT);
-                                script_say_actor("­Hola! ¨En que te puedo ayudar?", &r05_dialogActor);
+                                script_say_actor(txt(R05_ACT_HOLA_EN_QUE_TE), &r05_dialogActor);
                             break;
                             case 2:
                                 script_start_dialog(1);
@@ -976,7 +977,7 @@ void r05_update_room_script()
                                 {
                                     case 0:
                                         begin_script();
-                                        script_say_actor("Graaaacias", &r05_dialogActor);
+                                        script_say_actor(txt(R05_ACT_GRAAAACIAS), &r05_dialogActor);
                                     break;
                                     case 1:
                                         clear_game_flag(GOT_PHOTOCOPY_STOLEN_FLAG);
@@ -990,7 +991,7 @@ void r05_update_room_script()
                             break;
                             case id_coin:
                                 begin_script();
-                                script_say("Deber¡a guardarme todo el dinero que pueda para comprar la entrada");
+                                script_say(txt(R05_SAY_DEBERIA_GUARDARME_TODO_EL));
                                 end_script();
                             break;
                             default:
@@ -998,19 +999,19 @@ void r05_update_room_script()
                                 switch (rand() % 4)
                                 {
                                     case 0:
-                                        script_say_actor("Oh...Gracias, pero no sabr¡a que hacer con esto", &r05_dialogActor);
+                                        script_say_actor(txt(R05_ACT_OH_GRACIAS_PERO_NO), &r05_dialogActor);
                                     break;
                                     case 1:
-                                        script_say_actor("Muy amable, pero no lo necesito", &r05_dialogActor);
+                                        script_say_actor(txt(R05_ACT_MUY_AMABLE_PERO_NO), &r05_dialogActor);
                                     break;
                                     case 2:
-                                        script_say_actor("No gracias, no utilizamos ese tipo de art¡culos", &r05_dialogActor);
+                                        script_say_actor(txt(R05_ACT_NO_GRACIAS_NO_UTILIZAMOS), &r05_dialogActor);
                                     break;
                                     case 3:
-                                        script_say_actor("Ummm, no estoy interesado", &r05_dialogActor);
+                                        script_say_actor(txt(R05_ACT_UMMM_NO_ESTOY_INTERESADO), &r05_dialogActor);
                                     break;
                                     case 4:
-                                        script_say_actor("Te puede hacer mas falta que a mi", &r05_dialogActor);
+                                        script_say_actor(txt(R05_ACT_TE_PUEDE_HACER_MAS), &r05_dialogActor);
                                     break;
                                 }
                                 end_script();
@@ -1025,18 +1026,18 @@ void r05_update_room_script()
                     case 0:
                         begin_script();
                         if (!is_game_flag(WELLCOME_FLAG))
-                            script_say_actor("­Hola! Bienvenido a nuestra papeler¡a", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_HOLA_BIENVENIDO_A_NUESTRA), &r05_dialogActor);
                         else
                         {
-                            script_say_actor("­Hola! Bienvenido de nuevo", &r05_dialogActor);
+                            script_say_actor(txt(R05_ACT_HOLA_BIENVENIDO_DE_NUEVO), &r05_dialogActor);
                             end_script();
                         }
                         break;
                     case 1:
-                        script_say_actor("Mira todo lo que necesites y pregunta lo que quieras", &r05_dialogActor);
+                        script_say_actor(txt(R05_ACT_MIRA_TODO_LO_QUE), &r05_dialogActor);
                         break;
                     case 2:
-                        script_say_actor("Estamos aqu¡ para ayudar", &r05_dialogActor);
+                        script_say_actor(txt(R05_ACT_ESTAMOS_AQUI_PARA_AYUDAR), &r05_dialogActor);
                         set_game_flag(WELLCOME_FLAG);
                         break;
                     default:

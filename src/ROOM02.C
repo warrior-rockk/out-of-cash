@@ -11,6 +11,7 @@
 #include <stdint.h>
 #include "engine.h"
 #include "room02.h"
+#include "lang.h"
 
 //Funtion to return the name of hotspot by color code
 void r02_get_hotspot_name(uint8_t colorCode, char *s)
@@ -19,34 +20,34 @@ void r02_get_hotspot_name(uint8_t colorCode, char *s)
     switch(colorCode)
     {
         case r02_mirror:
-                strcpy(s, "Espejo");
+                strcpy(s, txt(R02_STR_ESPEJO));
             break;
         case r02_bathDoor:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R02_STR_PUERTA));
             break;
         case r02_flowers:
-                strcpy(s, "Flores");
+                strcpy(s, txt(R02_STR_FLORES));
             break;
         case r02_elephant:
-                strcpy(s, "Figura");
+                strcpy(s, txt(R02_STR_FIGURA));
             break;
         case r02_kitchen:
-                strcpy(s, "Cocina");
+                strcpy(s, txt(R02_STR_COCINA));
             break;
         case r02_door:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R02_STR_PUERTA));
             break;
         case r02_picture:
-                strcpy(s, "Cuadro");
+                strcpy(s, txt(R02_STR_CUADRO));
             break;
         case r02_bedRoomDoor:
-                strcpy(s, "Habitaci¢n");
+                strcpy(s, txt(R02_STR_HABITACION));
             break;
         case r02_street:
-                strcpy(s, "Calle");
+                strcpy(s, txt(R02_STR_CALLE));
             break;
         case r02_lamp:
-                strcpy(s, "L mpara");
+                strcpy(s, txt(R02_STR_LAMPARA));
             break;
         default:
             strcpy(s, "");
@@ -164,13 +165,13 @@ void r02_update_room_script()
                                 switch (get_game_var(MIRROR_MSG_COUNT_VAR))
                                 {
                                     case 1:
-                                        script_say("El programador del juego ha sido tan vago como para no programar los reflejos...");
+                                        script_say(txt(R02_SAY_EL_PROGRAMADOR_DEL_JUEGO));
                                         break;
                                     case 2:
-                                        script_say("Otro espejo con reflejo sin programar...");
+                                        script_say(txt(R02_SAY_OTRO_ESPEJO_CON_REFLEJO));
                                         break;
                                     case 3:
-                                        script_say("Con lo poco que cuesta programar los reflejos...");
+                                        script_say(txt(R02_SAY_CON_LO_POCO_QUE));
                                         break;
                                 }
                                 break;
@@ -191,7 +192,7 @@ void r02_update_room_script()
                                 begin_script();
                                 if (!is_game_flag(BATH_DOOR_OPEN_FLAG))
                                 {
-                                    script_say("La puerta est  cerrada");
+                                    script_say(txt(R02_SAY_LA_PUERTA_ESTA_CERRADA));
                                     end_script();
                                 }
                                 else
@@ -210,7 +211,7 @@ void r02_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la puerta que da al ba¤o");
+                                script_say(txt(R02_SAY_ES_LA_PUERTA_QUE));
                                 break;
                             default:
                                 end_script();
@@ -225,7 +226,7 @@ void r02_update_room_script()
                                 begin_script();
                                 if (is_game_flag(BATH_DOOR_OPEN_FLAG))
                                 {
-                                    script_say("Ya est  abierta");
+                                    script_say(txt(R02_SAY_YA_ESTA_ABIERTA));
                                     end_script();
                                 }
                                 else                                
@@ -247,7 +248,7 @@ void r02_update_room_script()
                                 begin_script();
                                 if (!is_game_flag(BATH_DOOR_OPEN_FLAG))
                                 {
-                                    script_say("Ya est  cerrada");
+                                    script_say(txt(R02_SAY_YA_ESTA_CERRADA));
                                     end_script();
                                 }
                                 else                                
@@ -273,7 +274,7 @@ void r02_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un jarr¢n con flores cuya fragancia se existingu¢ hace mucho tiempo");
+                                script_say(txt(R02_SAY_UN_JARRON_CON_FLORES));
                                 break;
                             default:
                                 end_script();
@@ -290,18 +291,18 @@ void r02_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es una figura de un elefante");
+                                script_say(txt(R02_SAY_ES_UNA_FIGURA_DE));
                                 break;
                             case 1:
                                 begin_script();
-                                script_say("Mi madre siempre decia que tener un elefante con la trompa orientada a la entrada, atra¡a el dinero");
+                                script_say(txt(R02_SAY_MI_MADRE_SIEMPRE_DECIA));
                                 break;
                             case 2:
                                 script_wait(10);
                                 break;
                             case 3:
                                 begin_script();
-                                script_say("Y aqu¡ me tienes... Sin dinero para el concierto...");
+                                script_say(txt(R02_SAY_Y_AQUI_ME_TIENES));
                                 break;
                             default:
                                 end_script();
@@ -318,7 +319,7 @@ void r02_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la cocina");
+                                script_say(txt(R02_SAY_ES_LA_COCINA));
                                 break;
                             default:
                                 end_script();
@@ -352,7 +353,7 @@ void r02_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Puede parecer extra¤o, pero llevo en esta casa toda mi vida y no s‚ a donde lleva esa puerta");
+                                script_say(txt(R02_SAY_PUEDE_PARECER_EXTRANO_PERO));
                                 break;
                             default:
                                 end_script();
@@ -365,7 +366,7 @@ void r02_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No se puede abrir. Siempre ha estado cerrada");
+                                script_say(txt(R02_SAY_NO_SE_PUEDE_ABRIR));
                                 break;
                             default:
                                 end_script();
@@ -382,10 +383,10 @@ void r02_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Este cuadro es la £nica cosa de valor en toda la casa");
+                                script_say(txt(R02_SAY_ESTE_CUADRO_ES_LA));
                                 break;
                             case 1:
-                                script_say("Creo que lo pint¢ mi padre");
+                                script_say(txt(R02_SAY_CREO_QUE_LO_PINTO));
                                 break;
                             default:
                                 end_script();
@@ -402,7 +403,7 @@ void r02_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("La puerta que da a la habitaci¢n");
+                                script_say(txt(R02_SAY_LA_PUERTA_QUE_DA));
                                 break;
                             default:
                                 end_script();
@@ -432,10 +433,10 @@ void r02_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("La puerta que da a la calle");
+                                script_say(txt(R02_SAY_LA_PUERTA_QUE_DA_2));
                                 break;
                             case 1:
-                                script_say("­­A la libertad!!");
+                                script_say(txt(R02_SAY_A_LA_LIBERTAD));
                                 break;
                             default:
                                 end_script();
@@ -454,7 +455,7 @@ void r02_update_room_script()
                                     script_move_player_no_clip(roomScript.hsX, 230);
                                 else
                                 {
-                                    script_say("Deber¡a pensar en como conseguir el dinero del concierto antes de irme de casa");
+                                    script_say(txt(R02_SAY_DEBERIA_PENSAR_EN_COMO));
                                     end_script();
                                 }
                                 break;
@@ -474,10 +475,10 @@ void r02_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Una l mpara para crear un rinc¢n acogedor");
+                                script_say(txt(R02_SAY_UNA_LAMPARA_PARA_CREAR));
                                 break;
                             case 1:
-                                script_say("Nunca la encendemos");
+                                script_say(txt(R02_SAY_NUNCA_LA_ENCENDEMOS));
                             default:
                                 end_script();
                                 break;

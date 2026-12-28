@@ -11,6 +11,7 @@
 #include <stdint.h>
 #include "engine.h"
 #include "room01.h"
+#include "lang.h"
 
 //Funtion to return the name of hotspot by color code
 void r01_get_hotspot_name(uint8_t colorCode, char *s)
@@ -19,79 +20,79 @@ void r01_get_hotspot_name(uint8_t colorCode, char *s)
     switch(colorCode)
     {
         case r01_guitar:
-                strcpy(s, "Guitarra");
+                strcpy(s, txt(R01_STR_GUITARRA));
             break;
         case r01_stereo:
-                strcpy(s, "Minicadena");
+                strcpy(s, txt(R01_STR_MINICADENA));
             break;
         case r01_door:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R01_STR_PUERTA));
             break;
         case r01_cassette:
             if (!is_game_flag(GOT_CASSETTE_FLAG))
-                strcpy(s, "Casete");
+                strcpy(s, txt(R01_STR_CASETE));
             else
                 strcpy(s, "");    
             break;
         case r01_spider:
-                strcpy(s, "Ara¤a");
+                strcpy(s, txt(R01_STR_ARANA));
             break;
         case r01_drums:
-                strcpy(s, "Tambor");
+                strcpy(s, txt(R01_STR_TAMBOR));
             break;
         case r01_thing:
             if (!is_game_flag(GOT_COIN_FLAG))
-                strcpy(s, "Cosa");
+                strcpy(s, txt(R01_STR_COSA));
             else
                 strcpy(s, "");
             break;
         case r01_glasses:
-                strcpy(s, "Gafas");
+                strcpy(s, txt(R01_STR_GAFAS));
             break;
         case r01_cd:
-                strcpy(s, "Cd");
+                strcpy(s, txt(R01_STR_CD));
             break;
         case r01_poster:
-                strcpy(s, "Poster");
+                strcpy(s, txt(R01_STR_POSTER));
             break;
         case r01_draws:
-                strcpy(s, "Cajones");
+                strcpy(s, txt(R01_STR_CAJONES));
             break;
         case r01_sofa:
-                strcpy(s, "Sof ");
+                strcpy(s, txt(R01_STR_SOFA));
             break;
         case r01_computer:
-                strcpy(s, "Ordenador");
+                strcpy(s, txt(R01_STR_ORDENADOR));
             break;
         case r01_toys:
-                strcpy(s, "Figuras");
+                strcpy(s, txt(R01_STR_FIGURAS));
             break;
         case r01_cartridge:
             if (r01_object[R01_CARTRIDGE_OBJ_ID].active)
             {
-                strcpy(s, "Cartucho vac¡o");
+                strcpy(s, txt(R01_STR_CARTUCHO_VACIO));
                 break;
             }
         case r01_printer:
-                strcpy(s, "Impresora");
+                strcpy(s, txt(R01_STR_IMPRESORA));
             break;
         case r01_book1:
-                strcpy(s, "Libro 1");
+                strcpy(s, txt(R01_STR_LIBRO_1));
             break;
         case r01_book2:
             if (!is_game_flag(GOT_BOOK_FLAG))
-                strcpy(s, "Libro 3");
+                strcpy(s, txt(R01_STR_LIBRO_3));
             else
                 strcpy(s, "");
             break;
         case r01_book3:
-                strcpy(s, "Revista");
+                strcpy(s, txt(R01_STR_REVISTA));
             break;
         case r01_book4:
-                strcpy(s, "Libro 2");
+                strcpy(s, txt(R01_STR_LIBRO_2));
             break;
         case r01_window:
-                strcpy(s, "Ventana");
+                strcpy(s, txt(R01_STR_VENTANA));
             break;
         default:
             strcpy(s, "");
@@ -247,10 +248,10 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Mi guitarra marca Sonora");
+                                script_say(txt(R01_SAY_MI_GUITARRA_MARCA_SONORA));
                                 break;
                             case 1:
-                                script_say("Mi intento frustado de ser una estrella del rock");
+                                script_say(txt(R01_SAY_MI_INTENTO_FRUSTADO_DE));
                                 break;
                             default:
                                 end_script();
@@ -263,10 +264,10 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es mejor que se quede en la funda");
+                                script_say(txt(R01_SAY_ES_MEJOR_QUE_SE));
                                 break;
                             case 1:
-                                script_say("Por mi bien, y por el bien de la m£sica");
+                                script_say(txt(R01_SAY_POR_MI_BIEN_Y));
                                 end_script();
                                 break;
                         }
@@ -282,21 +283,21 @@ void r01_update_room_script()
                             case 0:
                                 begin_script();
                                 if (!is_game_flag(STEREO_ON_FLAG))
-                                    script_say("Es mi minicadena Hifi £ltimo modelo");
+                                    script_say(txt(R01_SAY_ES_MI_MINICADENA_HIFI));
                                 else
                                 {
-                                    script_say("La minicadena est  en marcha");
+                                    script_say(txt(R01_SAY_LA_MINICADENA_ESTA_EN));
                                     end_script();
                                 }
                                 break;
                             case 1:
-                                script_say("Con doble pletina, sintonizador de radio y equalizador gr fico");
+                                script_say(txt(R01_SAY_CON_DOBLE_PLETINA_SINTONIZAD));
                                 break;
                             case 2:
                                 if (!is_game_flag(USED_CASSETTE_FLAG))
-                                    script_say("­Alucina!");
+                                    script_say(txt(R01_SAY_ALUCINA));
                                 else
-                                    script_say("Ahora tiene una cinta dentro");
+                                    script_say(txt(R01_SAY_AHORA_TIENE_UNA_CINTA));
                                 break;
                             default:
                                 end_script();
@@ -310,12 +311,12 @@ void r01_update_room_script()
                                 begin_script();
                                 if (!is_game_flag(USED_CASSETTE_FLAG))
                                 {
-                                    script_say("No hay ning£n casete dentro para escuchar");
+                                    script_say(txt(R01_SAY_NO_HAY_NINGUN_CASETE));
                                     end_script();
                                 }
                                 else if (is_game_flag(CASSETTE_BROKEN_FLAG))
                                 {
-                                    script_say("La cinta se ha enganchado");
+                                    script_say(txt(R01_SAY_LA_CINTA_SE_HA));
                                     end_script();
                                 }
                                 else
@@ -345,7 +346,7 @@ void r01_update_room_script()
                             case 7:
                                 clear_game_flag(STEREO_ON_FLAG);
                                 set_game_flag(CASSETTE_BROKEN_FLAG);
-                                script_say("Ya se ha enganchado la cinta");
+                                script_say(txt(R01_SAY_YA_SE_HA_ENGANCHADO));
                             break;
                             default:
                                 end_script();
@@ -387,7 +388,7 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la puerta que da al pasillo");
+                                script_say(txt(R01_SAY_ES_LA_PUERTA_QUE));
                                 break;
                             default:
                                 end_script();
@@ -399,11 +400,11 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Siempre est  abierta");
+                                script_say(txt(R01_SAY_SIEMPRE_ESTA_ABIERTA));
                                 break;
                             case 1:
                                 begin_script();
-                                script_say("No tengo secretos para mis padres...");
+                                script_say(txt(R01_SAY_NO_TENGO_SECRETOS_PARA));
                                 break;
                             default:
                                 end_script();
@@ -437,11 +438,11 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es un casete de lo £ltimo que ha sacado \"Reincidientes\"");
+                                script_say(txt(R01_SAY_ES_UN_CASETE_DE));
                                 break;
                             case 1:
                                 begin_script();
-                                script_say("La £ltima compra que pude hacer cuando ten¡a dinero");
+                                script_say(txt(R01_SAY_LA_ULTIMA_COMPRA_QUE));
                                 break;
                             default:
                                 end_script();
@@ -471,11 +472,11 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es mi figura exclusiva de ara¤a de la serie He-man");
+                                script_say(txt(R01_SAY_ES_MI_FIGURA_EXCLUSIVA));
                                 break;
                             case 1:
                                 begin_script();
-                                script_say("­POR EL PODER DE GREYSKULL!");
+                                script_say(txt(R01_SAY_POR_EL_PODER_DE));
                                 break;
                             default:
                                 end_script();
@@ -487,7 +488,7 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No creo que una ara¤a de juguete sea de mucha utilidad");
+                                script_say(txt(R01_SAY_NO_CREO_QUE_UNA));
                                 break;
                             default:
                                 end_script();
@@ -504,11 +505,11 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es mi tambor de mi ‚poca de tamborilero");
+                                script_say(txt(R01_SAY_ES_MI_TAMBOR_DE));
                                 break;
                             case 1:
                                 begin_script();
-                                script_say("En la ‚poca que lo tocaba todav¡a no hab¡a descubierto el rock");
+                                script_say(txt(R01_SAY_EN_LA_EPOCA_QUE));
                                 break;
                             default:
                                 end_script();
@@ -520,7 +521,7 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Ya dej‚ el tambor hace mucho tiempo");
+                                script_say(txt(R01_SAY_YA_DEJE_EL_TAMBOR));
                                 break;
                             default:
                                 end_script();
@@ -537,11 +538,11 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No s‚ que puede ser eso...");
+                                script_say(txt(R01_SAY_NO_SE_QUE_PUEDE));
                                 break;
                             case 1:
                                 begin_script();
-                                script_say("Brilla un poco y parece estar pegado al suelo...");
+                                script_say(txt(R01_SAY_BRILLA_UN_POCO_Y));
                                 break;
                             default:
                                 end_script();
@@ -553,11 +554,11 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No consigo cogerlo");
+                                script_say(txt(R01_SAY_NO_CONSIGO_COGERLO));
                                 break;
                             case 1:
                                 begin_script();
-                                script_say("Est  muy pegado al suelo");
+                                script_say(txt(R01_SAY_ESTA_MUY_PEGADO_AL));
                                 break;
                             default:
                                 end_script();
@@ -583,10 +584,10 @@ void r01_update_room_script()
                                         script_add_inv_object(id_coin);
                                         break;
                                     case 3:
-                                        script_say("­Eureka! Con la esp tula lo he podido despegar");
+                                        script_say(txt(R01_SAY_EUREKA_CON_LA_ESPATULA));
                                         break;
                                     case 4:
-                                        script_say("­Es una moneda de 100 pesetas!");
+                                        script_say(txt(R01_SAY_ES_UNA_MONEDA_DE));
                                         end_script();
                                         break;
                                 }
@@ -596,10 +597,10 @@ void r01_update_room_script()
                                 {
                                     case 0:
                                         begin_script();
-                                        script_say("Tiene muy poca superficie para hacer palanca");
+                                        script_say(txt(R01_SAY_TIENE_MUY_POCA_SUPERFICIE));
                                     break;
                                     case 1:
-                                        script_say("Necesito algo mas ancho");
+                                        script_say(txt(R01_SAY_NECESITO_ALGO_MAS_ANCHO));
                                     break;
                                     default:
                                         end_script();
@@ -618,11 +619,11 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Son mis gafas de cerca, de lejos y para leer");
+                                script_say(txt(R01_SAY_SON_MIS_GAFAS_DE));
                                 break;
                             case 1:
                                 begin_script();
-                                script_say("Tambi‚n las uso cuando llevo lentillas");
+                                script_say(txt(R01_SAY_TAMBIEN_LAS_USO_CUANDO));
                                 break;
                             default:
                                 end_script();
@@ -635,11 +636,11 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No creo que las necesite");
+                                script_say(txt(R01_SAY_NO_CREO_QUE_LAS));
                                 break;
                             case 1:
                                 begin_script();
-                                script_say("Con esta resolucion VGA de 320x240 los p¡xeles son como pu¤os");
+                                script_say(txt(R01_SAY_CON_ESTA_RESOLUCION_VGA));
                                 break;
                             default:
                                 end_script();
@@ -656,13 +657,13 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un amigo trajo al instituto esto que llaman compact disc");
+                                script_say(txt(R01_SAY_UN_AMIGO_TRAJO_AL));
                                 break;
                             case 1:
-                                script_say("Se supone que va a ser el formato musical del futuro");
+                                script_say(txt(R01_SAY_SE_SUPONE_QUE_VA));
                                 break;
                             case 2:
-                                script_say("Como de momento no tengo nada para poder reproducirlo lo tengo ah¡ colgado porque brilla");
+                                script_say(txt(R01_SAY_COMO_DE_MOMENTO_NO));
                                 break;
                             default:
                                 end_script();
@@ -674,10 +675,10 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Ah¡ est  bien");
+                                script_say(txt(R01_SAY_AHI_ESTA_BIEN));
                                 break;
                             case 1:
-                                script_say("Su brillo ahuyenta a los mosquitos");
+                                script_say(txt(R01_SAY_SU_BRILLO_AHUYENTA_A));
                                 break;
                             default:
                                 end_script();
@@ -694,10 +695,10 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Mi otro grupo favorito: Los de Marras");
+                                script_say(txt(R01_SAY_MI_OTRO_GRUPO_FAVORITO));
                             break;
                             case 1:
-                                script_say("Tengo el presentimiento que a este grupo le va a ir muy bien en el futuro");
+                                script_say(txt(R01_SAY_TENGO_EL_PRESENTIMIENTO_QUE));
                             break;
                             default:
                                 end_script();
@@ -709,7 +710,7 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Est  mejor enganchado a la pared");
+                                script_say(txt(R01_SAY_ESTA_MEJOR_ENGANCHADO_A));
                                 break;
                             default:
                                 end_script();
@@ -726,7 +727,7 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Estos cajones no guardan mas que porquer¡a dentro");
+                                script_say(txt(R01_SAY_ESTOS_CAJONES_NO_GUARDAN));
                                 break;
                             default:
                                 end_script();
@@ -739,7 +740,7 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No hay nada de inter‚s dentro");
+                                script_say(txt(R01_SAY_NO_HAY_NADA_DE));
                                 break;
                             default:
                                 end_script();
@@ -756,7 +757,7 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("¨Cuantos chavales pueden permitirse tener un sofa en su habitaci¢n?");
+                                script_say(txt(R01_SAY_CUANTOS_CHAVALES_PUEDEN_PERM));
                                 break;
                             default:
                                 end_script();
@@ -768,10 +769,10 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No tengo tiempo para descansar");
+                                script_say(txt(R01_SAY_NO_TENGO_TIEMPO_PARA));
                                 break;
                             case 1:
-                                script_say("He de averiguar como conseguir dinero para la entrada del concierto");
+                                script_say(txt(R01_SAY_HE_DE_AVERIGUAR_COMO));
                                 break;
                             default:
                                 end_script();
@@ -788,13 +789,13 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Mi flamante Pentium a 100Mhz");
+                                script_say(txt(R01_SAY_MI_FLAMANTE_PENTIUM_A));
                                 break;
                             case 1:
-                                script_say("Le he instalado hace poco Windows 95");
+                                script_say(txt(R01_SAY_LE_HE_INSTALADO_HACE));
                                 break;
                             case 2:
-                                script_say("Pero sigo prefiriendo mi viejo MS-DOS");
+                                script_say(txt(R01_SAY_PERO_SIGO_PREFIRIENDO_MI));
                                 break;
                             default:
                                 end_script();
@@ -831,7 +832,7 @@ void r01_update_room_script()
                                 object_play_animation(&r01_object[R01_COMPUTER_OBJ_ID], r01d_objCompBoot6, r01_animations, R01_ANIM_ERROR_COMPUTER);
                             break;
                             case 6:
-                                script_say("Odio windows...");
+                                script_say(txt(R01_SAY_ODIO_WINDOWS));
                             break;
                             case 7:
                                 script_player_take_state();
@@ -852,11 +853,11 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Son mis figuras de los Caballeros del Zod¡aco edici¢n limitada");
+                                script_say(txt(R01_SAY_SON_MIS_FIGURAS_DE));
                                 break;
                             case 1:
                                 begin_script();
-                                script_say("Mira como brillan esos cromados...");
+                                script_say(txt(R01_SAY_MIRA_COMO_BRILLAN_ESOS));
                                 break;
                             default:
                                 end_script();
@@ -868,11 +869,11 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Prefiero dejarlos aqu¡");
+                                script_say(txt(R01_SAY_PREFIERO_DEJARLOS_AQUI));
                                 break;
                             case 1:
                                 begin_script();
-                                script_say("Van a ser mi jubilaci¢n");
+                                script_say(txt(R01_SAY_VAN_A_SER_MI));
                                 break;
                             default:
                                 end_script();
@@ -891,10 +892,10 @@ void r01_update_room_script()
                             {
                                 case 0:
                                     begin_script();
-                                    script_say("Es el cartucho de tinta de la impresora");
+                                    script_say(txt(R01_SAY_ES_EL_CARTUCHO_DE));
                                 break;
                                 case 1:
-                                    script_say("Pero est  vac¡o");
+                                    script_say(txt(R01_SAY_PERO_ESTA_VACIO));
                                 break;
                                 default:
                                     end_script();
@@ -932,16 +933,16 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Mi impresora de inyecci¢n");
+                                script_say(txt(R01_SAY_MI_IMPRESORA_DE_INYECCION));
                                 break;
                             case 1:
                                 if (!is_game_flag(OPEN_PRINTER_FLAG))
-                                    script_say("Solo tiene cartucho de tinta negra");
+                                    script_say(txt(R01_SAY_SOLO_TIENE_CARTUCHO_DE));
                                 else
-                                    script_say("Con la tapa abierta veo el cartucho de tinta");
+                                    script_say(txt(R01_SAY_CON_LA_TAPA_ABIERTA));
                                 break;
                             case 2:
-                                script_say("Pero no le queda tinta");
+                                script_say(txt(R01_SAY_PERO_NO_LE_QUEDA));
                                 break;
                             default:
                                 end_script();
@@ -953,10 +954,10 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No le queda tinta");
+                                script_say(txt(R01_SAY_NO_LE_QUEDA_TINTA));
                                 break;
                             case 1:
-                                script_say("Adem s tengo unos problemas con los controladores de Windows 95 y no me funciona");
+                                script_say(txt(R01_SAY_ADEMAS_TENGO_UNOS_PROBLEMAS));
                                 break;
                             default:
                                 end_script();
@@ -968,7 +969,7 @@ void r01_update_room_script()
                         {
                             case id_fullCartridge:
                                 begin_script();
-                                script_say("Aunque le ponga tinta a esa impresora no funciona bien");
+                                script_say(txt(R01_SAY_AUNQUE_LE_PONGA_TINTA));
                                 end_script();
                             break;
                         }
@@ -978,7 +979,7 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("¨Que quieres que me lleve la impresora entera?");
+                                script_say(txt(R01_SAY_QUE_QUIERES_QUE_ME));
                             break;
                             default:
                                 end_script();
@@ -994,7 +995,7 @@ void r01_update_room_script()
                                     script_move_player_to_target();
                                 else
                                 {
-                                    script_say("Ya est  abierta");
+                                    script_say(txt(R01_SAY_YA_ESTA_ABIERTA));
                                     end_script();
                                 }
                             break;
@@ -1019,7 +1020,7 @@ void r01_update_room_script()
                                     script_move_player_to_target();
                                 else
                                 {
-                                    script_say("Ya est  cerrada");
+                                    script_say(txt(R01_SAY_YA_ESTA_CERRADA));
                                     end_script();
                                 }
                             break;
@@ -1045,10 +1046,10 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("\"La edad prohibida\"");
+                                script_say(txt(R01_SAY_LA_EDAD_PROHIBIDA));
                                 break;
                             case 1:
-                                script_say("de Torcuato Luca de Tena");
+                                script_say(txt(R01_SAY_DE_TORCUATO_LUCA_DE));
                                 break;
                             default:
                                 end_script();
@@ -1061,7 +1062,7 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Ya tuve bastante con leerlo en el colegio");
+                                script_say(txt(R01_SAY_YA_TUVE_BASTANTE_CON));
                                 break;
                             default:
                                 end_script();
@@ -1078,10 +1079,10 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("\"MSDOS para Dummies\"");
+                                script_say(txt(R01_SAY_MSDOS_PARA_DUMMIES));
                                 break;
                             case 1:
-                                script_say("por Dan Gookin");
+                                script_say(txt(R01_SAY_POR_DAN_GOOKIN));
                                 break;
                             default:
                                 end_script();
@@ -1094,10 +1095,10 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No lo necesito");
+                                script_say(txt(R01_SAY_NO_LO_NECESITO));
                                 break;
                             case 1:
-                                script_say("Yo no soy dummy de MS-DOS");
+                                script_say(txt(R01_SAY_YO_NO_SOY_DUMMY));
                             break;
                             default:
                                 end_script();
@@ -1114,10 +1115,10 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("\"Del deporte tambi‚n se sale\"");
+                                script_say(txt(R01_SAY_DEL_DEPORTE_TAMBIEN_SE));
                                 break;
                             case 1:
-                                script_say("por Diego Maradona");
+                                script_say(txt(R01_SAY_POR_DIEGO_MARADONA));
                                 break;
                             default:
                                 end_script();
@@ -1147,10 +1148,10 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es un cat logo musical de la tienda Tipo");
+                                script_say(txt(R01_SAY_ES_UN_CATALOGO_MUSICAL));
                                 break;
                             case 1:
-                                script_say("Pero ya no tengo dinero para comprarme ning£n disco");
+                                script_say(txt(R01_SAY_PERO_YA_NO_TENGO));
                                 break;
                             default:
                                 end_script();
@@ -1163,7 +1164,7 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Sin dinero para comprar, no tiene mucho inter‚s");
+                                script_say(txt(R01_SAY_SIN_DINERO_PARA_COMPRAR));
                                 break;
                             default:
                                 end_script();
@@ -1180,7 +1181,7 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("La ventana que da a mi callej¢n");
+                                script_say(txt(R01_SAY_LA_VENTANA_QUE_DA));
                             break;
                             case 1:
                                 script_play_sound_wait(sd_dogBarf);
@@ -1188,10 +1189,10 @@ void r01_update_room_script()
                             break;
                             case 2:
                                 stop_player_animation();
-                                script_say("Otra vez los perros del callej¢n haciendo ruido");
+                                script_say(txt(R01_SAY_OTRA_VEZ_LOS_PERROS));
                             break;
                             case 3:
-                                script_say("Menos mal que no me dedico a grabar podcasts");
+                                script_say(txt(R01_SAY_MENOS_MAL_QUE_NO));
                             break;
                             default:
                                 end_script();
@@ -1204,10 +1205,10 @@ void r01_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Mejor la dejo cerrada");
+                                script_say(txt(R01_SAY_MEJOR_LA_DEJO_CERRADA));
                                 break;
                             case 1:
-                                script_say("Aunque no grabe podcasts aprecio el silencio");
+                                script_say(txt(R01_SAY_AUNQUE_NO_GRABE_PODCASTS));
                                 end_script();
                                 break;
                         }
@@ -1219,10 +1220,10 @@ void r01_update_room_script()
                 {
                     case 0:
                         begin_script();
-                        script_say("¨Y como consigo el dinero para el concierto?");
+                        script_say(txt(R01_SAY_Y_COMO_CONSIGO_EL));
                     break;
                     case 1:
-                        script_say("Tengo que averiguarlo...");
+                        script_say(txt(R01_SAY_TENGO_QUE_AVERIGUARLO));
                     break;
                     case 2:
                         set_game_flag(GAME_START_FLAG);

@@ -10,6 +10,7 @@
 #include <stdint.h>
 #include "engine.h"
 #include "room08.h"
+#include "lang.h"
 
 //Funtion to return the name of hotspot by color code
 void r08_get_hotspot_name(uint8_t colorCode, char *s)
@@ -18,28 +19,28 @@ void r08_get_hotspot_name(uint8_t colorCode, char *s)
     switch(colorCode)
     {
         case r08_door:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R08_STR_PUERTA));
             break;
         case r08_window:
-                strcpy(s, "Ventana");
+                strcpy(s, txt(R08_STR_VENTANA));
             break;
         case r08_computer3:
-                strcpy(s, "Ordenador");
+                strcpy(s, txt(R08_STR_ORDENADOR));
             break;
         case r08_manual:
-                strcpy(s, "Manual");
+                strcpy(s, txt(R08_STR_MANUAL));
             break;
         case r08_computer1:
-                strcpy(s, "Ordenador");
+                strcpy(s, txt(R08_STR_ORDENADOR));
             break;
         case r08_nerd:
-                strcpy(s, "Friki");
+                strcpy(s, txt(R08_STR_FRIKI));
             break;
         case r08_computer2:
-                strcpy(s, "Ordenador");
+                strcpy(s, txt(R08_STR_ORDENADOR));
             break;
         case r08_chair:
-                strcpy(s, "Silla");
+                strcpy(s, txt(R08_STR_SILLA));
             break;
         default:
             strcpy(s, "");
@@ -214,32 +215,32 @@ void r08_update_dialog_selection()
                     break;
                     case 1:
                         if (!is_game_flag(NERD_HELP_FLAG))
-                            dialog_add("¨A qu‚ est s jugando?",2);
+                            dialog_add(txt(R08_DLG_A_QUE_ESTAS_JUGANDO),2);
                         else
-                            dialog_add("Entonces, ¨me ayudar s a aprobar el ex men de historia?",6);
-                        dialog_add("¨Est s usando el aula de inform tica para jugar?",1);
-                        dialog_add("No te molesto", 0);
+                            dialog_add(txt(R08_DLG_ENTONCES_ME_AYUDARAS_A),6);
+                        dialog_add(txt(R08_DLG_ESTAS_USANDO_EL_AULA),1);
+                        dialog_add(txt(R08_DLG_NO_TE_MOLESTO), 0);
                     break;
                     case 2:
-                        dialog_add("El juego de estrategia definitivo es el Civilization",2);
-                        dialog_add("Parece que se te dan muy bien los juegos de estrategia",3);
-                        dialog_add("Prefiero las aventuras gr ficas", 2);
-                        dialog_add("No te quiero distraer", 1);
+                        dialog_add(txt(R08_DLG_EL_JUEGO_DE_ESTRATEGIA),2);
+                        dialog_add(txt(R08_DLG_PARECE_QUE_SE_TE),3);
+                        dialog_add(txt(R08_DLG_PREFIERO_LAS_AVENTURAS_GRAFI), 2);
+                        dialog_add(txt(R08_DLG_NO_TE_QUIERO_DISTRAER), 1);
                     break;
                     case 3:
-                        dialog_add("No tienes un poco de obsesi¢n con las guerras hist¢ricas", 3);
-                        dialog_add("Si se te da tan bien la historia, ¨no podr¡as ayudarme?",4);
-                        dialog_add("Muy interesante", 2);
+                        dialog_add(txt(R08_DLG_NO_TIENES_UN_POCO), 3);
+                        dialog_add(txt(R08_DLG_SI_SE_TE_DA),4);
+                        dialog_add(txt(R08_DLG_MUY_INTERESANTE), 2);
                     break;
                     case 4:
-                        dialog_add("Si me ayudas, puedes decir a la gente que somos amigos",0);
-                        dialog_add("Si me ayudas, ir‚ una tarde a merendar leche con galletas a tu casa",0);
-                        dialog_add("Si me ayudas, te ense¤are a hacer niveles chulos para el DOOM",0);
-                        dialog_add("Bueno, d‚jalo...", 0);
+                        dialog_add(txt(R08_DLG_SI_ME_AYUDAS_PUEDES),0);
+                        dialog_add(txt(R08_DLG_SI_ME_AYUDAS_IRE),0);
+                        dialog_add(txt(R08_DLG_SI_ME_AYUDAS_TE),0);
+                        dialog_add(txt(R08_DLG_BUENO_DEJALO), 0);
                     break;
                     case 6:
-                        dialog_add("¨Qu‚ necesito para el disfraz?",0);
-                        dialog_add("Genial, ­Gracias!",0);
+                        dialog_add(txt(R08_DLG_QUE_NECESITO_PARA_EL),0);
+                        dialog_add(txt(R08_DLG_GENIAL_GRACIAS),0);
                     break;
                 }
             break;
@@ -270,46 +271,46 @@ void r08_update_room_script()
                     {
                         case 1:
                             if (!is_game_flag(NERD_HELP_FLAG))
-                                script_say_actor("­Estoy jugando al Age of Empires!", &r08_dialogActor);
+                                script_say_actor(txt(R08_ACT_ESTOY_JUGANDO_AL_AGE), &r08_dialogActor);
                             else
                                 dialog_jump(5, 1, 6);
                         break;
                         case 2:
-                            script_say_actor("El juego de estrategia definitivo", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_EL_JUEGO_DE_ESTRATEGIA), &r08_dialogActor);
                         break;
                         case 3:
-                            script_say_actor("Estoy usando todos mis conocimientos de la guerra para hacer partidas perfectas", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_ESTOY_USANDO_TODOS_MIS), &r08_dialogActor);
                         break;
                         case 4:
-                            script_say_actor("Me encanta jugar a ser un se¤or de la guerra y aplastar a mis enemigos", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_ME_ENCANTA_JUGAR_A), &r08_dialogActor);
                         break;
                         case 5:
                             set_game_flag(NERD_SIDE_FLAG);                            
-                            script_say_actor("Mi terapeuta dice que canaliza el odio que tengo dentro", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_MI_TERAPEUTA_DICE_QUE), &r08_dialogActor);
                         break;
                         case 6:
                             script_wait(3);
                         break;
                         case 7:
-                            script_say_actor("Si quieres puedes jugar conmigo", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_SI_QUIERES_PUEDES_JUGAR), &r08_dialogActor);
                         break;
                         case 8:
-                            script_say_actor("O venir a mi casa y te ense¤o mas juegos que tengo", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_O_VENIR_A_MI), &r08_dialogActor);
                         break;
                         case 9:
-                            script_say_actor("O podemos merendar y jugar al Dragones y Mazmorras", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_O_PODEMOS_MERENDAR_Y), &r08_dialogActor);
                         break;
                         case 10:
-                            script_say_actor("Tengo una campa¤a pensada que es la bomb...", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_TENGO_UNA_CAMPANA_PENSADA), &r08_dialogActor);
                         break;
                         case 11:
-                            script_say("­BASTA!");
+                            script_say(txt(R08_SAY_BASTA));
                         break;
                         case 12:
-                            script_say("No me interesa, gracias");
+                            script_say(txt(R08_SAY_NO_ME_INTERESA_GRACIAS));
                         break;
                         case 13:
-                            script_say_actor("Como quieras", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_COMO_QUIERAS), &r08_dialogActor);
                         break;
                         default:
                             clear_game_flag(NERD_SIDE_FLAG);
@@ -322,13 +323,13 @@ void r08_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Y t£ le dijiste a tus padres que te compraran el ordenador para estudiar", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_Y_TU_LE_DIJISTE), &r08_dialogActor);
                         break;
                         case 2:
                             script_wait(2);
                         break;
                         case 3:
-                            script_say("Touch‚");
+                            script_say(txt(R08_SAY_TOUCHE));
                         break;
                         default:
                             script_next_dialog_node();
@@ -341,16 +342,16 @@ void r08_update_room_script()
                     {
                         case 1:
                             set_game_flag(NERD_SIDE_FLAG);
-                            script_say_actor("Me encantan los juegos de estrategia", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_ME_ENCANTAN_LOS_JUEGOS), &r08_dialogActor);
                         break;
                         case 2:
-                            script_say_actor("Todo lo que tenga que ver con la historia y las guerras", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_TODO_LO_QUE_TENGA), &r08_dialogActor);
                         break;
                         case 3:
-                            script_say_actor("Y destruir ej‚rcitos enemigos con mi gran poder", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_Y_DESTRUIR_EJERCITOS_ENEMIGO), &r08_dialogActor);
                         break;
                         case 4:
-                            script_say_actor("Y no te creas que solo juego. Me encanta leer libros de historia y leer haza¤as de grandes batallas", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_Y_NO_TE_CREAS), &r08_dialogActor);
                         break;
                         default:
                             clear_game_flag(NERD_SIDE_FLAG);
@@ -363,14 +364,14 @@ void r08_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Tambi‚n me encanta", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_TAMBIEN_ME_ENCANTA), &r08_dialogActor);
                         break;
                         case 2:
-                            script_say_actor("Todo lo que tenga que ver con la historia y las guerras", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_TODO_LO_QUE_TENGA), &r08_dialogActor);
                         break;
                         case 3:
                             set_game_flag(NERD_SIDE_FLAG);
-                            script_say_actor("Y no solo juego, eh. Me encanta leer libros de historia y leer haza¤as de grandes batallas", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_Y_NO_SOLO_JUEGO), &r08_dialogActor);
                         break;
                         default:
                             clear_game_flag(NERD_SIDE_FLAG);
@@ -383,7 +384,7 @@ void r08_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("¨Qui‚n juega a eso en estos tiempos?", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_QUIEN_JUEGA_A_ESO), &r08_dialogActor);
                         break;
                         case 2:
                             script_wait(5);
@@ -407,13 +408,13 @@ void r08_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("No lo creas", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_NO_LO_CREAS), &r08_dialogActor);
                         break;
                         case 2:
-                            script_say_actor("Creo que es una afici¢n muy sana", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_CREO_QUE_ES_UNA), &r08_dialogActor);
                         break;
                         case 3:
-                            script_say_actor("Y tampoco es que me vaya a dar un d¡a por entrar al colegio armado con un fusil", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_Y_TAMPOCO_ES_QUE), &r08_dialogActor);
                         break;
                         case 4:
                             set_game_flag(NERD_SIDE_FLAG);
@@ -421,7 +422,7 @@ void r08_update_room_script()
                         break;
                         case 5:
                             clear_game_flag(NERD_SIDE_FLAG);
-                            script_say_actor("No, no... No estar¡a bien...", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_NO_NO_NO_ESTARIA), &r08_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -433,41 +434,41 @@ void r08_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say("Necesito aprobar el ex men de historia");
+                            script_say(txt(R08_SAY_NECESITO_APROBAR_EL_EXAMEN));
                         break;
                         case 2:
-                            script_say_actor("­Claro amigo! Podemos quedar en mi casa y te ense¤o todo lo que tienes que saber", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_CLARO_AMIGO_PODEMOS_QUEDAR), &r08_dialogActor);
                         break;
                         case 3:
-                            script_say("Mmm... estaba pensando mejor en otra manera de ayuda");
+                            script_say(txt(R08_SAY_MMM_ESTABA_PENSANDO_MEJOR));
                         break;
                         case 4:
                             set_game_flag(NERD_SIDE_FLAG);
-                            script_say_actor("¨A qu‚ te refieres?", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_A_QUE_TE_REFIERES), &r08_dialogActor);
                         break;
                         case 5:
-                            script_say("Estaba pensando en que hicieras t£ el examen por mi");
+                            script_say(txt(R08_SAY_ESTABA_PENSANDO_EN_QUE));
                         break;
                         case 6:
                             script_wait(20);
                         break;
                         case 7:
-                            script_say_actor("Pero...", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_PERO), &r08_dialogActor);
                         break;
                         case 8:
                             script_wait(10);
                         break;
                         case 9:
-                            script_say_actor("¨No ser¡a meterme en un l¡o muy grande?", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_NO_SERIA_METERME_EN), &r08_dialogActor);
                         break;
                         case 10:
-                            script_say("­Que va! Lo tengo todo pensado. Te disfrazas de mi y te presentas al examen");
+                            script_say(txt(R08_SAY_QUE_VA_LO_TENGO));
                         break;
                         case 11:
-                            script_say("­Nadie lo notar !");
+                            script_say(txt(R08_SAY_NADIE_LO_NOTARA));
                         break;
                         case 12:
-                            script_say_actor("No s‚... No lo veo claro...", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_NO_SE_NO_LO), &r08_dialogActor);
                         break;
                         default:
                             clear_game_flag(NERD_SIDE_FLAG);
@@ -483,13 +484,13 @@ void r08_update_room_script()
                     {
                         case 1:
                             set_game_flag(NERD_SIDE_FLAG);
-                            script_say_actor("­Oh! ¨En serio?", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_OH_EN_SERIO), &r08_dialogActor);
                         break;
                         case 2:
-                            script_say_actor("De acuerdo, ­te ayudar‚!", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_DE_ACUERDO_TE_AYUDARE), &r08_dialogActor);
                         break;
                         case 3:
-                            script_say_actor("Cons¡gueme algo para disfrazarme de ti y har‚ el examen", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_CONSIGUEME_ALGO_PARA_DISFRAZ), &r08_dialogActor);
                         break;
                         default:
                             clear_game_flag(NERD_SIDE_FLAG);
@@ -503,10 +504,10 @@ void r08_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Si, te ayudar‚", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_SI_TE_AYUDARE), &r08_dialogActor);
                         break;
                         case 2:
-                            script_say_actor("Cons¡gueme algo para disfrazarme de ti y har‚ el examen", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_CONSIGUEME_ALGO_PARA_DISFRAZ), &r08_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -518,11 +519,11 @@ void r08_update_room_script()
                     switch (roomScript.step)
                     {
                         case 1:
-                            script_say_actor("Pues no s‚...", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_PUES_NO_SE), &r08_dialogActor);
                         break;
                         case 2:
                             if (!is_game_flag(BRAIN_COSTUME_FLAG))
-                                script_say_actor("Consigue algo para el pelo", &r08_dialogActor);
+                                script_say_actor(txt(R08_ACT_CONSIGUE_ALGO_PARA_EL), &r08_dialogActor);
                             else
                                 roomScript.step++;
                         break;
@@ -530,9 +531,9 @@ void r08_update_room_script()
                             if (!is_game_flag(SHIRT_COSTUME_FLAG))
                             {
                                 if (is_game_flag(BRAIN_COSTUME_FLAG))
-                                    script_say_actor("Consigue alguna camiseta como las tuyas", &r08_dialogActor);
+                                    script_say_actor(txt(R08_ACT_CONSIGUE_ALGUNA_CAMISETA_COM), &r08_dialogActor);
                                 else
-                                    script_say_actor("alguna camiseta como las tuyas", &r08_dialogActor);
+                                    script_say_actor(txt(R08_ACT_ALGUNA_CAMISETA_COMO_LAS), &r08_dialogActor);
                             }
                             else
                                 roomScript.step++;
@@ -541,15 +542,15 @@ void r08_update_room_script()
                             if (!is_game_flag(JEANS_COSTUME_FLAG))
                             {
                                 if (is_game_flag(BRAIN_COSTUME_FLAG) || is_game_flag(SHIRT_COSTUME_FLAG))
-                                    script_say_actor("Consigue alg£n pantal¢n parecido al tuyo", &r08_dialogActor);
+                                    script_say_actor(txt(R08_ACT_CONSIGUE_ALGUN_PANTALON_PARE), &r08_dialogActor);
                                 else
-                                    script_say_actor("y alg£n pantal¢n parecido al tuyo", &r08_dialogActor);
+                                    script_say_actor(txt(R08_ACT_Y_ALGUN_PANTALON_PARECIDO), &r08_dialogActor);
                             }
                             else
                                 roomScript.step++;
                         break;
                         case 5:
-                            script_say_actor("Y con eso lo tendremos listo", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_Y_CON_ESO_LO), &r08_dialogActor);
                         break;
                         default:
                             script_next_dialog_node();
@@ -579,7 +580,7 @@ void r08_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la puerta que da al pasillo");
+                                script_say(txt(R08_SAY_ES_LA_PUERTA_QUE));
                                 break;
                             default:
                                 end_script();
@@ -620,7 +621,7 @@ void r08_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Esta ventana al exterior impide que la gente haga uso fraudulentos con los ordenadores");
+                                script_say(txt(R08_SAY_ESTA_VENTANA_AL_EXTERIOR));
                                 break;
                             default:
                                 end_script();
@@ -637,7 +638,7 @@ void r08_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Los ordenadores del instituto siguen siendo unos 486");
+                                script_say(txt(R08_SAY_LOS_ORDENADORES_DEL_INSTITUT));
                                 break;
                             default:
                                 end_script();
@@ -649,13 +650,13 @@ void r08_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No tengo tiempo para jugar ahora");
+                                script_say(txt(R08_SAY_NO_TENGO_TIEMPO_PARA));
                             break;
                             case 1:
-                                script_say("He de aprobar las asignaturas que me quedan para conseguir el dinero");
+                                script_say(txt(R08_SAY_HE_DE_APROBAR_LAS));
                             break;
                             case 2:
-                                script_say("Ademas ese ordenador tiene el virus Barrotes");
+                                script_say(txt(R08_SAY_ADEMAS_ESE_ORDENADOR_TIENE));
                             break;
                             default:
                                 end_script();
@@ -672,10 +673,10 @@ void r08_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un manual de Q-Basic para MS-DOS");
+                                script_say(txt(R08_SAY_UN_MANUAL_DE_Q));
                             break;
                             case 1:
-                                script_say("Aprenda a programar desde el juego Gorillas al Snake");
+                                script_say(txt(R08_SAY_APRENDA_A_PROGRAMAR_DESDE));
                             break;
                             default:
                                 end_script();
@@ -687,10 +688,10 @@ void r08_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No me hace falta");
+                                script_say(txt(R08_SAY_NO_ME_HACE_FALTA));
                             break;
                             case 1:
-                                script_say("Yo ya me pas‚ a programar en C");
+                                script_say(txt(R08_SAY_YO_YA_ME_PASE));
                             break;
                             default:
                                 end_script();
@@ -707,7 +708,7 @@ void r08_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Parece que est  jugando a alg£n tipo de juego de estrategia");
+                                script_say(txt(R08_SAY_PARECE_QUE_ESTA_JUGANDO));
                                 break;
                             default:
                                 end_script();
@@ -719,10 +720,10 @@ void r08_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("No puedo usarlo");
+                                script_say(txt(R08_SAY_NO_PUEDO_USARLO));
                             break;
                             case 1:
-                                script_say("El friki est  jugando");
+                                script_say(txt(R08_SAY_EL_FRIKI_ESTA_JUGANDO));
                             break;
                             default:
                                 end_script();
@@ -740,21 +741,21 @@ void r08_update_room_script()
                             case 0:
                                 begin_script();
                                 if (is_game_flag(NERD_COSTUME_PLAYING_FLAG))
-                                    script_say("Supuestamente est  disfrazado de mi");
+                                    script_say(txt(R08_SAY_SUPUESTAMENTE_ESTA_DISFRAZAD));
                                 else
-                                    script_say("Este chaval es el rarito del instituto");
+                                    script_say(txt(R08_SAY_ESTE_CHAVAL_ES_EL));
                                 break;
                             case 1:
                                 if (is_game_flag(NERD_COSTUME_PLAYING_FLAG))
                                 {
-                                    script_say("Creo que esto va a ser material para mis pesadillas");
+                                    script_say(txt(R08_SAY_CREO_QUE_ESTO_VA));
                                     end_script();
                                 }
                                 else
-                                script_say("Siempre esta metido en su mundo b‚lico y de juegos de rol");
+                                script_say(txt(R08_SAY_SIEMPRE_ESTA_METIDO_EN));
                             break;
                             case 2:
-                                script_say("No parece que tenga muchos amigos");
+                                script_say(txt(R08_SAY_NO_PARECE_QUE_TENGA));
                             break;
                             default:
                                 end_script();
@@ -770,7 +771,7 @@ void r08_update_room_script()
                                     script_move_player(214, 126);
                                 else
                                 {
-                                    script_say("Ya me ha sido de suficiente ayuda");
+                                    script_say(txt(R08_SAY_YA_ME_HA_SIDO));
                                     end_script();
                                 }
                                 break;
@@ -794,11 +795,11 @@ void r08_update_room_script()
                                         begin_script();
                                         if (!is_game_flag(NERD_HELP_FLAG))
                                         {
-                                            script_say_actor("¨Y qu‚ hago con eso?", &r08_dialogActor);
+                                            script_say_actor(txt(R08_ACT_Y_QUE_HAGO_CON), &r08_dialogActor);
                                             end_script();
                                         }
                                         else
-                                            script_say_actor("Podr¡a servir como pelo, pero el color es muy claro", &r08_dialogActor);
+                                            script_say_actor(txt(R08_ACT_PODRIA_SERVIR_COMO_PELO), &r08_dialogActor);
                                     break;
                                     default:
                                         end_script();
@@ -812,7 +813,7 @@ void r08_update_room_script()
                                         begin_script();
                                         if (!is_game_flag(NERD_HELP_FLAG))
                                         {
-                                            script_say_actor("¨Para qu‚ me das esto?", &r08_dialogActor);
+                                            script_say_actor(txt(R08_ACT_PARA_QUE_ME_DAS), &r08_dialogActor);
                                             end_script();
                                         }
                                         else
@@ -828,7 +829,7 @@ void r08_update_room_script()
                                         set_game_flag(BRAIN_COSTUME_FLAG);
                                     break;
                                     case 3:
-                                        script_say_actor("­Perfecto! Usaremos esto para el disfraz", &r08_dialogActor);
+                                        script_say_actor(txt(R08_ACT_PERFECTO_USAREMOS_ESTO_PARA), &r08_dialogActor);
                                     break;
                                     case 4:
                                         start_script(R08_COSTUME_COMPLETE_SCRIPT);
@@ -845,7 +846,7 @@ void r08_update_room_script()
                                         begin_script();
                                         if (!is_game_flag(NERD_HELP_FLAG))
                                         {
-                                            script_say_actor("¨Para qu‚ me das esto?", &r08_dialogActor);
+                                            script_say_actor(txt(R08_ACT_PARA_QUE_ME_DAS), &r08_dialogActor);
                                             end_script();
                                         }
                                         else
@@ -861,7 +862,7 @@ void r08_update_room_script()
                                         set_game_flag(SHIRT_COSTUME_FLAG);
                                     break;
                                     case 3:
-                                        script_say_actor("­Muy bien! Esto servir  para el disfraz", &r08_dialogActor);
+                                        script_say_actor(txt(R08_ACT_MUY_BIEN_ESTO_SERVIRA), &r08_dialogActor);
                                     break;
                                     case 4:
                                         start_script(R08_COSTUME_COMPLETE_SCRIPT);
@@ -878,7 +879,7 @@ void r08_update_room_script()
                                         begin_script();
                                         if (!is_game_flag(NERD_HELP_FLAG))
                                         {
-                                            script_say_actor("¨Para qu‚ me das esto?", &r08_dialogActor);
+                                            script_say_actor(txt(R08_ACT_PARA_QUE_ME_DAS), &r08_dialogActor);
                                             end_script();
                                         }
                                         else
@@ -894,7 +895,7 @@ void r08_update_room_script()
                                         set_game_flag(JEANS_COSTUME_FLAG);
                                     break;
                                     case 3:
-                                        script_say_actor("­Oh si! Esto nos vendr  bien para el disfraz", &r08_dialogActor);
+                                        script_say_actor(txt(R08_ACT_OH_SI_ESTO_NOS), &r08_dialogActor);
                                     break;
                                     case 4:
                                         start_script(R08_COSTUME_COMPLETE_SCRIPT);
@@ -911,11 +912,11 @@ void r08_update_room_script()
                                         begin_script();
                                         if (!is_game_flag(NERD_HELP_FLAG))
                                         {
-                                            script_say_actor("Oye, no me molestes", &r08_dialogActor);
+                                            script_say_actor(txt(R08_ACT_OYE_NO_ME_MOLESTES), &r08_dialogActor);
                                             end_script();
                                         }
                                         else
-                                            script_say_actor("Mmm. Se parece un poco a tu camiseta pero no lo suficiente", &r08_dialogActor);
+                                            script_say_actor(txt(R08_ACT_MMM_SE_PARECE_UN), &r08_dialogActor);
                                     break;
                                     default:
                                         end_script();
@@ -927,19 +928,19 @@ void r08_update_room_script()
                                 switch (rand() % 4)
                                 {
                                     case 0:
-                                        script_say_actor("No me interrumpas. Estoy jugando", &r08_dialogActor);
+                                        script_say_actor(txt(R08_ACT_NO_ME_INTERRUMPAS_ESTOY), &r08_dialogActor);
                                     break;
                                     case 1:
-                                        script_say_actor("No quiero eso", &r08_dialogActor);
+                                        script_say_actor(txt(R08_ACT_NO_QUIERO_ESO), &r08_dialogActor);
                                     break;
                                     case 2:
-                                        script_say_actor("Me est s desconcentrando", &r08_dialogActor);
+                                        script_say_actor(txt(R08_ACT_ME_ESTAS_DESCONCENTRANDO), &r08_dialogActor);
                                     break;
                                     case 3:
-                                        script_say_actor("No me des tus trastos", &r08_dialogActor);
+                                        script_say_actor(txt(R08_ACT_NO_ME_DES_TUS), &r08_dialogActor);
                                     break;
                                     case 4:
-                                        script_say_actor("D‚jame. Estoy concentrado en el juego", &r08_dialogActor);
+                                        script_say_actor(txt(R08_ACT_DEJAME_ESTOY_CONCENTRADO_EN), &r08_dialogActor);
                                     break;
                                 }
                                 end_script();
@@ -956,10 +957,10 @@ void r08_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("­Vaya! ­Si tambi‚n hay un 386!");
+                                script_say(txt(R08_SAY_VAYA_SI_TAMBIEN_HAY));
                                 break;
                             case 1:
-                                script_say("­Viva la educaci¢n p£blica!");
+                                script_say(txt(R08_SAY_VIVA_LA_EDUCACION_PUBLICA));
                             break;
                             default:
                                 end_script();
@@ -971,10 +972,10 @@ void r08_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Mmmm, no");
+                                script_say(txt(R08_SAY_MMMM_NO));
                                 break;
                             case 1:
-                                script_say("Despu‚s de tener un Pentium en casa un 386 se me hace tortuga");
+                                script_say(txt(R08_SAY_DESPUES_DE_TENER_UN));
                             break;
                             default:
                                 end_script();
@@ -991,7 +992,7 @@ void r08_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("àjala en el futuro hagan sillas de ordenador m s c¢modas y que sirvan para largas sesiones de juego");
+                                script_say(txt(R08_SAY_OJALA_EN_EL_FUTURO));
                                 break;
                             default:
                                 end_script();
@@ -1010,13 +1011,13 @@ void r08_update_room_script()
                             )
                         {
                             set_game_flag(NERD_SIDE_FLAG);
-                            script_say_actor("Creo que ya tengo todo lo que necesito", &r08_dialogActor);
+                            script_say_actor(txt(R08_ACT_CREO_QUE_YA_TENGO), &r08_dialogActor);
                         }
                         else
                             end_script();
                     break;
                     case 1:
-                        script_say_actor("Voy a prepararme el disfraz y me presentar‚ a tu examen", &r08_dialogActor);
+                        script_say_actor(txt(R08_ACT_VOY_A_PREPARARME_EL), &r08_dialogActor);
                     break;
                     case 2:
                         game_fade_out(FADE_SLOW_SPEED);
@@ -1034,30 +1035,30 @@ void r08_update_room_script()
                         script_wait(10);
                     break;
                     case 5:
-                        script_say_actor("­Ha estado chupado!", &r08_dialogActor);
+                        script_say_actor(txt(R08_ACT_HA_ESTADO_CHUPADO), &r08_dialogActor);
                     break;
                     case 6:
                         script_wait(6);
                     break;
                     case 7:
-                        script_say_actor("Disfrazado as¡, nadie se ha dado cuenta de que no eras t£", &r08_dialogActor);
+                        script_say_actor(txt(R08_ACT_DISFRAZADO_ASI_NADIE_SE), &r08_dialogActor);
                     break;
                     case 8:
-                        script_say("Salta a la vista");
+                        script_say(txt(R08_SAY_SALTA_A_LA_VISTA));
                     break;
                     case 9:
                         script_play_sound(sd_approved);
                     break;
                     case 10:
-                        script_say_actor("­Tienes la asignatura aprobada!", &r08_dialogActor);
+                        script_say_actor(txt(R08_ACT_TIENES_LA_ASIGNATURA_APROBAD), &r08_dialogActor);
                         set_game_flag(HISTORY_APPROVED_FLAG);
                     break;
                     case 11:
                         stop_player_animation();
-                        script_say("Emm...");
+                        script_say(txt(R08_SAY_EMM));
                     break;
                     case 12:
-                        script_say("Gracias");
+                        script_say(txt(R08_SAY_GRACIAS));
                     break;
                     case 13:
                         if (is_game_flag(MATH_APPROVED_FLAG) && is_game_flag(HISTORY_APPROVED_FLAG) && is_game_flag(PE_APPROVED_FLAG))
@@ -1066,13 +1067,13 @@ void r08_update_room_script()
                     break;
                     case 14:
                         if (is_game_flag(MATH_APPROVED_FLAG) && is_game_flag(HISTORY_APPROVED_FLAG) && is_game_flag(PE_APPROVED_FLAG))
-                            script_say("­Genial! ­Ya he aprobado todo!");
+                            script_say(txt(R08_SAY_GENIAL_YA_HE_APROBADO));
                         else
                             roomScript.step++;
                     break;
                     case 15:
                         change_player_dir(DIR_RIGHT);
-                        script_say("Casi que me voy de aqu¡ antes de que esto se ponga raro");
+                        script_say(txt(R08_SAY_CASI_QUE_ME_VOY));
                     break;
                     case 16:
                         script_move_player(320, 104);
@@ -1093,49 +1094,49 @@ void r08_update_room_script()
                 {
                     case 0:
                         begin_script();
-                        script_say_actor("­Vamos!", &r08_dialogActor);
+                        script_say_actor(txt(R08_ACT_VAMOS), &r08_dialogActor);
                     break;
                     case 1:
                         script_wait(10);
                     break;
                     case 2:
                         begin_script();
-                        script_say_actor("­Morid malditos!", &r08_dialogActor);
+                        script_say_actor(txt(R08_ACT_MORID_MALDITOS), &r08_dialogActor);
                     break;
                     case 3:
                         script_wait(10);
                     break;
                     case 4:
                         begin_script();
-                        script_say_actor("Odio a todos mis enemigos", &r08_dialogActor);
+                        script_say_actor(txt(R08_ACT_ODIO_A_TODOS_MIS), &r08_dialogActor);
                     break;
                     case 5:
                         script_wait(10);
                     break;
                     case 6:
                         begin_script();
-                        script_say_actor("Os odio tanto como a mis compa¤eros de clase", &r08_dialogActor);
+                        script_say_actor(txt(R08_ACT_OS_ODIO_TANTO_COMO), &r08_dialogActor);
                     break;
                     case 7:
                         script_wait(5);
                     break;
                     case 8:
                         begin_script();
-                        script_say_actor("Y odio a los profesores...", &r08_dialogActor);
+                        script_say_actor(txt(R08_ACT_Y_ODIO_A_LOS), &r08_dialogActor);
                     break;
                     case 9:
                         script_wait(5);
                     break;
                     case 10:
                         begin_script();
-                        script_say_actor("Y odio a aquella chica que me llam¢ raro", &r08_dialogActor);
+                        script_say_actor(txt(R08_ACT_Y_ODIO_A_AQUELLA), &r08_dialogActor);
                     break;
                     case 11:
                         script_wait(5);
                     break;
                     case 12:
                         begin_script();
-                        script_say_actor("Un dia voy a llevar un fusil al instituto y voy a...", &r08_dialogActor);
+                        script_say_actor(txt(R08_ACT_UN_DIA_VOY_A), &r08_dialogActor);
                     break;
                     case 13:
                         set_game_flag(NERD_ERROR_FLAG);
@@ -1149,7 +1150,7 @@ void r08_update_room_script()
                         script_wait(5);
                     break;
                     case 16:
-                        script_say_actor("Pero sobretodo odio Windows", &r08_dialogActor);
+                        script_say_actor(txt(R08_ACT_PERO_SOBRETODO_ODIO_WINDOWS), &r08_dialogActor);
                     break;
                     case 17:
                         script_wait(20);

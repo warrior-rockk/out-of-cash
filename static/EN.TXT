@@ -1,0 +1,1003 @@
+Nothing remarkable
+I can't see anything.
+Nothing special.
+Nothing of interest
+No interest
+Nothing to see here
+Not needed
+It's good where it is
+I'm not going to fill the inventory with useless junk either
+I don't want to take it
+It's better than not
+I don't want to accumulate junk
+It's fine as it is
+Not for opening
+No need to open it
+No need to open it
+Not to close
+No need to close it
+No need to close it
+Doesn't seem to work
+It doesn't go well together
+Does nothing
+Those things don't go together
+I prefer to keep it
+I'd better keep it
+He doesn't want it
+I don't know if he want to talk
+Better to be quiet
+I think that doesn't speak
+I've run out of words.
+I don't think he'll answer
+Things don't talk
+I have nothing to say to him.
+I don't need to move it
+It's okay like that!
+I don't feel like moving it
+No need to move
+Better be still
+No
+I don't think it's moving
+It isn't necessary
+I don't have anything programmed
+I prefer not
+I don't know what you intend to happen
+I think that doesn't work
+I don't have to do everything you say either...
+Long time ago, on the year 1995 in any city
+Our protagonist walks carefree\ndown the street like any other day
+Nothing seems to worry him in life until\na poster powerfully calls his attention
+ 
+Click to start
+GAME IS PAUSED
+Error starting the timer module
+Error starting the mouse
+Error starting the keyboard
+Error starting the sound
+Error setting graphics mode
+Invalid or missing file GDATA.DAT
+Invalid or missing file PDATA.DAT
+Invalid or missing file IDATA.DAT
+Invalid or missing file MDATA.DAT
+Invalid or missing file SDATA.DAT
+Error writing save file
+Error reading save file
+Incompatible save file version
+Invalid or missing file %s
+Error accessing non-existent object index
+Out Of Cash\n \nProgrammed by Warrior\n \nWarcom Soft.2025
+A game by
+Warrior
+Programming
+Graphics
+Music
+Sound 
+Executive producer
+Emm... Warrior
+Associate Producer
+Umm Warrior?
+Marketing
+Ah yes! Warrior
+Accounting
+CASIO calculator
+Quality control
+Quality Whaat?
+Special thanks
+Cris Cros\nProfesor Pixel\nJota\nMeraki\nLuqquino
+Thanks for playing!
+I can't fit any more items\n in the inventory...
+Answers sheet
+Bath Mat
+Black Brain
+Black Clock
+Book
+Book sheets
+Brain
+Califications
+Cassette
+Quarter
+Empty cartridge
+Folder
+Cartridge full
+Full folder
+Gel
+Guitar
+Jeans
+Key
+Scalpel
+Money
+Oat
+Paint bucket
+Photocopy
+Schedule
+Sheet
+T-shirt
+Spatula
+Clock
+Viscous oats
+They are the answers to the mathematics exam
+It's the mat of the bathroom
+A black painted brain
+The star-shaped kitchen clock painted black
+Drips paint yet
+"You also get out of the sport"
+Chapter 1: Laziness is your ally
+Chapter 2: Take Care of Your Knees
+Chapter 3: Sports Diseases
+Everything that involves an effort can be postponed
+Recent studies show the relationship between playing sports and the deterioration of your knees
+The best way to get rid of sport is with an illness that prevents you from doing it
+Leave for tomorrow what you don't want to do today
+A healthy body is a rested body
+Skin diseases can have a lumpy and in some cases viscous texture
+I have torn out the sheets of the book that I found interesting
+They are the sheets torn from the sports book
+Could this be the brain of some former student?
+It may be a good idea to paint the brain
+But there's not enough paint on the cartridge to paint it
+These are my high school califications
+I have approved everything!
+He failed Mathematics, History and Physical Education
+But I've already passed:
+Mathematics
+History
+e History
+and Physical Education
+Physical Education
+A cassette of the last "The Repeat Offenders" record
+A one quarter coin
+It's not a fortune but it's a start
+An empty printer ink cartridge
+A very nice green folder
+A printer ink cartridge
+Looks like it has ink yet
+It's very solid. I can't with my hands
+I would need to use something
+I would have to open the cartridge somehow to be able to use the ink inside
+The folder is filled with the sheets of the sports book
+A bottle full of shower gel
+Looks pretty slimy
+Guitar
+I hope no one needed these pants...
+The key to the maintenance warehouse
+A sharp scalpel
+29 bucks and 75 pennies that my father has given me for passing the subjects
+I'm one quarter away from being able to buy the concert ticket!
+A box of oat flakes
+It says that they are flakes but to me they look like grains
+These oat grains are a little dry
+I should mix them with something
+An empty and open printer ink cartridge
+Cartridge has no ink to paint it
+An open printer ink cartridge with ink
+It's a bucket of black paint
+The idea of painting the star clock is not a bad one
+But I don't need as much paint for it and I'm sure I need it for something else
+A photocopy of the Dragon Ball series
+And I think it's Goku's!
+It's a photocopy of Dragon Ball with the high school schedule printed above
+It is the high school schedule printed on both sides
+Not that I want it. I'm not going to class
+An empty sheet
+I have a t-shirt of the same color
+That's it?
+Is that what you think?
+Did you expect that by pairing a watch with a t-shirt it would become a star t-shirt?
+Like some kind of magic?
+That by bringing it closer, his silhouette is transferred?
+I don't think so 
+A kitchen spatula for applying concoctions
+Or anything viscous
+A stupid star-shaped kitchen clock 
+A t-shirt with a black star printed in the middle
+Now it is nailed to mine
+It's the oat flakes mixed with the shower gel
+They have formed a lumpy viscous mass
+You don't want to touch this dough with your hands
+Need something to apply it to
+Now I have a nice brain painted black
+The star-shaped clock is now covered in black paint
+And the paint stains yet...
+I was able to open the cartridge and it is full of black ink
+The ink-covered clock has left a star-shaped stain on the t-shirt
+The oat flakes mixed with the gel have formed a viscous lumpy mass
+I have put the sheets of the sports book in the folder
+The idea of stuffing myself with oats is not bad but, what is the reason for doing it?
+If I put this lumpy mass on my body, maybe I can simulate a disease
+But I shouldn't do this here
+AT LAST!
+I ALREADY HAVE THE MONEY FOR THE TICKET!
+I was able to open the cartridge but it has no ink
+I don't think it helps me much
+Door
+Poster
+Stationery
+High School
+Store
+It's the front door to my house
+Zurraspa Productions presents:
+"The Repeat Offenders" in concert
+Introducing their last live album
+Entrance fee: 30 bucks
+I have to get the money somehow
+That's where you go to stationery
+That's where you to my high school
+My trusted computer store
+Here I buy my Pentium 100 for a good price
+Nah, I already spent all my money on the Pentium
+Also I need everything I get to go to the concert
+Did I read correctly?
+Concert of "The Repeat Offenders"!
+Cool!
+Introducing new album
+Cool!!
+30 bucks for ticket
+Not cool!
+30 bucks for ticket? I don't have that much money
+Well, not so much and not so little... I'm out of cash!
+But I have to go to that concert at all costs
+I have to get the money somehow!
+Guitar
+Stereo
+Door
+Cassette
+Spider
+Drum
+Thing
+Glasses
+Cd
+Poster
+Drawers
+Couch
+Computer
+Figures
+Empty cartridge
+Printer
+Book 1
+Book 3
+Magazine
+Book 2
+Window
+My Sonora brand guitar
+My frustrated attempt to be a rock star
+It's better to stay in the case
+For my sake, and for the sake of music
+Is my brand new Hifi Stereo
+The stereo is running
+With double platen, radio tuner and graphic equalizer
+Amazing!
+Now it have a tape inside
+There is no cassette inside to listen to
+The tape has snagged
+Tape has already been snagged
+It's the door leading to the corridor
+It's always open
+I have no secrets for my parents...
+It's a cassette of the last album that "The Repeaters Offenders" has taken out
+The last purchase I was able to make when I had money
+It's my exclusive spider figure from the He-man series
+BY THE POWER OF GREYSKULL!
+I don't think that a spider toy would be very useful
+It's my drum from my drummer ages
+In that time, I had not yet discovered rock
+I left the drum a long time ago
+I don't know what that could be...
+It shines a little and seems to be glued to the floor...
+I can't catch it
+It's very glued to the floor
+Eureka! With the spatula I was able to take it off
+It's a quarter coin!
+It has very little surface to leverage
+I need something wider
+They are my glasses for near, for far and for reading
+I also wear them when using contact lenses
+I don't think I need them
+With this 320x240 VGA resolution the pixels are like bricks
+A friend brought to school what they call compact disc
+It's supposed to be the music format of the future
+As at the moment I have nothing to reproduce it so I have it hanging there because it shines
+It's ok there
+Its brightness drives away mosquitoes
+My other favorite group: Los de Marras
+I have a feeling that this group is going to do very well in the future
+It's better attached to the wall
+These drawers keep nothing but trash
+There is nothing of interest inside
+How many kids can afford to have a couch in their room?
+I don't have time to rest
+I have to figure out how to get money for the concert ticket
+My brand new 100Mhz Pentium
+I recently installed Windows 95
+But I still prefer my old MS-DOS
+I hate Windows...
+They are my figures of the Knights of the Zodiac Limited Edition
+Look how those chromes shine...
+I'd rather leave them here!
+It's going to be my retirement
+It's the ink cartridge of the printer
+But it's empty
+My injection printer
+It only has a black ink cartridge
+With the lid open I see the ink cartridge
+But it has no ink left
+No ink left
+Also I have some problems with the Windows 95 drivers and it doesn't work
+Even if I put ink on that printer, it doesn't work well
+What do you want? To take the entire printer with me?
+Already open
+Already closed
+"The Forbidden Age"
+by Torcuato Luca de Tena
+I had enough of reading it at school
+"MSDOS for Dummies"
+by Dan Gookin
+Not needed
+I am not MS-DOS dummy
+"You also get out of the sport"
+by DIEGO MARADONA
+It is a musical store magazine
+But I no longer have money to buy any records
+With no money to buy, not much interest
+The window overlooking my alley
+Again the alley dogs making noise
+Good thing I don't record podcasts
+I better leave it closed
+Even if I don't record podcasts, I appreciate the silence
+And how do I get the money for the concert?
+Have to find out...
+Mirror
+Door
+Flowers
+Figure
+Kitchen
+Picture
+Room
+Street
+Lamp
+The game programmer has been so lazy as not to program the reflexes...
+Another mirror with unprogrammed reflection...
+With how little it costs to program the reflexes...
+The door is closed
+It's the door that leads to the bathroom
+Already open
+Already closed
+A vase with flowers whose fragrance existed a long time ago
+It's a figure of an elephant
+My mother always said that having an elephant with its trunk facing the entrance, attracts money
+And here you have me... With no money for the concert...
+This is the kitchen
+It may seem strange, but I've been in this house my whole life and I don't know where that door leads
+Cannot open. It has always been closed
+This painting is the only thing of value in the whole house
+I think my father painted it
+The door to the bedroom
+The door to the street
+To freedom!!
+I should think about how to get the concert money before I leave home
+A lamp to create a cozy corner
+We never turn it on
+Gel
+Closet
+Sink
+Mirror
+Towel
+Bath Mat
+Switch
+Door
+A bottle of shower gel
+It looks very viscous...
+The classic closet of the bathroom where you end up accumulating hundreds of products
+Already open
+Already closed
+Don't forget to wash your hands before returning to work...
+I don't have dirty hands
+You should not wet oat grains with water
+You should use something more viscous
+The game programmer has been so lazy as not to program the reflexes...
+Another mirror with unprogrammed reflection...
+With how little it costs to program the reflexes...
+This towel has been in the family for many years
+We should think about washing it...
+The mat to dry your feet after the shower
+It's also a nest of microbes and mold
+There is something pleasurable about the sound of an actuating switch being
+The door is closed
+The bathroom door leading to the corridor
+Already open
+Already closed
+Corridor
+Fridge
+Dad
+Trash
+Kitchen paper
+Oven
+Spatula
+Kitchen clock
+Oat box
+Closet
+Why are you always reading the newspaper?
+Why is there a room we never open?
+I have to ask you something...
+What did I have to do to give me the money?
+I HAVE ALREADY APPROVED EVERYTHING!
+Whatever...
+There's a concert I want to go to...
+Can I have some dough, man?
+Forget about it...
+Pleeaseee... I'm very excited
+You really don't want to be the best father?
+Come on!! I will do anything!
+But it's just that mathematics is very difficult!
+But history sucks!
+Physical Education? What it's usefulness?
+Fuck...
+You go through that door into the corridor
+The kitchen fridge is filled with delicious food
+I'm not hungry 
+I think I have more memories of my father reading the newspaper than than playing with me
+I already have the money. I don't need to talk to him
+Ejem... Dad?
+Let's see 
+Ugh... I'd better talk to my dad first before showing him the notes
+You still need to pass:
+Mathematics
+History
+e History
+Physical education
+y Physical education
+Until you approve everything, I don't give you the money
+Son, put away your things.
+I'm reading. Don't interrupt me
+I did not want that at all.
+Very nice, but for you
+Don't bother son
+The trash can where we throw the kitchen garbage
+It's empty
+I just threw out the trash recently
+A kitchen roll
+It's weird that it's in the kitchen
+Hmm...It's smells like pizza yet
+If I'm hungry, I would make me a pizza
+If you intend to carbonize the clock, it's not a good idea
+If you're trying to carbonize the brain, it's not a good idea
+A spatula for confectionery
+It is used to spread chocolate on cakes, for example
+Or anything viscous
+A star-shaped kitchen clock that my parents bought on a trip
+A box of oat flakes
+Kitchen closet
+Already open
+Already closed
+Congratulations son!
+In the end, with work and effort, goals are achieved
+Here's the money
+But, Dad, there are only 29 bucks and 75 pennies here
+The concert ticket is worth 30!
+Son, take what you're given and sigh for what's left
+You motherf...
+That mouth...
+In life, you have to be informed, boy
+And newspapers is the only way to find out the truth
+And not those bullshit things they say on TV
+If I told you I'd have to kill you
+Besides, I don't know
+That's your mother matters
+Until I see your califications don't believe it
+Pass Mathematics, History y Physical education and I will give you the money
+It's from my favorite group
+They just put out a record and come to the city to present it
+The problem is that I have no money and the ticket is worth 30 bucks
+You will be the best father in the world if you give me the money
+Neither in your dreams
+Moderate your language, youthful boy!
+Mmmm...
+Let's make a deal.
+If you pass the subjects you failed, I will give you the money
+You must pass Mathematics, History and Physical Education
+It is your obligation to learn mathematics
+To face the future you have to know the past well
+Son
+Physical Education is a subject as respectable and important as the other
+Besides, you are getting fatty
+Door
+Folders
+Stationery material
+Photocopies
+Paper
+Printer
+Cartridge
+Printed paper
+Mouse
+Monitor
+Dependent
+Nice stationery...
+Can I take a folder?
+What are these photocopies you have?
+What is the printer for?
+Can you print me a schedule?
+I don't need anything, thanks.
+I like to take a Dragon Ball photocopy
+I have no money
+No interest in that, thanks
+Thank you
+It is a family business of many years ago and we put a lot of love into it
+We want our customers to always be satisfied
+Of course
+We're so confident in our folders that you can take one with you to try out
+We also print school schedules for free
+They are photocopies of the anime series of the moment: Dragon Ball
+They are highly coveted for their collector value
+Besides, people like to trace and paint them themselves
+We have an agreement with the collegue and we print the schedules to those who need it
+We do it at no cost to students
+I'll print it out for you right now
+Oh wow! I think there's already a printed schedule from before
+Ummm... sorry, I ran out of sheets in the printer
+Ummm... sorry, the printer tells me cartridge error
+You got it 
+Wait!... better than not, thank you
+If I print the schedule on the photocopy of Dragon Ball I will damaged it
+Each photocopy is worth one dime
+Sorry. I can't give you a photocopy
+It is a very precious item
+Door
+Hey! What do you have there?
+Excuse me but you can't take Dragon Ball photocopies without paying
+Nothing. I have the school schechule sheet that you have printed for me
+If you don't have any money, I prefer for returning it to me!
+Oh, excuse me. I didn't remember
+Nice folders to put sheets in
+And very high quality and finishes
+You can get one for free to try it out and make sure it's quality
+The clerk said I can only take one for free
+We're so confident in our folders that you can take one for free to try it out
+I've always loved stationery and the things they sell on it
+But I'm not interested in anything you have here!
+All our material is top notch and at incredible prices
+These are photocopies with drawings from the Dragon Ball series
+Every kid in high school knows that the cool thing is to have these photocopies
+For one dime, you can take the one you like the most
+I replaced the printer sheet with a photocopy of Dragon Ball
+It's the paper that is loaded in the printer
+A regular A4...
+It is the ink cartridge of the printer
+Looks full
+Looks empty
+It's the stationery's printer
+I better keep it
+There is already a cartridge in the printer
+The printer has printed the high school schedule on both sides
+The printer has printed the high school schedule on top of the Dragon Ball photocopy
+As the cartridge had no ink, the printer took out the photocopy of Dragon Ball without any damage
+As the cartridge had no ink, the printer took out the sheet without printing anything
+It's the mouse of the stationery computer
+It's the monitor of the stationery computer
+It's the helpful stationery dependent
+Hi! How can I help you?
+Thaaaaank youuuuu
+I must keep as much money as I can to buy the ticket
+Oh... Thank you, but I wouldn't know what to do with this
+Very kind, but I don't need it
+No thanks, we don't use those kinds of items
+Ummm, I am not interested
+You may need it more than me
+Hi! Welcome to our stationery
+Hi! Welcome back
+See what you need and ask what you want
+I'm Here to help
+Door
+Lock
+Mat
+Key
+Picture
+Window
+Bulletin Board
+Clash Photo
+Bench
+The high school door
+The sadness that it gives me to see it in the mornings and the joy of seeing it when I leave
+I see through the lock that the key is stuck inside
+It seems that the key has fallen to the mat on the other side
+The mat is very far out and does not reach as far as the key can fall
+If I put the scalpel through the lock, it will fall to the ground and I will not be able to retrieve the key
+The key has already fallen on the mat
+Eureka! The key has fallen on the mat
+The spatula is too large and does not fit through the keyhole
+It's the door of the maintenance cabinet
+The Door is locked
+The door is locked and I don't have the key
+The door is locked with a key
+Already open
+Already closed
+This are my califications
+I don't want hurt them
+It's too thin
+These answers are too valuable to use here!
+It's too valuable to use here!
+I put the mat under the door
+It's fine where it is
+The key to the maintenance closet door rests on the mat
+A picture of a high school photograph surrounded by trees and gardens
+Now it's all concrete
+It's the door to the computers classroom
+It's the window of the computers classroom
+So you can see if there is any computer available
+It's the door to the science classroom
+The high school bulletin board
+Private math classes are given. Contact: 555-5555
+Rock music band looking for lead guitarist with own equipment
+Vote for Carlos for class delegate. When there is only one candidate, there is only one choice
+It's the door that leads to the bathroom
+It's the door to the locker room
+It is the school photograph of the 57th generation of teachers
+A herd of dinosaurs is what they are...
+I don't think I've ever sat on this bench
+It's the door to the physical education teacher's office
+Door
+Blackboard
+Notes
+Brain
+Sink
+Test tubes
+Sheets
+Cup
+Scalpel
+Laboratory material
+It's the door that leads to the high school hallway
+I think that in that formula they have forgotten that they carry one
+Notes about some science class that I can't understand
+At least the handwriting is nice
+A human brain floating in formaldehyde
+Sad analogy of the effeversity of thought
+I readed it on a napkin
+Buajj....
+You can smell yet the last experiment they poured into the drain
+I have always been fascinated by laboratory material
+I think it comes from the frustration that my parents would not let me play with Quimicefa
+Sheets and sheets filled with scribbles that would mean something to someone
+This sink is pristine
+A laboratory flask for mixing
+This scalpel is very sharp
+Miscellaneous laboratory material with no apparent interest
+Door
+Window
+Computer
+Manual
+Nerd
+Chair
+What game are you playing?
+So, you will help me to pass the history exam?
+Are you using the computer room to play games?
+I don't bother you
+The ultimate strategy game is Civilization
+You seem to be very good at strategy games
+I prefer point and click games
+I don't want to distract you
+Don't you have a bit of an obsession with historical wars?
+If you're so good at the history, Couldn't you help me?
+Very interesting
+If you help me, you can tell people that we're friends
+If you help me, I will go for an afternoon snack with milk and biscuits at your house
+If you help me, I wil teach you how to do cool levels for DOOM
+Well, forget it...
+What do I need for the costume?
+Great, Thank you!
+I'm playing Age of Empires!
+The Ultimate Strategy Game
+I'm using all my war knowledge to make perfect game
+I love to play that i'm a warlord and crush my enemies
+My therapist says it channels the hatred I have inside
+If you want you can play with me
+Or come to my house and I will show you more games I have
+Or we can have a snack and play Dragons and Dungeons
+I have a campaign that I think is the bes...
+ENOUGH!
+No interest in that, thanks.
+Whatever
+And you told your parents to buy you the computer to study
+Touche
+I love strategy games
+Everything to do with history and wars
+And destroy enemy armies with my great power
+And don't think I'm just playing. I love reading history books and reading feats of great battles
+I also love it
+And I don't just play, I love reading history books and reading feats of great battles
+Who plays that kind of games these days?
+Don't believe it.
+I think it's a very healthy hobby
+And it's not like I'm going to the school armed with a rifle
+No, no... I won't be okay...
+I need to pass the history exam
+Of course my friend! We can meet at my house and teach you everything you need to know
+Hmm... I was thinking better about another way to help
+What do you mean?
+I was thinking about you taking the exam for me
+But...
+I don't wanna get in trouble...
+Don't worry! I've got it all figured out. You dress up as me and pass the exam
+No one notices!
+I don't know... I don't see it...
+Oh! Really?
+Okay, I will help you!
+Get me something to disguise myself as you and I will take the exam
+Yes, I help you
+You know...
+Get something for the hair
+Get a t-shirt like yours
+a t-shirt like yours
+Get some pants similar to yours
+and some pants similar to yours
+And with that we'll have it ready
+It is the door leading to the corridor
+This window to the outside prevents people from fraudulently using computers
+The institute's computers are still 486
+I have no time for games
+I have to pass the remaining subjects to get the money
+In addition, that computer has the Barrotes virus
+A Q-Basic manual for MS-DOS
+Learn to program from the game Gorillas to Snake
+No, I don't need it.
+I've already started programming in C
+Looks like he is playing some kind of strategy game
+I can't use it
+The nerd is playing
+He's supposedly disguised as me
+This kid is the high school weirdo
+I think this is going to be material for my nightmares
+He is always involved in his world of books and role-playing games
+Doesn't seem to have many friends
+It's been helpful enough for me
+And what do I do with that?
+It could serve as hair, but the color is very light
+Why are you giving me this?
+Perfect! We'll use this for the costume
+All right! This will serve for the costume
+Oh yeah! This will do us good for the costume
+Don't bother me
+Hmm. Looks a little like your t-shirt but not enough
+Don't interrupt me. I'm playing
+I don't want that 
+You are deconcentrating me
+Don't give me your junk
+Leave me alone. I'm focused on the game
+Wow! If there is also a 386!
+Long live public education!
+Mmmm... no. 
+After having a Pentium at home, a 386 feels like a turtle
+Hopefully in the future make computer chairs more fashionable and that they serve for long gaming sessions
+I already have everything I need.
+I'm going to prepare the costume and take your exam
+Piece of cake!
+Disguised like you, no one has noticed
+Who would say
+You have approved the subject!
+Umm... 
+Thank you
+Great! I've already passed everything!
+I'm almost out of here before this gets weird!
+Come on!
+Die damned!
+I hate all my enemies
+I hate you as much as I hate my classmates
+And I hate teachers...
+And I hate that girl who called me weird
+One day I'm going to take a rifle to school and I'm going to...
+But most of all I hate Windows
+Door
+Bench
+Locker
+T-shirt
+Books
+Poster
+Shoes
+Bag
+Trousers
+Box
+It is the door that leads to the high school hallway
+A bench to sit on and be able to dress
+I like to stand on my foot
+A red t-shirt very similar to mine
+A regular high school locker
+Already open
+Already closed
+They look like books of some subjects
+I have no interest in having those books
+A nice Village People poster
+Buaj...These sneakers smell awful
+Some student's bag
+Which do you take me for? I am not a thief
+A high school standard locker
+Perfectly folded jeans
+I use the same brand
+Who keeps an empty box in a locker?
+A normal high school locker
+A classic high school locker
+It's locked. Cannot be opened
+And I don't have much interest in opening it either
+Door
+Switch
+Spider web
+Paint Bucket
+Broom
+Box
+Closet
+Through that door you go to the high school hallway
+What is the function of this switch?
+Who's to say there could be spiders in this clean maintenance room
+A black paint bucket
+I don't understand why there are so many empty boxes in this game...
+I not sure but say it's a broom
+It looks like the cabinet where the maintenance staff keeps the material
+Already open
+Already closed
+Door
+World Ball
+Stuff
+Mug
+Teacher
+You won't be able to approve me physical education?
+Why does physical education have to count in grades?
+Regards from McClane
+But I hate swimming
+10 laps? Who do you think I am, Aquaman?
+Ah but, Do we have a pool in this school?
+And there's nothing else I can do to pass?
+What about the skin disease?
+So, Do I have to pass an arcade swimming test?
+Bah... water for the ducks
+I have no money
+No interest in that, thanks.
+Sir, you already know well what is necessary
+All students have to pass the last test of the course to pass
+The test consists of doing 10 laps on the pool without stopping
+And you haven't done it so far
+The hard work and physical strength that physical education teaches
+are some of the most important and necessary values that you will find in life
+Besides, your are getting fatty
+Mac, who?
+And I hate complaining people awithout discipline
+And in case you don't understand the irony, I mean you
+We have been practicing long all year for this test
+and all students are able to do it
+If you have attended class...
+Um... yeah...
+The discipline and hard work done by this institute has achieved great things
+From the financing of the Olympic pool that we have
+to the luxurious teachers' lounge
+No, you know
+All students must pass the aquatic test to pass
+Unless...
+Unless?
+Unless for some type of infectious skin disease it prevents you from using the pool facilities
+It is possible not to perform the swim test due to some type of infectious skin disease that prevents you from using the pool facilities
+In that case, the student will have to do a work about sport to pass
+Don't say silly
+In true point and click games there are no arcade mini-games
+That goes against the philosophy of the adventure player
+It is the door that leads to the high school hallway
+Our pale blue dot condensed on a desk object
+Various things that belong to the PE teacher
+I'm not going to touch the teacher's stuff
+I don't want to piss him off...
+I expected it to be the classic cup of: To the best gym teacher
+But it's just a regular cup
+Looks like a good inventory item, but I don't need it
+This teacher looks more like a terrorist from the Die Hard film
+YIPPEE KI YAY MOTHERFUCKER!
+Now that I have passed I don't need any of him
+Excuse me, teacher
+I don't know why you gives me this
+This is not an appropriate way to present a work about sport
+Only people who have an illness that prevents them from testing have to do a work
+Here 's the work about the sport
+All right, Good job
+You have the subject approved
+And hope you get better
+Great! I've already passed everything!
+Don't interrupt me. I'm correcting
+I don't know why you gives me that
+No, Thanks
+I didn't ask for anything
+That's for you
+Emm... Teacher?
+I'm afraid I won't be able to do the swim test
+I got an ugly rash on my leg
+Of course son! Don't worry
+That doesn't look good and should be examined by a doctor
+And don't worry about the test
+Bring me a work about sport and I will approve the subject
+Door
+Mirror
+Paper dispenser
+Sink
+Hole
+What do you mean by grade and subject?
+I really need the answers of Maths topics of first grade
+What are you doing in there?
+Do you already have the answers for History first grade?
+I need first grade History answers
+Is this wc occupied?
+s this wc still occupied?
+Bye
+But this is not very legal, isn't?
+How I can trust that the answers are correct?
+Terrific! I need the answers of Maths of first grade
+Terrific! I need first grade History answers
+Thanks, but no thanks.
+But I don't have any money, bro
+Is there anything you can accept in exchange for the answers?
+Very expensive...I wait for sales
+Tell me grade and subject and I'll get you answers to the exams
+100% guaranteed or we refund the money, bro
+Dude, I'm all about making people happy
+I get the answers for the exams of the high school
+In exchange for a small economic compensation, of course
+You have to live from something, dude
+This wc is reserved for business tasks
+Look for another one for your affairs, bro
+Dude, legality is a very subjective and blurred concept in today's consumer society
+Besides, these answers are not the worst thing that you can buy you in a high school bathroom, bro
+Man, if you're on a wc looking for answers to exams is that you're desperate
+Right now, I'm your best option
+Oki doki, it's 10 bucks
+Sorry dude, I'm out of first grade History answers
+It seems that it is one of the difficult subjects and they have already bought me all the ones they have
+Bad luck kid
+No money, no answers
+Hmmm
+You know, my main motivation is money
+But don't think I'm so shallow
+I also have very exquisite tastes
+I like movies
+Comics
+And especially manga and anime
+If you could get me some of that, maybe we can come to an agreement
+It is the door that leads to the high school hallway
+The game programmer has been so lazy as not to program the reflexes...
+Another mirror with unprogrammed reflection...
+With how little it costs to program the reflexes...
+A Paper dispenser
+As unuseful as its ability to dry
+I prefer don't
+This paper cuts rather than dries
+Will anyone wash their hands in this school?
+I should not wet oat grains with water
+I should use something more viscous
+A toilet with all the hygienic conditions you could expect
+Ugh... I was going to wait to finish the adventure but I couldn't wait anymore
+Looks like there's someone inside this toilet...
+I don't need anything more from this guy
+Hello?
+Course and subject?
+Why should I give him this photocopy of Dragon Ball?
+Sorry...
+What do you want, dude?
+You said you liked manga, right?
+Well, I have this exclusive photocopy of Dragon Ball for you
+A PHOTOCOPY OF DRAGON BALL?
+Dude, you're rocks!. I love Dragon Ball!
+Give me and give you the answers to the Maths exam
+Wow thank you! In addition is from Goku's!
+Here are the answers
+Thank you!
+Great! I've already passed everything!
+With these answers I have already passed the maths exam
+I must keep as much money as I can to buy the ticket
+Dude! What do I want this for?
+Pass, bro
+No way
+No, thanks
+For you, dude
+The door of this toilet has a suspicious hole...
+Busy!
+Sorry!
+with
+to
+Go to
+Look at
+Take
+Talk to
+Use
+Give
+Open
+Close

@@ -1,0 +1,1003 @@
+Nada destacable
+No veo nada
+Nada de especial
+Nada interesante
+Sin inter‚s
+No hay nada que ver
+No lo necesito
+Est  bien donde est 
+Tampoco voy a llenar el inventario de trastos in£tiles
+No quiero llev rmelo
+Mejor que no
+No quiero acumular trastos
+Est  bien como est 
+No es para abrir
+No es necesario abrirlo
+No hace falta abrirlo
+No es para cerrar
+No es necesario cerrarlo
+No hace falta cerrarlo
+No parece que funcione
+No va bien juntas
+No hace nada
+Esas cosas no combinan
+Prefiero qued rmelo
+Mejor me lo guardo
+No lo quiere
+No s‚ si quiere hablar
+Mejor estar callado
+Creo que eso no habla
+Me he quedado sin palabras
+No creo que conteste
+Las cosas no hablan
+No tengo nada que decirle
+No necesito moverlo
+Est  bien as¡
+No me apetece moverlo
+No hace falta mover
+Est  mejor quieto
+No
+No creo que se mueva
+No es necesario
+No tengo nada programado
+Prefiero que no
+No s‚ que pretendes que suceda
+Creo que eso no funciona
+Tampoco tengo que hacer todo lo que digas...
+Corr¡a el a¤o 1995 en una ciudad cualquiera
+Nuestro protagonista pasea despreocupado\npor la calle como cualquier otro d¡a
+Nada parece importarle en la vida hasta\nque una noticia llama poderosamente su atenci¢n
+(SIN BLANCA)
+Haz click para comenzar
+JUEGO EN PAUSA
+Error iniciando el modulo timer
+Error iniciando el mouse
+Error iniciando el teclado
+Error iniciando el sonido
+Error seteando modo grafico
+Archivo GDATA.DAT invalido o inexistente
+Archivo PDATA.DAT invalido o inexistente
+Archivo IDATA.DAT invalido o inexistente
+Archivo MDATA.DAT invalido o inexistente
+Archivo SDATA.DAT invalido o inexistente
+Error escribiendo el archivo de guardado
+Error leyendo el archivo de guardado
+Version de archivo de guardado incompatible
+Archivo %s invalido o inexistente
+Error accediendo a indice de objecto no existente
+Out Of Cash\n(Sin Blanca)\n \nProgramado por Warrior\n \nWarcom Soft.2025
+Un juego de:
+Warrior
+Programaci¢n
+Gr ficos
+M£sica
+Sonido
+Productor ejecutivo
+Emm... Warrior
+Productor asociado
+Umm ¨Warrior?
+Marketing
+­Ah si! Warrior
+Contabilidad
+Calculadora Casio
+Control de calidad
+Control de...¨qu‚?
+Agradecimientos especiales
+Cris Cros\nProfesor P¡xel\nJota\nMeraki\nLuqquino
+GRACIAS POR JUGAR
+No me caben mas objetos\n en el inventario...
+Hoja respuestas
+Alfombrilla
+Cerebro Negro
+Reloj Negro
+Libro
+Hojas libro
+Cerebro
+Notas
+Casete
+Moneda
+Cartucho vac¡o
+Carpeta
+Cartucho lleno
+Carpeta llena
+Gel
+Guitarra
+Pantalones
+Llave
+Escalpelo
+Dinero
+Avena
+Bote pintura
+Fotocopia
+Horario
+Hoja
+Camiseta
+Esp tula
+Reloj
+Avena viscosa
+Son las respuestas del examen de matem ticas
+Es la alfombrilla del ba¤o
+Un cerebro pintado de negro
+El reloj de cocina en forma de estrella pintado de negro
+A£n gotea la pintura
+"Del deporte tambi‚n se sale"
+Cap¡tulo 1: La pereza es tu aliada
+Cap¡tulo 2: Cuida tus rodillas
+Cap¡tulo 3: Enfermedades deportivas
+Todo aquello que supone un esfuerzo es susceptible de aplazarlo
+Recientes estudios demuestran la relaci¢n entre hacer deporte y el deterioro de tus rodillas
+La mejor manera de librarse del deporte es con una enfermedad que te impida realizarla
+Deja para ma¤ana lo que no quieras hacer hoy
+Un cuerpo sano es un cuerpo descansado
+Las enfermedades de la piel pueden presentar una textura grumosa y en algunos casos viscosa
+He arrancado las hojas del libro que me parec¡an interesantes
+Son las hojas arrancadas del libro de deporte
+¨Ser  este cerebro de alg£n antiguo alumno?
+Puede ser buena idea pintar el cerebro
+Pero en el cartucho no hay suficiente pintura para pintarlo
+Son mis notas del instituto
+­He aprobado todo!
+He suspendido Matem ticas, Historia y Educaci¢n F¡sica
+Pero ya he aprobado:
+Matem ticas
+Historia
+e Historia
+y Educaci¢n F¡sica
+Educaci¢n F¡sica
+Un casete del £ltimo disco de "Reincidientes"
+Una moneda de 100 pesetas
+No es una fortuna pero por algo se empieza
+Un cartucho de tinta de impresora vac¡o
+Una carpeta verde muy bonita
+Un cartucho de tinta de impresora
+Parece que a£n tiene tinta
+Est  muy duro. No puedo con las manos
+Necesitar¡a utilizar algo
+Deberia abrir de alguna forma el cartucho para poder usar la tinta de dentro
+La carpeta est  llena de las hojas del libro de deporte
+Un bote lleno de gel de ducha
+Parece bastante viscoso
+Guitarra
+Espero que nadie necesitara estos pantalones...
+La llave del almac‚n de mantenimiento
+Un escalpelo afilado
+4900 pelas que mi padre me ha dado por aprobar las asignaturas
+­Me faltan 100 pesetas para poder comprar la entrada!
+Una caja de copos de avena
+Pone que son copos pero a mi me parecen granos
+Estos granos de avena est n un poco secos
+Deber¡a mezclarlos con algo
+Un cartucho de tinta de impresora vac¡o y abierto
+El cartucho no tiene tinta para pintarlo
+Un cartucho de tinta de impresora abierto y con tinta
+Es un bote de pintura negra
+La idea de pintar el reloj en forma de estrella no es mala
+Pero no necesito tanta pintura para ello y seguro que me hace falta para otra cosa
+Una fotocopia de la serie Dragon Ball
+­Ademas creo que es de Goku!
+Es una fotocopia de Dragon Ball con el horario del instituto impreso por encima
+Es el horario del instituto impreso por ambas caras
+No s‚ para que lo quiero. No pienso ir a clase
+Una hoja vac¡a
+Yo tengo una camiseta del mismo color
+¨Ya est ?
+¨Eso es lo que se te ocurre?
+¨Esperabas que por juntar un reloj con una camiseta se convierta en una camiseta con estrella?
+¨Asi por arte de magia?
+¨Que por acercarlo se transfiera su silueta?
+Creo que no
+Una esp tula de cocina para aplicar mejunges
+O cualquier cosa viscosa
+Un est£pido reloj de cocina en forma de estrella
+Una camiseta con una estrella negra impresa en medio
+Ahora si que es clavadita a la m¡a
+Son los copos de avena mezclados con el gel de ducha
+Han formado una masa viscosa grumosa
+No querr¡a tocar esta masa con las manos
+Necesitar¡a algo con lo que aplicarlo
+Ahora tengo un bonito cerebro pintado de negro
+El reloj con forma de estrella ahora est  cubierto de pintura negra
+Y la pintura a£n mancha...
+He podido abrir el cartucho y est  lleno de tinta negra
+El reloj cubierto de tinta ha dejado una mancha en la camiseta en forma de estrella
+Los copos de avena mezclados con el gel han formado una masa viscosa y grumosa
+He metido las hojas del libro de deporte en la carpeta
+La idea de pringarme con avena no es mala pero, ¨cual es el motivo de hacerlo?
+Si me pongo esta masa grumosa en el cuerpo quiz s pueda simular una enfermedad
+Pero no deber¡a hacer esto aqu¡
+­POR FIN!
+­YA TENGO EL DINERO PARA LA ENTRADA!
+He podido abrir el cartucho pero no tiene tinta
+No creo que me sirva de mucho
+Puerta
+Cartel
+Papeler¡a
+Instituto
+Tienda
+Es la puerta de entrada a mi casa
+Zurraspa Producciones presenta:
+"Reincidientes" en concierto
+Presentando su £ltimo disco en directo
+Precio de la entrada: 5000 pesetas
+Tengo que conseguir el dinero como sea
+Por all¡ se va a la papeler¡a
+Por ah¡ se va hacia mi instituto
+Mi tienda de ordenadores de confianza
+Aqui me compr‚ mi Pentium 100 por un buen precio
+Nah, ya me gast‚ todo mi dinero en el Pentium
+Adem s todo el que consiga lo necesito para ir al concierto
+¨He le¡do bien?
+­Concierto de "Reincidientes"!
+­Mola!
+Presentando nuevo disco
+­­Mola!!
+5000 pelas la entrada
+­No mola!
+¨5000 pelas la entrada? Yo no tengo tanto dinero
+Bueno, ni tanto ni tan poco... ­Estoy sin blanca!
+Pero he de ir a ese concierto a toda costa
+­Tengo que conseguir el dinero como sea!
+Guitarra
+Minicadena
+Puerta
+Casete
+Ara¤a
+Tambor
+Cosa
+Gafas
+Cd
+Poster
+Cajones
+Sof 
+Ordenador
+Figuras
+Cartucho vac¡o
+Impresora
+Libro 1
+Libro 3
+Revista
+Libro 2
+Ventana
+Mi guitarra marca Sonora
+Mi intento frustado de ser una estrella del rock
+Es mejor que se quede en la funda
+Por mi bien, y por el bien de la m£sica
+Es mi minicadena Hifi £ltimo modelo
+La minicadena est  en marcha
+Con doble pletina, sintonizador de radio y equalizador gr fico
+­Alucina!
+Ahora tiene una cinta dentro
+No hay ning£n casete dentro para escuchar
+La cinta se ha enganchado
+Ya se ha enganchado la cinta
+Es la puerta que da al pasillo
+Siempre est  abierta
+No tengo secretos para mis padres...
+Es un casete de lo £ltimo que ha sacado "Reincidientes"
+La £ltima compra que pude hacer cuando ten¡a dinero
+Es mi figura exclusiva de ara¤a de la serie He-man
+­POR EL PODER DE GREYSKULL!
+No creo que una ara¤a de juguete sea de mucha utilidad
+Es mi tambor de mi ‚poca de tamborilero
+En la ‚poca que lo tocaba todav¡a no hab¡a descubierto el rock
+Ya dej‚ el tambor hace mucho tiempo
+No s‚ que puede ser eso...
+Brilla un poco y parece estar pegado al suelo...
+No consigo cogerlo
+Est  muy pegado al suelo
+­Eureka! Con la esp tula lo he podido despegar
+­Es una moneda de 100 pesetas!
+Tiene muy poca superficie para hacer palanca
+Necesito algo mas ancho
+Son mis gafas de cerca, de lejos y para leer
+Tambi‚n las uso cuando llevo lentillas
+No creo que las necesite
+Con esta resolucion VGA de 320x240 los p¡xeles son como pu¤os
+Un amigo trajo al instituto esto que llaman compact disc
+Se supone que va a ser el formato musical del futuro
+Como de momento no tengo nada para poder reproducirlo lo tengo ah¡ colgado porque brilla
+Ah¡ est  bien
+Su brillo ahuyenta a los mosquitos
+Mi otro grupo favorito: Los de Marras
+Tengo el presentimiento que a este grupo le va a ir muy bien en el futuro
+Est  mejor enganchado a la pared
+Estos cajones no guardan mas que porquer¡a dentro
+No hay nada de inter‚s dentro
+¨Cuantos chavales pueden permitirse tener un sofa en su habitaci¢n?
+No tengo tiempo para descansar
+He de averiguar como conseguir dinero para la entrada del concierto
+Mi flamante Pentium a 100Mhz
+Le he instalado hace poco Windows 95
+Pero sigo prefiriendo mi viejo MS-DOS
+Odio windows...
+Son mis figuras de los Caballeros del Zod¡aco edici¢n limitada
+Mira como brillan esos cromados...
+Prefiero dejarlos aqu¡
+Van a ser mi jubilaci¢n
+Es el cartucho de tinta de la impresora
+Pero est  vac¡o
+Mi impresora de inyecci¢n
+Solo tiene cartucho de tinta negra
+Con la tapa abierta veo el cartucho de tinta
+Pero no le queda tinta
+No le queda tinta
+Adem s tengo unos problemas con los controladores de Windows 95 y no me funciona
+Aunque le ponga tinta a esa impresora no funciona bien
+¨Que quieres que me lleve la impresora entera?
+Ya est  abierta
+Ya est  cerrada
+"La edad prohibida"
+de Torcuato Luca de Tena
+Ya tuve bastante con leerlo en el colegio
+"MSDOS para Dummies"
+por Dan Gookin
+No lo necesito
+Yo no soy dummy de MS-DOS
+"Del deporte tambi‚n se sale"
+por Diego Maradona
+Es un cat logo musical de la tienda Tipo
+Pero ya no tengo dinero para comprarme ning£n disco
+Sin dinero para comprar, no tiene mucho inter‚s
+La ventana que da a mi callej¢n
+Otra vez los perros del callej¢n haciendo ruido
+Menos mal que no me dedico a grabar podcasts
+Mejor la dejo cerrada
+Aunque no grabe podcasts aprecio el silencio
+¨Y como consigo el dinero para el concierto?
+Tengo que averiguarlo...
+Espejo
+Puerta
+Flores
+Figura
+Cocina
+Cuadro
+Habitaci¢n
+Calle
+L mpara
+El programador del juego ha sido tan vago como para no programar los reflejos...
+Otro espejo con reflejo sin programar...
+Con lo poco que cuesta programar los reflejos...
+La puerta est  cerrada
+Es la puerta que da al ba¤o
+Ya est  abierta
+Ya est  cerrada
+Un jarr¢n con flores cuya fragancia se existingu¢ hace mucho tiempo
+Es una figura de un elefante
+Mi madre siempre decia que tener un elefante con la trompa orientada a la entrada, atra¡a el dinero
+Y aqu¡ me tienes... Sin dinero para el concierto...
+Es la cocina
+Puede parecer extra¤o, pero llevo en esta casa toda mi vida y no s‚ a donde lleva esa puerta
+No se puede abrir. Siempre ha estado cerrada
+Este cuadro es la £nica cosa de valor en toda la casa
+Creo que lo pint¢ mi padre
+La puerta que da a la habitaci¢n
+La puerta que da a la calle
+­­A la libertad!!
+Deber¡a pensar en como conseguir el dinero del concierto antes de irme de casa
+Una l mpara para crear un rinc¢n acogedor
+Nunca la encendemos
+Gel
+Armario
+Lavabo
+Espejo
+Toalla
+Alfombrilla
+Interruptor
+Puerta
+Un bote de gel de ducha
+Parece muy viscoso...
+El cl sico armario del ba¤o donde acabas acumulando cientos de productos
+Ya est  abierto
+Ya est  cerrado
+No olviden lavarse las manos antes de reincorporarse al trabajo...
+No tengo las manos sucias
+No deberia mojar los granos de avena con agua
+Deber¡a usar algo mas viscoso
+El programador del juego ha sido tan vago como para no programar los reflejos...
+Otro espejo con reflejo sin programar...
+Con lo poco que cuesta programar los reflejos...
+Esta toalla lleva en la familia muchos a¤os
+Deberiamos pensar en lavarla...
+La alfombrilla para secarte los pies despu‚s de la ducha
+Tambi‚n es un nido de microbios y moho
+Hay algo placentero en el sonido de un interruptor accion ndose
+La puerta est  cerrada
+La puerta del ba¤o que da al pasillo
+Ya est  abierta
+Ya est  cerrada
+Pasillo
+Nevera
+Pap 
+Papelera
+Papel de cocina
+Horno
+Esp tula
+Reloj de cocina
+Caja avena
+Armario
+¨Por qu‚ siempre estas leyendo el peri¢dico?
+¨Por qu‚ hay una habitaci¢n que nunca abrimos?
+Tengo que pedirte una cosa...
+¨Qu‚ ten¡a que hacer para que me des el dinero?
+­YA HE APROBADO TODO!
+Da igual...
+Hay un concierto al que quiero ir...
+¨Me das pasta, viejo?
+En realidad no era nada...
+Vaaa, porfavor... Me hace mucha ilusi¢n
+¨De verdad no quieres ser el mejor padre?
+­­Vengaa!! ­Har‚ lo que sea!
+­Pero es que las Matem ticas son muy dif¡ciles!
+­Pero es que Historia es un rollo!
+¨Educaci¢n F¡sica? ¨Para qu‚ me sirve?
+Pues vaya rollo...
+Por esa puerta se va al pasillo
+La nevera de la cocina rellena de rica comida
+No tengo hambre
+Creo que tengo mas recuerdos de mi padre leyendo el peri¢dico que jugando conmigo
+Ya tengo el dinero. No necesito hablar nada con ‚l
+Ejem... ¨Pap ?
+Veamos...
+Uf... Mejor deber¡a hablar con mi padre primero antes de ense¤arle las notas
+Todav¡a tienes que aprobar:
+Matem ticas
+Historia
+e Historia
+Educaci¢n f¡sica
+y Educaci¢n f¡sica
+Hasta que no lo apruebes todo no te dar‚ el dinero
+Hijo, guarda tus cosas
+Estoy leyendo. No me interrumpas
+No quiero nada de eso
+Muy bonito, pero para ti
+No molestes, hijo
+La papelera donde tiramos la basura de la cocina
+Est  vac¡a
+Acabo de tirar la basura hace poco
+Un rollo de papel de cocina
+Que raro que est‚ en la cocina
+Mmm...A£n huele a pizza
+Si tuviera hambre, me har¡a una pizza
+Si pretend¡as carbonizar el reloj, no es buena idea
+Si pretend¡as carbonizar el cerebro, no es buena idea
+Una esp tula para reposter¡a
+Sirve para extender el chocolate en las tartas, por ejemplo
+O cualquier cosa viscosa
+Un est£pido reloj de cocina en forma de estrella que compraron mis padres de viaje
+Una caja de copos de avena
+Un armario de la cocina
+Ya est  abierto
+Ya est  cerrado
+­Muy bien hijo!
+Al final con trabajo y esfuerzo se consiguen metas
+Aqu¡ tienes el dinero
+Pero pap , aqui solo hay 4900 pelas
+­La entrada del concierto vale 5000!
+Hijo, toma lo que te dan y suspira por lo que queda
+Ser  hijop...
+Esa boca...
+En la vida hay que estar informado, muchacho
+Y el peri¢dico es el £nico modo de enterarme de la verdad
+Y no de esas bazofias que dicen por la tele
+Si te lo dijera tendr¡a que matarte
+Adem s, no lo s‚
+Eso lo lleva tu madre
+Hasta que no vea tus notas no lo creer‚
+Aprueba Matem ticas, Historia y Educaci¢n f¡sica y te dar‚ el dinero
+Es de mi grupo favorito
+Acaban de sacar disco y vienen a la ciudad a presentarlo
+El problema es que no tengo dinero y la entrada vale 5000 pelas
+Ser¡as el mejor padre del mundo si me dejas el dinero
+Ni lo sue¤es
+­Modera tu lenguaje jovenzuelo!
+Mmmm...
+Vamos a hacer un trato
+Si apruebas las asignaturas que has suspendido, te dar‚ el dinero
+Para ello tendr s que aprobar Matem ticas, Historia y Educaci¢n F¡sica
+Es tu obligaci¢n aprender las Matem ticas
+Para afrontar el futuro tienes que conocer bien el pasado
+Hijo
+Educaci¢n F¡sica es una asignatura tan respetable e importante como las dem s
+Adem s te est s poniendo fond¢n
+Puerta
+Carpetas
+Material papeler¡a
+Fotocopias
+Papel
+Impresora
+Cartucho 
+Papel impreso
+Rat¢n
+Monitor
+Dependiente
+Bonita papeler¡a...
+¨Puedo llevarme una carpeta?
+¨Qu‚ son estas fotocopias que ten‚is?
+¨Para qu‚ es la impresora?
+¨Me puedes imprimir un horario?
+No necesito nada, gracias
+Me gustar¡a llevarme una fotocopia de Dragon Ball
+No tengo dinero...
+No me interesa, gracias
+Gracias
+Es un negocio familiar de hace muchos a¤os y le ponemos mucho cari¤o
+Queremos que nuestros clientes est‚n siempre satisfechos
+Por supuesto
+Tenemos tanta confianza en nuestras carpetas que puedes llevarte una para probarla
+Tambi‚n imprimimos los horarios del instituto gratis
+Son fotocopias de la serie anime del momento: Dragon Ball
+Son muy codiciadas por su valor coleccionista
+Adem s a la gente les gusta calcarlas y pintarlas por ellos mismos
+Tenemos un convenio con el instituto e imprimimos los horarios a quien lo necesite
+Lo hacemos sin coste alguno para los alumnos
+Te lo imprimo ahora mismo
+­Oh vaya! Creo que ya hay un horario impreso de antes
+Ummm... Lo siento, me he quedado sin hojas en la impresora
+Ummm... Lo siento, la impresora me dice error de cartucho
+Ya lo tienes
+­Espera!... mejor no, gracias
+Si imprimo el horario sobre la fotocopia de Dragon Ball la voy a estropear
+Cada fotocopia vale 25 pesetas
+Lo siento. No te puedo regalar una fotocopia
+Es un art¡culo muy preciado
+Puerta
+­Oye! ¨Que llevas ah¡?
+Disculpa pero no puedes llevarte las fotocopias de Dragon Ball sin pagar
+Nada. Llevo la hoja del horario del instituto que me has impreso
+Si no tienes dinero te agradecer¡a que me las devolvieras
+Ah si perdona. No me acordaba
+Unas bonitas carpetas para meter folios
+Y de muy alta calidad y acabados
+Puedes llevarte una gratis para probarla y asegurarte de su calidad
+El dependiente ha dicho que solo me puedo llevar una gratis
+Tenemos tanta confianza en nuestras carpetas que puedes llevarte una gratis para probarla
+Siempre me han encantado las papeler¡as y las cosas que venden en ellas
+Pero no me interesa nada de lo que tienen aqu¡
+Todo nuestro material es de primera y a unos precios incre¡bles
+Son unas fotocopias con dibujos de la serie Dragon Ball
+Todo chaval del instituto sabe que lo mas mol¢n es tener estas fotocopias
+Por 25 pesetas puedes llevarte la que mas te guste
+He sustituido las hojas de la impresora por una fotocopia de Dragon Ball
+Es el papel que hay cargado en la impresora
+Un A4 est ndar...
+Es el cartucho de tinta de la impresora
+Parece lleno
+Parece vac¡o
+Es la impresora de la papeler¡a
+Mejor me la guardo
+Ya hay un cartucho en la impresora
+La impresora ha impreso el horario del instituto por las 2 caras
+La impresora ha impreso el horario del instituto encima de la fotocopia de Dragon Ball
+Como el cartucho no tenia tinta, la impresora ha sacado la fotocopia de Dragon Ball sin ning£n da¤o
+Como el cartucho no tenia tinta, la impresora ha sacado el folio sin imprimir nada
+Es el rat¢n del ordenador de la papeler¡a
+Es el monitor del ordenador de la papeler¡a
+Es el servicial dependiente de la papeler¡a
+­Hola! ¨En que te puedo ayudar?
+Graaaacias
+Deber¡a guardarme todo el dinero que pueda para comprar la entrada
+Oh...Gracias, pero no sabr¡a que hacer con esto
+Muy amable, pero no lo necesito
+No gracias, no utilizamos ese tipo de art¡culos
+Ummm, no estoy interesado
+Te puede hacer mas falta que a mi
+­Hola! Bienvenido a nuestra papeler¡a
+­Hola! Bienvenido de nuevo
+Mira todo lo que necesites y pregunta lo que quieras
+Estamos aqu¡ para ayudar
+Puerta
+Cerradura
+Alfombrilla
+Llave
+Cuadro
+Ventana
+Tabl¢n
+Orla
+Banco
+La puerta del instituto
+La tristeza que me da verla por las ma¤anas y la alegr¡a de verla cuando me voy
+Veo por la cerradura que la llave esta metida por dentro
+Parece que la llave ha ca¡do a la alfombrilla por el otro lado
+La alfombrilla est  muy hacia afuera y no llega hasta donde puede caer la llave
+Si meto el escalpelo por la cerradura caer  al suelo y no podr‚ recuperar la llave
+La llave ya ha ca¡do sobre la alfombrilla
+­Eureka! La llave ha ca¡do sobre la alfombrilla
+La esp tula es demasiado grande y no cabe por el ojo de la cerradura
+Es la puerta del armario de mantenimiento
+La puerta est  cerrada
+La puerta est  cerrada y no tengo la llave
+La puerta est  cerrada con llave
+Ya est  abierta
+Ya est  cerrada
+Son mis notas
+No querr¡a da¤arlas
+Es demasiada fina
+Estas respuestas son demasiado valiosas para usarlas aqu¡
+Es demasiado valioso para usarlo aqu¡
+He metido la alfombrilla por debajo de la puerta
+Est  bien donde est 
+La llave de la puerta del almac‚n de mantenimiento reposa sobre la alfombrilla
+Un cuadro de una fotograf¡a del instituto rodeada de arboles y jardines
+Ahora todo es cemento
+Es la puerta del aula de inform tica
+Es la ventana del aula de inform tica
+As¡ puedes ver si hay alg£n ordenador disponible
+Es la puerta al aula de ciencia
+El tabl¢n de anuncios del instituto
+Se dan clases de matem ticas particulares. Contacto 555-5555
+Grupo de m£sica rock busca guitarrista solista con equipo propio
+Vota a Carlos para delegado de clase. Cuando solo hay un candidato, solo hay una elecci¢n
+Es la puerta que da a los ba¤os
+Es la puerta que va a los vestuarios
+Es la orla de la generaci¢n de profesores del 57
+Una manada de dinosaurios es lo que son...
+Creo que nunca me he sentado en este banco
+Es la puerta que da al despacho del profesor de educaci¢n f¡sica
+Puerta
+Pizarra
+Apuntes
+Cerebro
+Pica
+Probetas
+Hojas
+Vaso
+Bistur¡
+Material laboratorio
+Es la puerta que da al pasillo del instituto
+Creo que en esa f¢rmula han olvidado que se llevan una
+Apuntes sobre alguna clase de ciencias que no logro comprender
+Al menos la letra es bonita
+Un cerebro humano flotando en formol
+Triste analog¡a de la efeversencia del pensamiento
+Lo le¡ en una servilleta
+Buajj....
+A£n se puede oler el £ltimo experimento que vertieron al desague
+Siempre he sentido fascinaci¢n por el material de laboratorio
+Creo que viene de la frustaci¢n de que mis padres no me dejaran jugar con el Quimicefa
+Hojas y hojas llenadas de garabatos que significaran algo para alguien
+Esta pica esta impoluta
+Una matraz de laboratorio para realizar mezclas
+Este bistur¡ est  muy afilado
+Material diverso de laboratorio sin ning£n inter‚s aparente
+Puerta
+Ventana
+Ordenador
+Manual
+Friki
+Silla
+¨A qu‚ est s jugando?
+Entonces, ¨me ayudar s a aprobar el ex men de historia?
+¨Est s usando el aula de inform tica para jugar?
+No te molesto
+El juego de estrategia definitivo es el Civilization
+Parece que se te dan muy bien los juegos de estrategia
+Prefiero las aventuras gr ficas
+No te quiero distraer
+No tienes un poco de obsesi¢n con las guerras hist¢ricas
+Si se te da tan bien la historia, ¨no podr¡as ayudarme?
+Muy interesante
+Si me ayudas, puedes decir a la gente que somos amigos
+Si me ayudas, ir‚ una tarde a merendar leche con galletas a tu casa
+Si me ayudas, te ense¤are a hacer niveles chulos para el DOOM
+Bueno, d‚jalo...
+¨Qu‚ necesito para el disfraz?
+Genial, ­Gracias!
+­Estoy jugando al Age of Empires!
+El juego de estrategia definitivo
+Estoy usando todos mis conocimientos de la guerra para hacer partidas perfectas
+Me encanta jugar a ser un se¤or de la guerra y aplastar a mis enemigos
+Mi terapeuta dice que canaliza el odio que tengo dentro
+Si quieres puedes jugar conmigo
+O venir a mi casa y te ense¤o mas juegos que tengo
+O podemos merendar y jugar al Dragones y Mazmorras
+Tengo una campa¤a pensada que es la bomb...
+­BASTA!
+No me interesa, gracias
+Como quieras
+Y t£ le dijiste a tus padres que te compraran el ordenador para estudiar
+Touch‚
+Me encantan los juegos de estrategia
+Todo lo que tenga que ver con la historia y las guerras
+Y destruir ej‚rcitos enemigos con mi gran poder
+Y no te creas que solo juego. Me encanta leer libros de historia y leer haza¤as de grandes batallas
+Tambi‚n me encanta
+Y no solo juego, eh. Me encanta leer libros de historia y leer haza¤as de grandes batallas
+¨Qui‚n juega a eso en estos tiempos?
+No lo creas
+Creo que es una afici¢n muy sana
+Y tampoco es que me vaya a dar un d¡a por entrar al colegio armado con un fusil
+No, no... No estar¡a bien...
+Necesito aprobar el ex men de historia
+­Claro amigo! Podemos quedar en mi casa y te ense¤o todo lo que tienes que saber
+Mmm... estaba pensando mejor en otra manera de ayuda
+¨A qu‚ te refieres?
+Estaba pensando en que hicieras t£ el examen por mi
+Pero...
+¨No ser¡a meterme en un l¡o muy grande?
+­Que va! Lo tengo todo pensado. Te disfrazas de mi y te presentas al examen
+­Nadie lo notar !
+No s‚... No lo veo claro...
+­Oh! ¨En serio?
+De acuerdo, ­te ayudar‚!
+Cons¡gueme algo para disfrazarme de ti y har‚ el examen
+Si, te ayudar‚
+Pues no s‚...
+Consigue algo para el pelo
+Consigue alguna camiseta como las tuyas
+alguna camiseta como las tuyas
+Consigue alg£n pantal¢n parecido al tuyo
+y alg£n pantal¢n parecido al tuyo
+Y con eso lo tendremos listo
+Es la puerta que da al pasillo
+Esta ventana al exterior impide que la gente haga uso fraudulentos con los ordenadores
+Los ordenadores del instituto siguen siendo unos 486
+No tengo tiempo para jugar ahora
+He de aprobar las asignaturas que me quedan para conseguir el dinero
+Ademas ese ordenador tiene el virus Barrotes
+Un manual de Q-Basic para MS-DOS
+Aprenda a programar desde el juego Gorillas al Snake
+No me hace falta
+Yo ya me pas‚ a programar en C
+Parece que est  jugando a alg£n tipo de juego de estrategia
+No puedo usarlo
+El friki est  jugando
+Supuestamente est  disfrazado de mi
+Este chaval es el rarito del instituto
+Creo que esto va a ser material para mis pesadillas
+Siempre esta metido en su mundo b‚lico y de juegos de rol
+No parece que tenga muchos amigos
+Ya me ha sido de suficiente ayuda
+¨Y qu‚ hago con eso?
+Podr¡a servir como pelo, pero el color es muy claro
+¨Para qu‚ me das esto?
+­Perfecto! Usaremos esto para el disfraz
+­Muy bien! Esto servir  para el disfraz
+­Oh si! Esto nos vendr  bien para el disfraz
+Oye, no me molestes
+Mmm. Se parece un poco a tu camiseta pero no lo suficiente
+No me interrumpas. Estoy jugando
+No quiero eso
+Me est s desconcentrando
+No me des tus trastos
+D‚jame. Estoy concentrado en el juego
+­Vaya! ­Si tambi‚n hay un 386!
+­Viva la educaci¢n p£blica!
+Mmmm, no
+Despu‚s de tener un Pentium en casa un 386 se me hace tortuga
+àjala en el futuro hagan sillas de ordenador m s c¢modas y que sirvan para largas sesiones de juego
+Creo que ya tengo todo lo que necesito
+Voy a prepararme el disfraz y me presentar‚ a tu examen
+­Ha estado chupado!
+Disfrazado as¡, nadie se ha dado cuenta de que no eras t£
+Salta a la vista
+­Tienes la asignatura aprobada!
+Emm...
+Gracias
+­Genial! ­Ya he aprobado todo!
+Casi que me voy de aqu¡ antes de que esto se ponga raro
+­Vamos!
+­Morid malditos!
+Odio a todos mis enemigos
+Os odio tanto como a mis compa¤eros de clase
+Y odio a los profesores...
+Y odio a aquella chica que me llam¢ raro
+Un dia voy a llevar un fusil al instituto y voy a...
+Pero sobretodo odio Windows
+Puerta
+Banco
+Taquilla
+Camiseta
+Libros
+Poster
+Zapatillas
+Mochila
+Pantalones
+Caja
+Es la puerta que da al pasillo del instituto
+Un banco para sentarse y poder cambiarse
+Me gusta estar de pie
+Una camiseta roja muy parecida a la m¡a
+Una taquilla com£n de instituto
+Ya est  abierta
+Ya est  cerrada
+Parecen libros de algunas asignaturas
+No tengo ning£n inter‚s en tener esos libros
+Un bonito poster de los Village People
+Buaj...Estas zapatillas huelen fatal
+La mochila de alg£n estudiante
+¨Por qui‚n me tomas? No soy un ladr¢n
+Una taquilla est ndar de instituto
+Unos pantalones vaqueros perfectamente doblados
+Yo uso la misma marca
+¨Quien guardar¡a una caja vac¡a en una taquilla?
+Una taquilla normal de instituto
+Una taquilla cl sica de instituto
+Esta bloqueada. No se puede abrir
+Y tampoco tengo mucho inter‚s en abrirla
+Puerta
+Interruptor
+Telara¤a
+Cubo de pintura
+Escoba
+Caja
+Armario
+Por esa puerta se va al pasillo del instituto
+¨Cual ser  la funci¢n de este interruptor?
+Quien dir¡a que pudiera haber ara¤as en este cuarto de mantenimiento tan aseado
+Un cubo de pintura negra
+No entiendo porque hay tantas cajas vac¡as en este juego...
+No me hagas mucho caso pero dir¡a que es una escoba
+Parece el armario donde el personal de mantenimiento guarda el material
+Ya est  abierto
+Ya est  cerrado
+Puerta
+Bola del mundo
+Cosas
+Taza
+Profesor
+¨No podr¡a aprobarme la educaci¢n f¡sica?
+¨Por qu‚ la educaci¢n f¡sica tiene que contar en las calificaciones?
+Saludos de McClane
+Pero es que odio nadar
+¨10 largos? ¨Pero quien cree que soy, Aquaman?
+Ah pero, ¨tenemos piscina en este instituto?
+¨Y no hay otra cosa que pueda hacer para aprobar?
+¨Que dec¡a de una enfermedad en la piel?
+Entonces ¨Tengo que superar una prueba arcade de nadar?
+Bah... el agua para los patos
+No tengo dinero...
+No me interesa, gracias
+Joven, ya sabe de sobra lo que es necesario
+Todos los alumnos tienen que pasar la £ltima prueba del curso para aprobar
+La prueba consiste en realizar 10 largos de piscina sin detenerse
+Y usted hasta el momento no la ha realizado
+El trabajo duro y la fortaleza f¡sica que ense¤a la educaci¢n f¡sica
+son de los valores mas importantes y necesarios que os encontrar‚is en la vida
+Adem s, se est  poniendo fond¢n
+Mac, ¨qui‚n?
+Y yo odio a la gente quejica y sin disciplina
+Y por si no entiende la iron¡a me refiero a usted
+Hemos estado practicando largos todo el curso para esta prueba
+y todos los alumnos son capaces de realizarla
+Siempre claro que haya acudido a las clases...
+Emm... ya...
+La disciplina y trabajo duro que realiza este instituto ha conseguido grandes cosas
+Desde la financiaci¢n de la piscina ol¡mpica de la que disponemos
+hasta la lujosa sala de profesores
+No, ya lo sabe
+Todos los alumnos deben superar la prueba acu tica para aprobar
+A no ser...
+¨A no ser?
+A no ser que por alg£n tipo de enfermedad cut nea infecciosa le impida usar las instalaciones de la piscina
+Es posible no realizar la prueba de nataci¢n por alg£n tipo de enfermedad cut nea infecciosa que le impida usar las instalaciones de la piscina
+En ese caso el alumno tendr  que realizar un trabajo sobre el deporte para aprobar
+No diga tonter¡as
+En las verdaderas aventuras gr ficas no hay mini-juegos arcade
+Eso va contra la filosof¡a del jugador de aventuras
+Es la puerta que da al pasillo del instituto
+Nuestro peque¤o y p lido punto azul condensado en un objeto de escritorio
+Cosas varias que pertenecen al profesor de educaci¢n f¡sica
+No pienso tocar las cosas del profesor
+Solo me faltar¡a enfadarlo...
+Esperaba que fuera la cl sica taza de: Al mejor profesor de gimnasia
+Pero solo es una taza sin inscripci¢n
+Parece un buen objeto de inventario, pero no me hace falta
+Este profesor parece mas bien un terrorista de la pel¡cula Junga de Cristal
+­YIPPEE KI YAY MOTHERFUCKER!
+Ahora que ya he aprobado no necesito nada de ‚l
+Disculpe profesor...
+No s‚ porque me da esto
+Esta no es manera adecuada de presentar un trabajo sobre el deporte
+Solo las personas que tengan una enfermedad que les impida realizar prueba tienen que hacer un trabajo
+Aqu¡ tiene el trabajo sobre el deporte
+Muy bien, muy buen trabajo
+Tiene usted la asignatura aprobada
+Y que se mejore
+­Genial! ­Ya he aprobado todo!
+No me interrumpa. Estoy corrigiendo
+No s‚ porqu‚ me da eso
+No, gracias
+No le he pedido nada
+Eso para usted
+Emm... ¨Profesor?
+Me temo que no podr‚ hacer la prueba de nataci¢n
+Me ha salido una fea erupci¢n en la pierna
+­Desde luego, hijo! No se preocupe
+Eso no tiene buena pinta y debe ser examinado por un m‚dico
+Y no se preocupe por la prueba
+Entr‚gueme un trabajo sobre el deporte y le aprobar‚ la asignatura
+Puerta
+Espejo
+Dispensador papel
+Lavabo
+Agujero
+¨A que te refieres con curso y asignatura?
+De verdad que necesito las respuestas de M tematicas de 1§ de BUP
+¨Que haces ah¡ dentro?
+¨Ya tienes las respuestas de Historia de 1§ de BUP?
+Necesito las respuestas de Historia de 1§ de BUP
+¨Est  este v ter ocupado?
+¨Sigue este v ter ocupado?
+Hasta luego
+Pero esto no es muy legal ¨no?
+¨Como s‚ que eres de fiar y son correctas las respuestas?
+­Genial! Necesito las respuestas de M tematicas de 1§ de BUP
+­Perfecto! Necesito las respuestas de Historia de 1§ de BUP
+Gracias, pero no, gracias
+Pero es que no tengo dinero, colega
+¨Hay algo que puedas aceptar a cambio de las respuestas?
+Muy caro...Me esperar‚ a rebajas
+Dime curso y asignatura y te consigo respuestas a los ex menes
+100% garantizado o devolvemos el dinero, tronco
+Colega, me dedico a hacer a la gente feliz
+Consigo las respuestas para los ex menes del instituto
+A cambio de una peque¤a compensaci¢n ec¢nomica, por supuesto
+De algo hay que vivir, t¡o
+Este v ter esta reservado para tareas empresariales
+Busc te otro para tus asuntos, colega
+T¡o, la legalidad es un concepto muy subjetivo y difuminado en la sociedad actual de consumo
+Adem s, estas respuestas no son lo peor que te pueden vender en un ba¤o de instituto, colega
+Tio, si est s en un v ter buscando respuestas a ex menes es que est s desesperado
+Ahora mismo soy tu mejor opci¢n
+Dabuten, son 1000 pesetas
+Lo siento colega, se me han acabado las respuestas de Historia de 1§ de BUP
+Parece que es una asignatura de las dif¡ciles y ya me han comprado todas las que ten¡a
+Mala suerte chaval
+Si no hay dinero, no hay respuestas
+Mmmm....
+No s‚, mi principal motivaci¢n es el dinero
+Pero no te creas que soy tan superficial
+Tambi‚n tengo gustos muy exquisitos
+Me gusta el buen cine
+Los c¢mics
+Y sobretodo el manga y el anime
+Si pudieras conseguirme algo de eso, quiz s podemos llegar a un acuerdo
+Es la puerta que da al pasillo del instituto
+El programador del juego ha sido tan vago como para no programar los reflejos...
+Otro espejo con reflejo sin programar...
+Con lo poco que cuesta programar los reflejos...
+Un dispensador de papel
+Tan in£til como su capacidad para secar
+Prefiero que no
+Este papel corta mas que seca
+¨Se lavar  alguien las manos en este instituto?
+No deberia mojar los granos de avena con agua
+Deber¡a usar algo mas viscoso
+Un WC con todas las condiciones higui‚nicas que podr¡as esperar
+Buf... Iba a esperarme a terminar la aventura pero no pod¡a mas
+Parece que hay alguien dentro de este WC...
+Ya no necesito nada de este tipo
+¨Hola?
+¨Curso y asignatura?
+¨Porqu‚ deber¡a darle esta fotocopia de Dragon Ball?
+Perdona...
+¨Qu‚ quieres, t¡o?
+Dec¡as que te gustaba el manga, ¨no?
+Pues tengo esta fotocopia exclusiva de Dragon Ball para ti
+¨UNA FOTOCOPIA DE DRAGON BALL?
+Colega, eres un crack. ­Me encanta Dragon Ball!
+D mela y te dar‚ las respuestas del examen de Matem ticas
+­Wow gracias! ­Encima es de Goku!
+Aqu¡ tienes las respuestas
+­Gracias!
+­Genial! ­Ya he aprobado todo!
+Con estas respuestas ya tengo aprobado el examen de matem ticas
+Deber¡a guardarme todo el dinero que pueda para comprar la entrada
+­Tio! ¨Para que quiero esto?
+Paso, colega
+Nasti de plasti
+No, gracias
+Para ti, tio
+La puerta de este WC tiene un agujero sospechoso...
+­Ocupado!
+­Perd¢n!
+con
+a
+Ir a
+Mirar
+Coger
+Hablar con
+Usar
+Dar
+Abrir
+Cerrar

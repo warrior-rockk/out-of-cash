@@ -11,6 +11,7 @@
 #include <stdint.h>
 #include "engine.h"
 #include "room06.h"
+#include "lang.h"
 
 //Funtion to return the name of hotspot by color code
 void r06_get_hotspot_name(uint8_t colorCode, char *s)
@@ -19,60 +20,60 @@ void r06_get_hotspot_name(uint8_t colorCode, char *s)
     switch(colorCode)
     {
         case r06_door:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R06_STR_PUERTA));
             break;
         case r06_maintLockerLock:
             if (!is_game_flag(MAINT_LOCKER_DOOR_OPEN_FLAG))
             {
-                strcpy(s, "Cerradura");
+                strcpy(s, txt(R06_STR_CERRADURA));
                 break;
             }
             else
                 strcpy(s, "");
         case r06_maintLockerDoor:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R06_STR_PUERTA));
             break;
         case r06_maintLockerBathMat:
             if (is_game_flag(BATH_MAT_IN_DOOR_FLAG) || is_game_flag(BATH_MAT_OUT_DOOR_FLAG))
-                strcpy(s, "Alfombrilla");
+                strcpy(s, txt(R06_STR_ALFOMBRILLA));
             else
                 strcpy(s, "");
             break;
         case r06_maintLockerKey:
             if (is_game_flag(KEY_ON_BATH_MAT_FLAG) && is_game_flag(BATH_MAT_OUT_DOOR_FLAG))
-                strcpy(s, "Llave");
+                strcpy(s, txt(R06_STR_LLAVE));
             else
                 strcpy(s, "");
             break;
         case r06_paint:
-                strcpy(s, "Cuadro");
+                strcpy(s, txt(R06_STR_CUADRO));
             break;
         case r06_computerRoomDoor:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R06_STR_PUERTA));
             break;
         case r06_window:
-                strcpy(s, "Ventana");
+                strcpy(s, txt(R06_STR_VENTANA));
             break;
         case r06_scienceRoomDoor:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R06_STR_PUERTA));
             break;
         case r06_board:
-                strcpy(s, "Tabl¢n");
+                strcpy(s, txt(R06_STR_TABLON));
             break;
         case r06_schoolBathDoor:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R06_STR_PUERTA));
             break;
         case r06_lockerDoor:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R06_STR_PUERTA));
             break;
         case r06_orla:
-                strcpy(s, "Orla");
+                strcpy(s, txt(R06_STR_ORLA));
             break;
         case r06_bench:
-                strcpy(s, "Banco");
+                strcpy(s, txt(R06_STR_BANCO));
             break;
         case r06_PEOfficeRoom:
-                strcpy(s, "Puerta");
+                strcpy(s, txt(R06_STR_PUERTA));
             break;
         default:
             strcpy(s, "");
@@ -239,10 +240,10 @@ void r06_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("La puerta del instituto");
+                                script_say(txt(R06_SAY_LA_PUERTA_DEL_INSTITUTO));
                                 break;
                             default:
-                                script_say("La tristeza que me da verla por las ma¤anas y la alegr¡a de verla cuando me voy");
+                                script_say(txt(R06_SAY_LA_TRISTEZA_QUE_ME));
                                 end_script();
                                 break;
                         }
@@ -275,9 +276,9 @@ void r06_update_room_script()
                                 case 0:
                                     begin_script();
                                     if (!is_game_flag(KEY_ON_BATH_MAT_FLAG))
-                                        script_say("Veo por la cerradura que la llave esta metida por dentro");
+                                        script_say(txt(R06_SAY_VEO_POR_LA_CERRADURA));
                                     else
-                                        script_say("Parece que la llave ha ca¡do a la alfombrilla por el otro lado");
+                                        script_say(txt(R06_SAY_PARECE_QUE_LA_LLAVE));
                                     break;
                                 default:
                                     end_script();
@@ -296,18 +297,18 @@ void r06_update_room_script()
                                             {
                                                 if (is_game_flag(BATH_MAT_OUT_DOOR_FLAG))
                                                 {
-                                                    script_say("La alfombrilla est  muy hacia afuera y no llega hasta donde puede caer la llave");
+                                                    script_say(txt(R06_SAY_LA_ALFOMBRILLA_ESTA_MUY));
                                                     end_script();
                                                 }
                                                 else
                                                 {
-                                                    script_say("Si meto el escalpelo por la cerradura caer  al suelo y no podr‚ recuperar la llave");
+                                                    script_say(txt(R06_SAY_SI_METO_EL_ESCALPELO));
                                                     end_script();
                                                 }
                                             }
                                             else if(is_game_flag(KEY_ON_BATH_MAT_FLAG))
                                             {
-                                                script_say("La llave ya ha ca¡do sobre la alfombrilla");
+                                                script_say(txt(R06_SAY_LA_LLAVE_YA_HA));
                                                 end_script();
                                             }
                                             else
@@ -324,7 +325,7 @@ void r06_update_room_script()
                                         break;
                                         case 4:
                                             set_game_flag(KEY_ON_BATH_MAT_FLAG);
-                                            script_say("­Eureka! La llave ha ca¡do sobre la alfombrilla");
+                                            script_say(txt(R06_SAY_EUREKA_LA_LLAVE_HA));
                                         default:
                                             end_script();
                                             break;
@@ -357,7 +358,7 @@ void r06_update_room_script()
                                     {
                                         case 0:
                                             begin_script();
-                                            script_say("La esp tula es demasiado grande y no cabe por el ojo de la cerradura");
+                                            script_say(txt(R06_SAY_LA_ESPATULA_ES_DEMASIADO));
                                         break;
                                         default:
                                             end_script();
@@ -377,7 +378,7 @@ void r06_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la puerta del armario de mantenimiento");
+                                script_say(txt(R06_SAY_ES_LA_PUERTA_DEL));
                                 break;
                             default:
                                 end_script();
@@ -396,7 +397,7 @@ void r06_update_room_script()
                                 if (is_game_flag(MAINT_LOCKER_DOOR_UNLOCKED_FLAG) && is_game_flag(MAINT_LOCKER_DOOR_OPEN_FLAG))
                                     change_room(MAINT_LOCKER_ROOM_NUM);
                                 else
-                                    script_say("La puerta est  cerrada");
+                                    script_say(txt(R06_SAY_LA_PUERTA_ESTA_CERRADA));
                                 break;
                             default:
                                 end_script();
@@ -412,11 +413,11 @@ void r06_update_room_script()
                                 break;
                             default:
                                 if (!is_game_flag(GOT_KEY_FLAG))
-                                    script_say("La puerta est  cerrada y no tengo la llave");
+                                    script_say(txt(R06_SAY_LA_PUERTA_ESTA_CERRADA_2));
                                 else if (!is_game_flag(MAINT_LOCKER_DOOR_UNLOCKED_FLAG))
-                                    script_say("La puerta est  cerrada con llave");
+                                    script_say(txt(R06_SAY_LA_PUERTA_ESTA_CERRADA_3));
                                 else if (is_game_flag(MAINT_LOCKER_DOOR_OPEN_FLAG))
-                                    script_say("Ya est  abierta");
+                                    script_say(txt(R06_SAY_YA_ESTA_ABIERTA));
                                 else
                                 {
                                     play_sound(sd_doorOpen);
@@ -435,7 +436,7 @@ void r06_update_room_script()
                                 break;
                             default:
                                 if (!is_game_flag(MAINT_LOCKER_DOOR_OPEN_FLAG))
-                                    script_say("Ya est  cerrada");
+                                    script_say(txt(R06_SAY_YA_ESTA_CERRADA));
                                 else
                                 {
                                     clear_game_flag(MAINT_LOCKER_DOOR_OPEN_FLAG);
@@ -473,10 +474,10 @@ void r06_update_room_script()
                                 {
                                     case 0:
                                         begin_script();
-                                        script_say("Son mis notas");
+                                        script_say(txt(R06_SAY_SON_MIS_NOTAS));
                                     break;
                                     default:
-                                        script_say("No querr¡a da¤arlas");
+                                        script_say(txt(R06_SAY_NO_QUERRIA_DANARLAS));
                                         end_script();
                                     break;
                                 }
@@ -486,7 +487,7 @@ void r06_update_room_script()
                                 {
                                     case 0:
                                         begin_script();
-                                        script_say("Es demasiada fina");
+                                        script_say(txt(R06_SAY_ES_DEMASIADA_FINA));
                                     break;
                                     default:
                                         end_script();
@@ -498,7 +499,7 @@ void r06_update_room_script()
                                 {
                                     case 0:
                                         begin_script();
-                                        script_say("Estas respuestas son demasiado valiosas para usarlas aqu¡");
+                                        script_say(txt(R06_SAY_ESTAS_RESPUESTAS_SON_DEMASIA));
                                     break;
                                     default:
                                         end_script();
@@ -510,7 +511,7 @@ void r06_update_room_script()
                                 {
                                     case 0:
                                         begin_script();
-                                        script_say("Es demasiado valioso para usarlo aqu¡");
+                                        script_say(txt(R06_SAY_ES_DEMASIADO_VALIOSO_PARA));
                                     break;
                                     default:
                                         end_script();
@@ -529,7 +530,7 @@ void r06_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("He metido la alfombrilla por debajo de la puerta");
+                                script_say(txt(R06_SAY_HE_METIDO_LA_ALFOMBRILLA));
                                 break;
                             default:
                                 end_script();
@@ -543,7 +544,7 @@ void r06_update_room_script()
                                 begin_script();
                                 if (is_game_flag(GOT_KEY_FLAG))
                                 {
-                                    script_say("Est  bien donde est ");
+                                    script_say(txt(R06_SAY_ESTA_BIEN_DONDE_ESTA));
                                     end_script();
                                 }
                                 else
@@ -570,7 +571,7 @@ void r06_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("La llave de la puerta del almac‚n de mantenimiento reposa sobre la alfombrilla");
+                                script_say(txt(R06_SAY_LA_LLAVE_DE_LA));
                                 break;
                             default:
                                 end_script();
@@ -603,10 +604,10 @@ void r06_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Un cuadro de una fotograf¡a del instituto rodeada de arboles y jardines");
+                                script_say(txt(R06_SAY_UN_CUADRO_DE_UNA));
                                 break;
                             default:
-                                script_say("Ahora todo es cemento");
+                                script_say(txt(R06_SAY_AHORA_TODO_ES_CEMENTO));
                                 end_script();
                                 break;
                         }
@@ -621,7 +622,7 @@ void r06_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la puerta del aula de inform tica");
+                                script_say(txt(R06_SAY_ES_LA_PUERTA_DEL_2));
                                 break;
                             default:
                                 end_script();
@@ -663,10 +664,10 @@ void r06_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la ventana del aula de inform tica");
+                                script_say(txt(R06_SAY_ES_LA_VENTANA_DEL));
                                 break;
                             default:
-                                script_say("As¡ puedes ver si hay alg£n ordenador disponible");
+                                script_say(txt(R06_SAY_ASI_PUEDES_VER_SI));
                                 end_script();
                                 break;
                         }
@@ -681,7 +682,7 @@ void r06_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la puerta al aula de ciencia");
+                                script_say(txt(R06_SAY_ES_LA_PUERTA_AL));
                                 break;
                             default:
                                 end_script();
@@ -725,16 +726,16 @@ void r06_update_room_script()
                                 switch (get_game_var(BULLETIN_BOARD_VAR))
                                 {
                                     case 0:
-                                        script_say("El tabl¢n de anuncios del instituto");
+                                        script_say(txt(R06_SAY_EL_TABLON_DE_ANUNCIOS));
                                         break;
                                     case 1:
-                                        script_say("Se dan clases de matem ticas particulares. Contacto 555-5555");
+                                        script_say(txt(R06_SAY_SE_DAN_CLASES_DE));
                                         break;
                                     case 2:
-                                        script_say("Grupo de m£sica rock busca guitarrista solista con equipo propio");
+                                        script_say(txt(R06_SAY_GRUPO_DE_MUSICA_ROCK));
                                         break;
                                     case 3:
-                                        script_say("Vota a Carlos para delegado de clase. Cuando solo hay un candidato, solo hay una elecci¢n");
+                                        script_say(txt(R06_SAY_VOTA_A_CARLOS_PARA));
                                         break;
                                 }
                                 break;
@@ -757,7 +758,7 @@ void r06_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la puerta que da a los ba¤os");
+                                script_say(txt(R06_SAY_ES_LA_PUERTA_QUE));
                                 break;
                             default:
                                 end_script();
@@ -798,7 +799,7 @@ void r06_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la puerta que va a los vestuarios");
+                                script_say(txt(R06_SAY_ES_LA_PUERTA_QUE_2));
                                 break;
                             default:
                                 end_script();
@@ -840,10 +841,10 @@ void r06_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la orla de la generaci¢n de profesores del 57");
+                                script_say(txt(R06_SAY_ES_LA_ORLA_DE));
                                 break;
                             default:
-                                script_say("Una manada de dinosaurios es lo que son...");
+                                script_say(txt(R06_SAY_UNA_MANADA_DE_DINOSAURIOS));
                                 end_script();
                                 break;
                         }
@@ -858,7 +859,7 @@ void r06_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Creo que nunca me he sentado en este banco");
+                                script_say(txt(R06_SAY_CREO_QUE_NUNCA_ME));
                                 break;
                             default:
                                 end_script();
@@ -875,7 +876,7 @@ void r06_update_room_script()
                         {
                             case 0:
                                 begin_script();
-                                script_say("Es la puerta que da al despacho del profesor de educaci¢n f¡sica");
+                                script_say(txt(R06_SAY_ES_LA_PUERTA_QUE_3));
                                 break;
                             default:
                                 end_script();
