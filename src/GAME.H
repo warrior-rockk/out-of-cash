@@ -57,12 +57,12 @@
 #define HUD_INVENTORY_X         130
 
 #define VERB_SEL_ROW_1_X        20
-#define VERB_SEL_ROW_2_X        VERB_SEL_ROW_1_X + 40
-#define VERB_SEL_ROW_3_X        VERB_SEL_ROW_2_X + 40
+#define VERB_SEL_ROW_2_X        VERB_SEL_ROW_1_X + 38
+#define VERB_SEL_ROW_3_X        VERB_SEL_ROW_2_X + 38
 
 #define VERB_SEL_COL_1_Y        5
-#define VERB_SEL_COL_2_Y        39
-#define VERB_SEL_COL_3_Y        57
+#define VERB_SEL_COL_2_Y        VERB_SEL_COL_1_Y + 18
+#define VERB_SEL_COL_3_Y        VERB_SEL_COL_2_Y + 18
 
 #define SEL_UP_DOWN_X           119
 #define SEL_UP_Y                25

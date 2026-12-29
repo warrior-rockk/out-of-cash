@@ -2050,6 +2050,9 @@ void hud_draw()
     game_write("Mirar", hud.posXVerbSelImage[LOOK], STATUS_BAR_Y + hud.posYVerbSelImage[LOOK], 1, 74, 0);
     game_write("Abrir", hud.posXVerbSelImage[OPEN], STATUS_BAR_Y + hud.posYVerbSelImage[OPEN], 1, 74, 0);
     
+    game_write("Coger", hud.posXVerbSelImage[TAKE], STATUS_BAR_Y + hud.posYVerbSelImage[TAKE], 1, 74, 0);
+
+    game_write("Mover", hud.posXVerbSelImage[MOVE], STATUS_BAR_Y + hud.posYVerbSelImage[MOVE], 1, 74, 0);
     //blits highlight selected verb (using image because haven't smaller font)
     /*if (cursor.selectedVerb == USE_WITH)
         //USE_WITH verb uses same USE highlight image
