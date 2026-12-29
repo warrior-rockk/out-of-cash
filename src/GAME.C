@@ -2045,6 +2045,9 @@ void hud_draw()
     //draws main image
     blit(hud.image, buffer, 0, 0, 0, HUD_Y, hud.image->w, hud.image->h);
 
+    //draws verbs
+    game_write("Mirar", 45, 187, 1, 74, 0);
+
     //blits highlight selected verb (using image because haven't smaller font)
     if (cursor.selectedVerb == USE_WITH)
         //USE_WITH verb uses same USE highlight image
