@@ -1,6 +1,6 @@
 /* Allegro datafile object indexes, produced by grabber v4.2.1, MSVC */
 /* Datafile: d:\Instalables\Proyectos\Programacion DOS\proyectos\out-of-cash\res\GDATA.DAT */
-/* Date: Mon Dec 28 18:27:19 2026 */
+/* Date: Tue Dec 29 12:58:37 2026 */
 /* Do not hand edit! */
 
 #define gd_gamePal                       0        /* PAL  */
@@ -45,5 +45,6 @@
 #define gd_warcomLogo                    39       /* BMP  */
 #define gd_langES                        40       /* DATA */
 #define gd_langEN                        41       /* DATA */
-#define gd_COUNT                         42
+#define gd_terminal11                    42       /* FONT */
+#define gd_COUNT                         43
 
