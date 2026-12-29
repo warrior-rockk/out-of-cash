@@ -82,6 +82,14 @@ int main(int argc, char *argv[])
                 //draw ms-dos club logo
                 draw_sprite(buffer, (BITMAP *)gameDataFile[gd_msdosLogo].dat, (RES_X>>1) - (((BITMAP *)gameDataFile[gd_msdosLogo].dat)->w>>1), (RES_Y>>1) - (((BITMAP *)gameDataFile[gd_msdosLogo].dat)->h>>1));
             break;
+            case LANG_SEL_STATE:
+                game_fade_in();
+                cursor.enabled = true;
+
+                game_update();
+
+                game_write("E: English\nS: Spanish", C_X, C_Y, 4, 31, 0);
+            break;
             case PROLOGUE_STATE:
                 game_fade_in();
                 cursor.enabled = false;
@@ -124,10 +132,6 @@ int main(int argc, char *argv[])
 
                 cursor_update();
                 game_update();
-
-                //TODO: change language on title screen: E = english, S = spanish
-                if (key[KEY_S]) lang_set(LANG_ES, (char *)gameDataFile[gd_langES].dat);
-                if (key[KEY_E]) lang_set(LANG_EN, (char *)gameDataFile[gd_langEN].dat);
 
                 //draw game title
                 draw_sprite(buffer, (BITMAP *)gameDataFile[gd_title].dat, (C_X) - (((BITMAP *)gameDataFile[gd_title].dat)->w>>1), (GAME_TITLE_POS_Y) - (((BITMAP *)gameDataFile[gd_title].dat)->h>>1));
@@ -519,9 +523,20 @@ void game_update()
                 seq.timeCounter = 0;
                 seq.step = 0;
                 game_fade_out(FADE_SLOW_SPEED);
-                game.state = PROLOGUE_STATE;
+                game.state = LANG_SEL_STATE;
                 sfx[SFX_GAME_VOICE].stop = true;
-                stop_music();
+                stop_music();                
+            }
+        break;
+        case LANG_SEL_STATE:
+            //TODO: change language on title screen: E = english, S = spanish
+            if (key[KEY_S]) lang_set(LANG_ES, (char *)gameDataFile[gd_langES].dat);
+            if (key[KEY_E]) lang_set(LANG_EN, (char *)gameDataFile[gd_langEN].dat);
+
+            if (cursor.click || key[KEY_S] || key[KEY_E])
+            {
+                game_fade_out(FADE_SLOW_SPEED);
+                game.state = PROLOGUE_STATE;
                 play_music(md_intro, -1);
                 actualRoom.musicId = md_intro;
             }

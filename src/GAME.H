@@ -137,6 +137,7 @@
 enum gameState{
     LOGO_STATE,
     DOS_LOGO_STATE,
+    LANG_SEL_STATE,
     PROLOGUE_STATE,
     TITLE_STATE,
     INTRO_STATE,
