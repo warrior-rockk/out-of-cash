@@ -18,6 +18,8 @@
 #include "MDATA.H"
 #include "lang.h"
 
+bool gameLangSelected = false;      //selected game language
+
 //translated name of a verb (replaces verbName[] on screen)
 static char *verb_text(int verb)
 {
@@ -38,9 +40,6 @@ static char *verb_text(int verb)
 
 int main(int argc, char *argv[])
 {
-    //language: ES by default, "OUTCASH EN" for English
-    //lang_set((argc > 1 && (argv[1][0] == 'e' || argv[1][0] == 'E') && (argv[1][1] == 'n' || argv[1][1] == 'N')) ? LANG_EN : LANG_ES);
-
     //initialization
     main_init();
     game_init();
@@ -84,10 +83,10 @@ int main(int argc, char *argv[])
             break;
             case LANG_SEL_STATE:
                 game_fade_in();
-                cursor.enabled = true;
-
+                
                 game_update();
 
+                //game_write(txt(GAME_TXT_OUT_OF_CASH_SIN), C_X, C_Y-10, 4, 31, 0);
                 game_write("E: English\nS: Spanish", C_X, C_Y, 4, 31, 0);
             break;
             case PROLOGUE_STATE:
@@ -293,9 +292,9 @@ void main_init()
     //init game tick
     tick_init();
 
-    //set default lang (ES)
+    //default language
     lang_set(LANG_ES, (char *)gameDataFile[gd_langES].dat);
-
+    
     //init debug
     #ifdef DEBUGMODE
         //debug.showDebugInfo = true;
@@ -522,19 +521,26 @@ void game_update()
             {
                 seq.timeCounter = 0;
                 seq.step = 0;
-                game_fade_out(FADE_SLOW_SPEED);
-                game.state = LANG_SEL_STATE;
                 sfx[SFX_GAME_VOICE].stop = true;
                 stop_music();                
+                game_fade_out(FADE_SLOW_SPEED);                
+                if (!gameLangSelected)
+                    game.state = LANG_SEL_STATE;
+                else
+                {                    
+                    game.state = PROLOGUE_STATE;
+                    play_music(md_intro, -1);
+                    actualRoom.musicId = md_intro;
+                }
             }
         break;
         case LANG_SEL_STATE:
-            //TODO: change language on title screen: E = english, S = spanish
             if (key[KEY_S]) lang_set(LANG_ES, (char *)gameDataFile[gd_langES].dat);
             if (key[KEY_E]) lang_set(LANG_EN, (char *)gameDataFile[gd_langEN].dat);
 
-            if (cursor.click || key[KEY_S] || key[KEY_E])
+            if (key[KEY_S] || key[KEY_E])
             {
+                gameLangSelected = true;
                 game_fade_out(FADE_SLOW_SPEED);
                 game.state = PROLOGUE_STATE;
                 play_music(md_intro, -1);
