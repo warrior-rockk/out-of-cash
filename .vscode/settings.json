@@ -3,5 +3,7 @@
         "*.h": "c",
         "*.C": "c"
     },
-    "files.encoding": "cp437"
+    "[c]": {"files.encoding": "cp437" },    
+    "[plaintext]": {"files.encoding": "cp437" }
+    //"files.encoding": "cp437"
 }
