@@ -1,6 +1,6 @@
 /* Allegro datafile object indexes, produced by grabber v4.2.1, MSVC */
 /* Datafile: d:\Instalables\Proyectos\Programacion DOS\proyectos\out-of-cash\res\GDATA.DAT */
-/* Date: Tue Dec 29 12:58:37 2026 */
+/* Date: Tue Dec 29 14:33:47 2026 */
 /* Do not hand edit! */
 
 #define gd_gamePal                       0        /* PAL  */

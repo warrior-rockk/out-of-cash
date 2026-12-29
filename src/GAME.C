@@ -294,7 +294,7 @@ void main_init()
 
     //default language
     lang_set(LANG_ES, (char *)gameDataFile[gd_langES].dat);
-    
+
     //init debug
     #ifdef DEBUGMODE
         //debug.showDebugInfo = true;
@@ -392,19 +392,25 @@ void game_load_resources()
 
     printf("\rLoading game resources......");
     
-    //loads game font
-    gameFont[0] = font;
-    //char *fontName2[] = {"verdana8", NULL};
-    //gameFont[1] = load_dat_font("GDATA.DAT", NULL, fontName2);
-    char *fontName3[] = {"verdana8Bold", NULL};
-    gameFont[2] = load_dat_font("GDATA.DAT", NULL, fontName3);
-    //char *fontName4[] = {"verdana9", NULL};
-    //gameFont[3] = load_dat_font("GDATA.DAT", NULL, fontName4);
-    char *fontName5[] = {"verdana9Bold", NULL};
-    gameFont[4] = load_dat_font("GDATA.DAT", NULL, fontName5);
-    //char *fontName1[] = {"gameFont", NULL};
-    //gameFont[5] = load_dat_font("GDATA.DAT", NULL, fontName1);
+    //set font parameters (name of font, palette (or NULL))
+    const char *fontParams[5][2] = {
+        {NULL, NULL},
+        {"terminal11",  NULL},
+        {"verdana8Bold",  NULL},
+        {NULL,  NULL},
+        {"verdana9Bold",  NULL},
+    };
 
+    //loads game font (system font)
+    gameFont[0] = font;
+    //gui-hud font
+    gameFont[1] = load_dat_font("GDATA.DAT", NULL, fontParams[1]);
+    //regular text font
+    gameFont[2] = load_dat_font("GDATA.DAT", NULL, fontParams[2]);
+    //big font (credits)
+    gameFont[4] = load_dat_font("GDATA.DAT", NULL, fontParams[4]);
+    
+    
     printf("\nGame resources loaded\n");
     TRACE("Game resources loaded\n");
 }
@@ -426,6 +432,7 @@ void game_free_resources()
     TRACE("Unloading fonts\n");
     //for (int i = 1; i <= 5; i++)
     //    destroy_font(gameFont[i]);
+    destroy_font(gameFont[1]);
     destroy_font(gameFont[2]);
     destroy_font(gameFont[4]);
     
