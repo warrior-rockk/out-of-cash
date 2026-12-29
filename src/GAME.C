@@ -2046,14 +2046,17 @@ void hud_draw()
     blit(hud.image, buffer, 0, 0, 0, HUD_Y, hud.image->w, hud.image->h);
 
     //draws verbs
-    game_write("Mirar", hud.posXVerbSelImage[LOOK], HUD_Y + hud.posYVerbSelImage[LOOK], 1, 74, 0);
+    game_write("Ir", hud.posXVerbSelImage[GO], STATUS_BAR_Y + hud.posYVerbSelImage[GO], 1, 74, 0);
+    game_write("Mirar", hud.posXVerbSelImage[LOOK], STATUS_BAR_Y + hud.posYVerbSelImage[LOOK], 1, 74, 0);
+    game_write("Abrir", hud.posXVerbSelImage[OPEN], STATUS_BAR_Y + hud.posYVerbSelImage[OPEN], 1, 74, 0);
     
     //blits highlight selected verb (using image because haven't smaller font)
-    if (cursor.selectedVerb == USE_WITH)
+    /*if (cursor.selectedVerb == USE_WITH)
         //USE_WITH verb uses same USE highlight image
         draw_sprite(buffer, hud.verbSelImage[USE],hud.posXVerbSelImage[USE], HUD_Y + hud.posYVerbSelImage[USE]);
     else
         draw_sprite(buffer, hud.verbSelImage[cursor.selectedVerb],hud.posXVerbSelImage[cursor.selectedVerb], HUD_Y + hud.posYVerbSelImage[cursor.selectedVerb]);
+    */
 
     //blits selected scroll inventory button
     if (hud.selUpButton)
