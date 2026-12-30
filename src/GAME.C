@@ -1636,7 +1636,7 @@ void status_bar_draw()
             textprintf_centre_ex(buffer, font, STATUS_BAR_X, STATUS_BAR_TEXT_Y, makecol(255,255,255), -1, "%s %s %s %s", verb_text(cursor.selectedVerb), cursor.invObjName, txt(GAME_FMT_CON), cursor.objectName);
         else if (cursor.selectedVerb == GIVE && cursor.invObjName[0] != '\0')
             textprintf_centre_ex(buffer, font, STATUS_BAR_X, STATUS_BAR_TEXT_Y, makecol(255,255,255), -1, "%s %s %s %s", verb_text(cursor.selectedVerb), cursor.invObjName, txt(GAME_FMT_A), cursor.objectName);
-        else if (cursor.selectedVerb == GO)
+        else if (cursor.selectedVerb == GO || cursor.selectedVerb == TALK)
             textprintf_centre_ex(buffer, font, STATUS_BAR_X, STATUS_BAR_TEXT_Y, makecol(255,255,255), -1, "%s %s %s", verb_text(cursor.selectedVerb), txt(GAME_FMT_A), cursor.objectName);
         else
             textprintf_centre_ex(buffer, font, STATUS_BAR_X, STATUS_BAR_TEXT_Y, makecol(255,255,255), -1, "%s %s", verb_text(cursor.selectedVerb), cursor.objectName);
