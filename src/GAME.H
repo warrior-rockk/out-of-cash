@@ -56,6 +56,9 @@
 #define HUD_SCROLL_X            114
 #define HUD_INVENTORY_X         130
 
+#define VERB_TEXT_COLOR         74
+#define VERB_SEL_TEXT_COLOR     10
+
 #define VERB_SEL_ROW_1_X        20
 #define VERB_SEL_X_MARGIN       38
 #define VERB_SEL_ROW_2_X        VERB_SEL_ROW_1_X + VERB_SEL_X_MARGIN

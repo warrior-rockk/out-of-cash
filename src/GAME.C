@@ -2039,16 +2039,18 @@ void hud_draw()
     //draws text verbs (996 text id offset)
     for (int i = 0; i < VERBS_NUM - 1; i++)
     {
-        game_write(txt(VERB_NAME_IR_A + i), hud.posXVerbSelImage[i], hud.posYVerbSelImage[i], 1, 74, 0);
+        if (cursor.selectedVerb == i)
+            //selected highlighted
+            game_write(txt(VERB_NAME_IR_A + i), hud.posXVerbSelImage[i], hud.posYVerbSelImage[i], 1, VERB_SEL_TEXT_COLOR, 0);
+        else
+            //regular
+            game_write(txt(VERB_NAME_IR_A + i), hud.posXVerbSelImage[i], hud.posYVerbSelImage[i], 1, VERB_TEXT_COLOR, 0);
     }
-    
-    //blits highlight selected verb (using image because haven't smaller font)
-    /*if (cursor.selectedVerb == USE_WITH)
-        //USE_WITH verb uses same USE highlight image
-        draw_sprite(buffer, hud.verbSelImage[USE],hud.posXVerbSelImage[USE], HUD_Y + hud.posYVerbSelImage[USE]);
-    else
-        draw_sprite(buffer, hud.verbSelImage[cursor.selectedVerb],hud.posXVerbSelImage[cursor.selectedVerb], HUD_Y + hud.posYVerbSelImage[cursor.selectedVerb]);
-    */
+    //special case: USE WITH verb
+    if (cursor.selectedVerb == USE_WITH)
+    {
+        game_write(txt(VERB_NAME_USAR), hud.posXVerbSelImage[USE], hud.posYVerbSelImage[USE], 1, VERB_SEL_TEXT_COLOR, 0);
+    }
 
     //blits selected scroll inventory button
     if (hud.selUpButton)
