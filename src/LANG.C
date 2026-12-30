@@ -2,7 +2,6 @@
 #include <stdlib.h>
 #include <string.h>
 #include "lang.h"
-#include "allegro.h"
 
 static char *textTable[TEXT_COUNT];    /* start of each line */
 static int currentLang = -1;
@@ -22,8 +21,6 @@ static void unescape(char *s)
 
 int lang_set(int lang, char *langBuffer)
 {
-    TRACE("Set lang:%i\n", lang);
-
     char *data, *line, *next;
     int i;
 
@@ -34,7 +31,6 @@ int lang_set(int lang, char *langBuffer)
     {
         if (currentLang < 0) exit(EXIT_FAILURE);
         return 0;
-        TRACE("No lang data\n");
     }
 
     line = data;
@@ -46,7 +42,6 @@ int lang_set(int lang, char *langBuffer)
         unescape(line);
         textTable[i] = line;
         line = next;
-        TRACE("line: %s\n", textTable[i]);
     }
 
     currentLang = lang;
