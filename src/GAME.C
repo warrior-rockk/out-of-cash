@@ -2008,15 +2008,6 @@ void hud_init()
     //sets hud images
     hud.image               = (BITMAP *)gameDataFile[gd_hud].dat;
     hud.hsImage             = (BITMAP *)gameDataFile[gd_hudhs].dat;
-    hud.verbSelImage[GO]    = (BITMAP *)gameDataFile[gd_hudGoSel].dat;
-    hud.verbSelImage[TAKE]  = (BITMAP *)gameDataFile[gd_hudTakeSel].dat;
-    hud.verbSelImage[MOVE]  = (BITMAP *)gameDataFile[gd_hudMoveSel].dat;
-    hud.verbSelImage[LOOK]  = (BITMAP *)gameDataFile[gd_hudLookSel].dat;
-    hud.verbSelImage[USE]   = (BITMAP *)gameDataFile[gd_hudUseSel].dat;
-    hud.verbSelImage[GIVE]  = (BITMAP *)gameDataFile[gd_hudGiveSel].dat;
-    hud.verbSelImage[OPEN]  = (BITMAP *)gameDataFile[gd_hudOpenSel].dat;
-    hud.verbSelImage[CLOSE] = (BITMAP *)gameDataFile[gd_hudCloseSel].dat;
-    hud.verbSelImage[TALK]  = (BITMAP *)gameDataFile[gd_hudTalkSel].dat;
 
     //initialize x and y position of highlight verb images
     hud.posXVerbSelImage[GO]    = VERB_SEL_ROW_1_X;
@@ -2045,14 +2036,15 @@ void hud_draw()
     //draws main image
     blit(hud.image, buffer, 0, 0, 0, HUD_Y, hud.image->w, hud.image->h);
 
-    //draws verbs
-    game_write("Ir", hud.posXVerbSelImage[GO], STATUS_BAR_Y + hud.posYVerbSelImage[GO], 1, 74, 0);
+    //draws text verbs
+    game_write("Ir",    hud.posXVerbSelImage[GO], STATUS_BAR_Y + hud.posYVerbSelImage[GO], 1, 74, 0);
     game_write("Mirar", hud.posXVerbSelImage[LOOK], STATUS_BAR_Y + hud.posYVerbSelImage[LOOK], 1, 74, 0);
     game_write("Abrir", hud.posXVerbSelImage[OPEN], STATUS_BAR_Y + hud.posYVerbSelImage[OPEN], 1, 74, 0);
     
     game_write("Coger", hud.posXVerbSelImage[TAKE], STATUS_BAR_Y + hud.posYVerbSelImage[TAKE], 1, 74, 0);
 
     game_write("Mover", hud.posXVerbSelImage[MOVE], STATUS_BAR_Y + hud.posYVerbSelImage[MOVE], 1, 74, 0);
+    
     //blits highlight selected verb (using image because haven't smaller font)
     /*if (cursor.selectedVerb == USE_WITH)
         //USE_WITH verb uses same USE highlight image
