@@ -72,7 +72,9 @@ enum verbs {
     OPEN,
     CLOSE,
     TALK,
-    USE_WITH
+    USE_WITH,
+
+    VERBS_NUM,
 };
 
 //Global variables

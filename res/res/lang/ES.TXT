@@ -993,11 +993,12 @@ La puerta de este WC tiene un agujero sospechoso...
 ­Perd¢n!
 con
 a
-Ir a
-Mirar
+Ir
 Coger
-Hablar con
+Mover
+Mirar
 Usar
 Dar
 Abrir
 Cerrar
+Hablar

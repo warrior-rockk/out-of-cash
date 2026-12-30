@@ -993,11 +993,12 @@ Busy!
 Sorry!
 with
 to
-Go to
-Look at
+Go
 Take
-Talk to
+Move
+Look at
 Use
 Give
 Open
 Close
+Talk

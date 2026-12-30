@@ -61,7 +61,7 @@
 #define VERB_SEL_ROW_2_X        VERB_SEL_ROW_1_X + VERB_SEL_X_MARGIN
 #define VERB_SEL_ROW_3_X        VERB_SEL_ROW_2_X + VERB_SEL_X_MARGIN
 
-#define VERB_SEL_COL_1_Y        5
+#define VERB_SEL_COL_1_Y        STATUS_BAR_Y + 5
 #define VERB_SEL_Y_MARGIN       18
 #define VERB_SEL_COL_2_Y        VERB_SEL_COL_1_Y + VERB_SEL_Y_MARGIN
 #define VERB_SEL_COL_3_Y        VERB_SEL_COL_2_Y + VERB_SEL_Y_MARGIN

@@ -998,14 +998,15 @@
 #define GAME_FMT_CON                             994
 #define GAME_FMT_A                               995
 #define VERB_NAME_IR_A                           996
-#define VERB_NAME_MIRAR                          997
-#define VERB_NAME_COGER                          998
-#define VERB_NAME_HABLAR_CON                     999
+#define VERB_NAME_COGER                          997
+#define VERB_NAME_MOVER                          998
+#define VERB_NAME_MIRAR                          999
 #define VERB_NAME_USAR                           1000
 #define VERB_NAME_DAR                            1001
 #define VERB_NAME_ABRIR                          1002
 #define VERB_NAME_CERRAR                         1003
+#define VERB_NAME_HABLAR_CON                     1004
 
-#define TEXT_COUNT 1003
+#define TEXT_COUNT 1004
 
 #endif

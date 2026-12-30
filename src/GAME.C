@@ -2036,14 +2036,11 @@ void hud_draw()
     //draws main image
     blit(hud.image, buffer, 0, 0, 0, HUD_Y, hud.image->w, hud.image->h);
 
-    //draws text verbs
-    game_write("Ir",    hud.posXVerbSelImage[GO], STATUS_BAR_Y + hud.posYVerbSelImage[GO], 1, 74, 0);
-    game_write("Mirar", hud.posXVerbSelImage[LOOK], STATUS_BAR_Y + hud.posYVerbSelImage[LOOK], 1, 74, 0);
-    game_write("Abrir", hud.posXVerbSelImage[OPEN], STATUS_BAR_Y + hud.posYVerbSelImage[OPEN], 1, 74, 0);
-    
-    game_write("Coger", hud.posXVerbSelImage[TAKE], STATUS_BAR_Y + hud.posYVerbSelImage[TAKE], 1, 74, 0);
-
-    game_write("Mover", hud.posXVerbSelImage[MOVE], STATUS_BAR_Y + hud.posYVerbSelImage[MOVE], 1, 74, 0);
+    //draws text verbs (996 text id offset)
+    for (int i = 0; i < VERBS_NUM - 1; i++)
+    {
+        game_write(txt(VERB_NAME_IR_A + i), hud.posXVerbSelImage[i], hud.posYVerbSelImage[i], 1, 74, 0);
+    }
     
     //blits highlight selected verb (using image because haven't smaller font)
     /*if (cursor.selectedVerb == USE_WITH)
