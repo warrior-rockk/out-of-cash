@@ -20,24 +20,6 @@
 
 bool gameLangSelected = false;      //selected game language
 
-//translated name of a verb (replaces verbName[] on screen)
-static char *verb_text(int verb)
-{
-    switch (verb)
-    {
-        case GO: return txt(VERB_NAME_IR_A);
-        case LOOK: return txt(VERB_NAME_MIRAR);
-        case TAKE: return txt(VERB_NAME_COGER);
-        case TALK: return txt(VERB_NAME_HABLAR_CON);
-        case USE: return txt(VERB_NAME_USAR);
-        case USE_WITH: return txt(VERB_NAME_USAR);
-        case GIVE: return txt(VERB_NAME_DAR);
-        case OPEN: return txt(VERB_NAME_ABRIR);
-        case CLOSE: return txt(VERB_NAME_CERRAR);
-        default: return verbName[verb];
-    }
-}
-
 int main(int argc, char *argv[])
 {
     //initialization
@@ -852,6 +834,25 @@ void game_write(char *text, int x, int y, uint8_t fontIndex, uint8_t color, uint
         
         //get next token
         ch = strtok(NULL, "\n");
+    }
+}
+
+//translated name of a verb (replaces verbName[] on screen)
+static char *verb_text(int verb)
+{
+    switch (verb)
+    {
+        case GO: return txt(VERB_NAME_IR_A);
+        case LOOK: return txt(VERB_NAME_MIRAR);
+        case TAKE: return txt(VERB_NAME_COGER);
+        case TALK: return txt(VERB_NAME_HABLAR_CON);
+        case USE: return txt(VERB_NAME_USAR);
+        case USE_WITH: return txt(VERB_NAME_USAR);
+        case GIVE: return txt(VERB_NAME_DAR);
+        case OPEN: return txt(VERB_NAME_ABRIR);
+        case CLOSE: return txt(VERB_NAME_CERRAR);
+        case MOVE: return txt(VERB_NAME_MOVER);
+        default: return "";
     }
 }
 
