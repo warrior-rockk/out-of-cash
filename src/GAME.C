@@ -2044,10 +2044,10 @@ void hud_draw()
     {
         if (cursor.selectedVerb == i)
             //selected highlighted
-            game_write(txt(VERB_NAME_IR_A + i), hud.posXVerbSelImage[i], hud.posYVerbSelImage[i], 1, VERB_SEL_TEXT_COLOR, 0);
+            game_write(txt(VERB_NAME_IR_A + i), hud.posXVerbSelImage[i], hud.posYVerbSelImage[i], 1, VERB_SEL_TEXT_COLOR, 170);
         else
             //regular
-            game_write(txt(VERB_NAME_IR_A + i), hud.posXVerbSelImage[i], hud.posYVerbSelImage[i], 1, VERB_TEXT_COLOR, 0);
+            game_write(txt(VERB_NAME_IR_A + i), hud.posXVerbSelImage[i], hud.posYVerbSelImage[i], 1, VERB_TEXT_COLOR, 170);
     }
     //special case: USE WITH verb
     if (cursor.selectedVerb == USE_WITH)
@@ -2216,6 +2216,9 @@ void gui_draw()
             }
             //draw button highlighted
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiLoadSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
+            //testing gui text
+            game_write("CARGAR", gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state), 1, 74, 170);
+
             break;
         case GUI_SAVE_STATE:
             for (int i = 0; i < SAVEGAME_SLOTS; i++)
