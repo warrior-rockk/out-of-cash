@@ -1009,5 +1009,5 @@ ACERCA DE
 SALIR
 Velocidad textos
 Velocidad personaje
-Volumen musica
+Volumen m£sica
 Volumen sonidos
