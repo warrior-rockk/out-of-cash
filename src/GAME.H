@@ -168,6 +168,17 @@ enum guiState{
     GUI_MAIN_STATE
 };
 
+//text fonts
+enum fonts {
+    FONT_SYSTEM,    //dos system font (not used)
+    FONT_HUD,       //verbs text and gui options
+    FONT_GAME,      //ingame text
+    FONT_GUI,       //spaced text for gui
+    FONT_BIG,       //big text for credits
+
+    NUM_FONTS,
+};
+
 //structures
 
 //playtime counter struct

@@ -375,23 +375,19 @@ void game_load_resources()
     printf("\rLoading game resources......");
     
     //set font parameters (name of font, palette (or NULL))
-    const char *fontParams[5][2] = {
+    const char *fontParams[NUM_FONTS][2] = {
         {NULL, NULL},
         {"terminal11",  NULL},
         {"verdana8Bold",  NULL},
-        {NULL,  NULL},
+        {"terminal11Spaced",  NULL},
         {"verdana9Bold",  NULL},
     };
 
     //loads game font (system font)
-    gameFont[0] = font;
-    //gui-hud font
-    gameFont[1] = load_dat_font("GDATA.DAT", NULL, fontParams[1]);
-    //regular text font
-    gameFont[2] = load_dat_font("GDATA.DAT", NULL, fontParams[2]);
-    //big font (credits)
-    gameFont[4] = load_dat_font("GDATA.DAT", NULL, fontParams[4]);
     
+    gameFont[FONT_SYSTEM] = font;
+    for (int i = 1; i < NUM_FONTS; i++)
+        gameFont[i] = load_dat_font("GDATA.DAT", NULL, fontParams[i]);
     
     printf("\nGame resources loaded\n");
     TRACE("Game resources loaded\n");
@@ -412,11 +408,8 @@ void game_free_resources()
     unload_datafile(soundDataFile);
 
     TRACE("Unloading fonts\n");
-    //for (int i = 1; i <= 5; i++)
-    //    destroy_font(gameFont[i]);
-    destroy_font(gameFont[1]);
-    destroy_font(gameFont[2]);
-    destroy_font(gameFont[4]);
+    for (int i = 1; i < NUM_FONTS; i++)
+        destroy_font(gameFont[i]);
     
     //free music resources
     if (actualRoom.musicDataFile)
@@ -2216,8 +2209,7 @@ void gui_draw()
             }
             //draw button highlighted
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiLoadSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
-            //testing gui text
-            game_write("CARGAR", gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state), 1, 74, 170);
+            
 
             break;
         case GUI_SAVE_STATE:
@@ -2245,6 +2237,9 @@ void gui_draw()
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiOptions].dat, gui.x + GUI_CONTENT_X, gui.y + GUI_CONTENT_Y);
             //draw button highlighted
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiOptionsSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
+            //testing gui text
+            game_write("Velocidad", gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state), 1, 74, 170);
+
             //draw options sliders
             fixed norm_value;
             int scaled_value;
