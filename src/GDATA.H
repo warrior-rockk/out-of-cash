@@ -1,6 +1,6 @@
 /* Allegro datafile object indexes, produced by grabber v4.2.1, MSVC */
 /* Datafile: d:\Instalables\Proyectos\Programacion DOS\proyectos\out-of-cash\res\GDATA.DAT */
-/* Date: Thu Dec 31 10:22:40 2026 */
+/* Date: Thu Dec 31 11:13:59 2026 */
 /* Do not hand edit! */
 
 #define gd_gamePal                       0        /* PAL  */
@@ -32,5 +32,6 @@
 #define gd_terminal11                    26       /* FONT */
 #define gd_terminal11Spaced              27       /* FONT */
 #define gd_buttonSel                     28       /* BMP  */
-#define gd_COUNT                         29
+#define gd_buttonSelLarge                29       /* BMP  */
+#define gd_COUNT                         30
 

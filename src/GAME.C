@@ -2276,18 +2276,27 @@ void gui_draw()
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiExit].dat, gui.x + GUI_CONTENT_X, gui.y + GUI_CONTENT_Y);
             //draw button highlighted
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
+            //draw exit text options
+            game_write(txt(GUI_OPT_EXIT_TITLE),     gui.x + GUI_OPT_EXIT_TITLE_X, gui.y + GUI_OPT_EXIT_TITLE_Y, FONT_GUI, GUI_TEXT_BUTTON_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);            
+            game_write(txt(GUI_OPT_EXIT_DOS),       gui.x + GUI_OPT_EXIT_TITLE_X, gui.y + GUI_OPT_EXIT_DOS_Y, FONT_GUI, GUI_TEXT_BUTTON_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);            
             break;
         case GUI_EXIT_TITLE_STATE:
             //draw gui contents
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiExit].dat, gui.x + GUI_CONTENT_X, gui.y + GUI_CONTENT_Y);
             //draw button highlighted
-            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSel].dat, gui.x + GUI_BUTTONS_EXIT, gui.y + GUI_BUTTON_EXIT_TITLE_Y);
+            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSelLarge].dat, gui.x + GUI_BUTTONS_EXIT, gui.y + GUI_BUTTON_EXIT_TITLE_Y);
+            //draw exit text options
+            game_write(txt(GUI_OPT_EXIT_TITLE),     gui.x + GUI_OPT_EXIT_TITLE_X, gui.y + GUI_OPT_EXIT_TITLE_Y, FONT_GUI, GUI_TEXT_BUTTON_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);            
+            game_write(txt(GUI_OPT_EXIT_DOS),       gui.x + GUI_OPT_EXIT_TITLE_X, gui.y + GUI_OPT_EXIT_DOS_Y, FONT_GUI, GUI_TEXT_BUTTON_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);            
             break;
         case GUI_EXIT_DOS_STATE:
             //draw gui contents
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiExit].dat, gui.x + GUI_CONTENT_X, gui.y + GUI_CONTENT_Y);
             //draw button highlighted
-            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSel].dat, gui.x + GUI_BUTTONS_EXIT, gui.y + GUI_BUTTON_EXIT_DOS_Y);
+            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSelLarge].dat, gui.x + GUI_BUTTONS_EXIT, gui.y + GUI_BUTTON_EXIT_DOS_Y);            
+            //draw exit text options
+            game_write(txt(GUI_OPT_EXIT_TITLE),     gui.x + GUI_OPT_EXIT_TITLE_X, gui.y + GUI_OPT_EXIT_TITLE_Y, FONT_GUI, GUI_TEXT_BUTTON_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);            
+            game_write(txt(GUI_OPT_EXIT_DOS),       gui.x + GUI_OPT_EXIT_TITLE_X, gui.y + GUI_OPT_EXIT_DOS_Y, FONT_GUI, GUI_TEXT_BUTTON_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);            
             break;
         case GUI_MAIN_STATE:
             #ifdef DEBUGMODE

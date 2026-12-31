@@ -95,6 +95,9 @@
 #define GUI_OPT_TEXT_X                  GUI_CONTENT_X + 92
 #define GUI_OPT_TEXT_OFFSET_Y           29
 #define GUI_OPT_TEXT_COLOR              31
+#define GUI_OPT_EXIT_TITLE_X            GUI_CONTENT_X + 90
+#define GUI_OPT_EXIT_TITLE_Y            GUI_CONTENT_Y + 23
+#define GUI_OPT_EXIT_DOS_Y              GUI_CONTENT_Y + 64
 
 #define GUI_SLIDER_MIN_X        138
 #define GUI_SLIDER_MAX_X        247

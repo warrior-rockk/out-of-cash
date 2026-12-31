@@ -1011,3 +1011,5 @@ Velocidad textos
 Velocidad personaje
 Volumen m£sica
 Volumen sonidos
+SALIR A DOS
+SALIR A TITULO

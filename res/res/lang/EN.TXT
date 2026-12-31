@@ -996,7 +996,7 @@ to
 Go
 Take
 Move
-Look at
+Look
 Use
 Give
 Open
@@ -1011,3 +1011,5 @@ Text speed
 Player speed
 Music volume
 Sound volume
+EXIT TO DOS
+EXIT TO TITLE

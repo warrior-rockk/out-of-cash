@@ -1015,7 +1015,9 @@
 #define GUI_OPT_VEL_PLAYER                       1011
 #define GUI_OPT_VOL_MUSIC                        1012
 #define GUI_OPT_VOL_SOUND                        1013
+#define GUI_OPT_EXIT_DOS                         1014
+#define GUI_OPT_EXIT_TITLE                       1015
 
-#define TEXT_COUNT 1013
+#define TEXT_COUNT 1015
 
 #endif
