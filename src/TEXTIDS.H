@@ -1011,7 +1011,11 @@
 #define GUI_OPCIONES                             1007
 #define GUI_ACERCA                               1008
 #define GUI_SALIR                                1009
+#define GUI_OPT_VEL_TEXT                         1010
+#define GUI_OPT_VEL_PLAYER                       1011
+#define GUI_OPT_VOL_MUSIC                        1012
+#define GUI_OPT_VOL_SOUND                        1013
 
-#define TEXT_COUNT 1009
+#define TEXT_COUNT 1013
 
 #endif

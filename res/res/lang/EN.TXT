@@ -1007,3 +1007,7 @@ SAVE
 OPTIONS
 ABOUT
 EXIT
+Text speed
+Player speed
+Music volume
+Sound volume

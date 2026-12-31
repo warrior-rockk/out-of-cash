@@ -1007,3 +1007,7 @@ SALVAR
 OPCIONES
 ACERCA DE
 SALIR
+Velocidad textos
+Velocidad personaje
+Volumen musica
+Volumen sonidos

@@ -2237,6 +2237,12 @@ void gui_draw()
             //draw button highlighted
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
             
+            //draw text options
+            game_write(txt(GUI_OPT_VEL_TEXT),     gui.x + GUI_OPT_TEXT_X, gui.y + GUI_CONTENT_Y + (GUI_OPT_TEXT_OFFSET_Y * 0), FONT_HUD, GUI_OPT_TEXT_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);
+            game_write(txt(GUI_OPT_VEL_PLAYER),   gui.x + GUI_OPT_TEXT_X, gui.y + GUI_CONTENT_Y + (GUI_OPT_TEXT_OFFSET_Y * 1), FONT_HUD, GUI_OPT_TEXT_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);
+            game_write(txt(GUI_OPT_VOL_MUSIC),    gui.x + GUI_OPT_TEXT_X, gui.y + GUI_CONTENT_Y + (GUI_OPT_TEXT_OFFSET_Y * 2), FONT_HUD, GUI_OPT_TEXT_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);
+            game_write(txt(GUI_OPT_VOL_SOUND),    gui.x + GUI_OPT_TEXT_X, gui.y + GUI_CONTENT_Y + (GUI_OPT_TEXT_OFFSET_Y * 3), FONT_HUD, GUI_OPT_TEXT_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);
+
             //draw options sliders
             fixed norm_value;
             int scaled_value;

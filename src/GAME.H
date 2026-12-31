@@ -92,6 +92,9 @@
 #define GUI_TEXT_BUTTONS_Y              21
 #define GUI_TEXT_BUTTON_COLOR           74
 #define GUI_TEXT_BUTTON_OUTLINE_COLOR   170
+#define GUI_OPT_TEXT_X                  GUI_CONTENT_X + 92
+#define GUI_OPT_TEXT_OFFSET_Y           29
+#define GUI_OPT_TEXT_COLOR              31
 
 #define GUI_SLIDER_MIN_X        138
 #define GUI_SLIDER_MAX_X        247
