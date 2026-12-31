@@ -485,6 +485,7 @@ void cursor_action_HUD();
 void cursor_action_menu();
 void cursor_action_dialog();
 void cursor_select_verb(enum verbs selectedVerb);
+void cursor_lang_sel();
 
 void tick_init();
 void tick_update();

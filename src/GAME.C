@@ -64,12 +64,15 @@ int main(int argc, char *argv[])
                 draw_sprite(buffer, (BITMAP *)gameDataFile[gd_msdosLogo].dat, (RES_X>>1) - (((BITMAP *)gameDataFile[gd_msdosLogo].dat)->w>>1), (RES_Y>>1) - (((BITMAP *)gameDataFile[gd_msdosLogo].dat)->h>>1));
             break;
             case LANG_SEL_STATE:
-                game_fade_in();
-                
+                game_fade_in();                
+                cursor.enabled = true;
+
+                cursor_update();
                 game_update();
 
                 //game_write(txt(GAME_TXT_OUT_OF_CASH_SIN), C_X, C_Y-10, 4, 31, 0);
-                game_write("E: English\nS: Spanish", C_X, C_Y, 4, 31, 0);
+                //game_write("E: English\nS: Spanish", C_X, C_Y, FONT_BIG, 118, 31);
+                cursor_draw();
             break;
             case PROLOGUE_STATE:
                 game_fade_in();
@@ -517,12 +520,19 @@ void game_update()
             }
         break;
         case LANG_SEL_STATE:
-            if (key[KEY_S]) lang_set(LANG_ES, (char *)gameDataFile[gd_langES].dat);
-            if (key[KEY_E]) lang_set(LANG_EN, (char *)gameDataFile[gd_langEN].dat);
-
-            if (key[KEY_S] || key[KEY_E])
+            if (key[KEY_S]) 
             {
+                lang_set(LANG_ES, (char *)gameDataFile[gd_langES].dat);
                 gameLangSelected = true;
+            }
+            if (key[KEY_E])
+            {
+                lang_set(LANG_EN, (char *)gameDataFile[gd_langEN].dat);
+                gameLangSelected = true;
+            }
+
+            if (gameLangSelected)
+            {
                 game_fade_out(FADE_SLOW_SPEED);
                 game.state = PROLOGUE_STATE;
                 play_music(md_intro, -1);
@@ -1257,7 +1267,7 @@ void cursor_update()
     cursor_button_handler();
 
     //check cursor behaviour
-    if (cursor.enabled && ((!msg.msgActive && !roomScript.active) || game.state == MENU_STATE))
+    if (cursor.enabled && ((!msg.msgActive && !roomScript.active) || game.state == MENU_STATE || game.state == LANG_SEL_STATE))
     {
         switch (game.state)
         {
@@ -1272,15 +1282,16 @@ void cursor_update()
                 {
                     cursor_action_HUD();
                 }
-                break;
+            break;
             case MENU_STATE:
                 cursor_action_menu();
-
-                break;
+            break;
             case DIALOG_STATE:
                 cursor_action_dialog();
-
-                break;
+            break;
+            case LANG_SEL_STATE:
+                cursor_lang_sel();
+            break;
         }
     }
 }
@@ -1602,6 +1613,35 @@ void cursor_action_dialog()
 
     //debug
     show_debug("Color dialog", hsColor);
+}
+
+void cursor_lang_sel()
+{
+    #define LANG_TEXT_ROW_2_Y  20
+    #define LANG_SEL_X_HOTSPOT 40
+    #define LANG_SEL_Y_HOTSPOT 20
+
+    game_write("E: English", C_X, C_Y, FONT_BIG, 118, 31);
+    game_write("S: Spanish", C_X, C_Y + LANG_TEXT_ROW_2_Y, FONT_BIG, 118, 31);
+
+    if (mouse_y < C_Y + LANG_SEL_Y_HOTSPOT && mouse_y > C_Y - LANG_SEL_Y_HOTSPOT && mouse_x > C_X - LANG_SEL_X_HOTSPOT && mouse_x < C_X + LANG_SEL_X_HOTSPOT)
+    {
+        game_write("E: English", C_X, C_Y, FONT_BIG, 31, 118);
+        if (cursor.click) 
+        {    
+            lang_set(LANG_EN, (char *)gameDataFile[gd_langEN].dat);
+            gameLangSelected = true;
+        }
+    }
+    else if (mouse_y < C_Y + LANG_TEXT_ROW_2_Y + LANG_SEL_Y_HOTSPOT && mouse_y > C_Y - LANG_TEXT_ROW_2_Y + LANG_SEL_Y_HOTSPOT && mouse_x > C_X - LANG_SEL_X_HOTSPOT && mouse_x < C_X + LANG_SEL_X_HOTSPOT)
+    {
+        game_write("S: Spanish", C_X, C_Y + LANG_TEXT_ROW_2_Y, FONT_BIG, 31, 118);
+        if (cursor.click) 
+        {    
+            lang_set(LANG_ES, (char *)gameDataFile[gd_langES].dat);
+            gameLangSelected = true;
+        }
+    }
 }
 
 //draws debug info
