@@ -2265,9 +2265,9 @@ void gui_draw()
             break;
         case GUI_ABOUT_STATE:
             //draw gui contents
-            game_write(txt(GAME_TXT_OUT_OF_CASH_SIN), gui.x + GUI_CONTENT_X + (GUI_CONTENT_W>>1), gui.y + GUI_CONTENT_Y, 2, 74, 170);
+            game_write(txt(GAME_TXT_OUT_OF_CASH_SIN), gui.x + GUI_CONTENT_X + (GUI_CONTENT_W>>1), gui.y + GUI_CONTENT_Y, FONT_GAME, 74, 170);
             //game version
-            textprintf_right_ex(buffer, gameFont[2], gui.x + GUI_CONTENT_X + (GUI_CONTENT_W), gui.y + GUI_CONTENT_Y + GUI_CONTENT_H - text_height(gameFont[2]), 74, -1, "v%i.%i", MAJOR_VERSION, MINOR_VERSION);
+            textprintf_right_ex(buffer, gameFont[FONT_GAME], gui.x + GUI_CONTENT_X + (GUI_CONTENT_W), gui.y + GUI_CONTENT_Y + GUI_CONTENT_H - text_height(gameFont[2]), 74, -1, "v%i.%i", MAJOR_VERSION, MINOR_VERSION);
             //draw button highlighted
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
             break;
