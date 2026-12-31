@@ -88,6 +88,11 @@
 #define GUI_BUTTON_EXIT_TITLE_Y 37
 #define GUI_BUTTON_EXIT_DOS_Y   78
 
+#define GUI_TEXT_BUTTONS_X              53
+#define GUI_TEXT_BUTTONS_Y              21
+#define GUI_TEXT_BUTTON_COLOR           74
+#define GUI_TEXT_BUTTON_OUTLINE_COLOR   170
+
 #define GUI_SLIDER_MIN_X        138
 #define GUI_SLIDER_MAX_X        247
 #define GUI_SLIDER_1_Y          31

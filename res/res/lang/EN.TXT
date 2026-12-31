@@ -1002,3 +1002,8 @@ Give
 Open
 Close
 Talk
+LOAD
+SAVE
+OPTIONS
+ABOUT
+EXIT

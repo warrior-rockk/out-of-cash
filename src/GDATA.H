@@ -1,6 +1,6 @@
 /* Allegro datafile object indexes, produced by grabber v4.2.1, MSVC */
 /* Datafile: d:\Instalables\Proyectos\Programacion DOS\proyectos\out-of-cash\res\GDATA.DAT */
-/* Date: Thu Dec 31 08:56:53 2026 */
+/* Date: Thu Dec 31 09:43:40 2026 */
 /* Do not hand edit! */
 
 #define gd_gamePal                       0        /* PAL  */
@@ -16,27 +16,21 @@
 #define gd_guiSaveHs                     10       /* BMP  */
 #define gd_guiLoadHs                     11       /* BMP  */
 #define gd_guiSlotSel                    12       /* BMP  */
-#define gd_guiAboutSel                   13       /* BMP  */
-#define gd_guiExit                       14       /* BMP  */
-#define gd_guiExitDosSel                 15       /* BMP  */
-#define gd_guiExitSel                    16       /* BMP  */
-#define gd_guiExitTitleSel               17       /* BMP  */
-#define gd_guiLoadSel                    18       /* BMP  */
-#define gd_guiOptions                    19       /* BMP  */
-#define gd_guiOptionsSel                 20       /* BMP  */
-#define gd_guiSaveSel                    21       /* BMP  */
-#define gd_guiSlider                     22       /* BMP  */
-#define gd_hudDialogHs                   23       /* BMP  */
-#define gd_guiDebug                      24       /* BMP  */
-#define gd_guiDebugHs                    25       /* BMP  */
-#define gd_verdana8Bold                  26       /* FONT */
-#define gd_verdana9Bold                  27       /* FONT */
-#define gd_msdosLogo                     28       /* BMP  */
-#define gd_title                         29       /* BMP  */
-#define gd_warcomLogo                    30       /* BMP  */
-#define gd_langES                        31       /* DATA */
-#define gd_langEN                        32       /* DATA */
-#define gd_terminal11                    33       /* FONT */
-#define gd_terminal11Spaced              34       /* FONT */
-#define gd_COUNT                         35
+#define gd_guiExit                       13       /* BMP  */
+#define gd_guiOptions                    14       /* BMP  */
+#define gd_guiSlider                     15       /* BMP  */
+#define gd_hudDialogHs                   16       /* BMP  */
+#define gd_guiDebug                      17       /* BMP  */
+#define gd_guiDebugHs                    18       /* BMP  */
+#define gd_verdana8Bold                  19       /* FONT */
+#define gd_verdana9Bold                  20       /* FONT */
+#define gd_msdosLogo                     21       /* BMP  */
+#define gd_title                         22       /* BMP  */
+#define gd_warcomLogo                    23       /* BMP  */
+#define gd_langES                        24       /* DATA */
+#define gd_langEN                        25       /* DATA */
+#define gd_terminal11                    26       /* FONT */
+#define gd_terminal11Spaced              27       /* FONT */
+#define gd_buttonSel                     28       /* BMP  */
+#define gd_COUNT                         29
 

@@ -2208,9 +2208,8 @@ void gui_draw()
                     textprintf_ex(buffer, gameFont[2], gui.x + GUI_CONTENT_X + GUI_SLOTS_X, gui.y + GUI_CONTENT_Y + GUI_SLOTS_Y + (GUI_SLOTS_Y_SPACING * i), makecol(255,255,255), -1, "%i.%s", i + 1, saveDate);
             }
             //draw button highlighted
-            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiLoadSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
+            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
             
-
             break;
         case GUI_SAVE_STATE:
             for (int i = 0; i < SAVEGAME_SLOTS; i++)
@@ -2230,16 +2229,14 @@ void gui_draw()
                     textprintf_ex(buffer, gameFont[2], gui.x + GUI_CONTENT_X + GUI_SLOTS_X, gui.y + GUI_CONTENT_Y + GUI_SLOTS_Y + (GUI_SLOTS_Y_SPACING * i), makecol(255,255,255), -1, "%i.%s", i + 1, saveDate);
             }
             //draw button highlighted
-            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiSaveSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
+            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
             break;
         case GUI_OPTIONS_STATE:
             //draw gui contents
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiOptions].dat, gui.x + GUI_CONTENT_X, gui.y + GUI_CONTENT_Y);
             //draw button highlighted
-            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiOptionsSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
-            //testing gui text
-            game_write("Velocidad", gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state), 1, 74, 170);
-
+            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
+            
             //draw options sliders
             fixed norm_value;
             int scaled_value;
@@ -2266,33 +2263,40 @@ void gui_draw()
             //game version
             textprintf_right_ex(buffer, gameFont[2], gui.x + GUI_CONTENT_X + (GUI_CONTENT_W), gui.y + GUI_CONTENT_Y + GUI_CONTENT_H - text_height(gameFont[2]), 74, -1, "v%i.%i", MAJOR_VERSION, MINOR_VERSION);
             //draw button highlighted
-            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiAboutSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
+            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
             break;
         case GUI_EXIT_STATE:
             //draw gui contents
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiExit].dat, gui.x + GUI_CONTENT_X, gui.y + GUI_CONTENT_Y);
             //draw button highlighted
-            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiExitSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
+            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSel].dat, gui.x + GUI_BUTTONS_X, gui.y + GUI_BUTTONS_Y + (GUI_BUTTONS_SPACING * gui.state));
             break;
         case GUI_EXIT_TITLE_STATE:
             //draw gui contents
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiExit].dat, gui.x + GUI_CONTENT_X, gui.y + GUI_CONTENT_Y);
             //draw button highlighted
-            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiExitTitleSel].dat, gui.x + GUI_BUTTONS_EXIT, gui.y + GUI_BUTTON_EXIT_TITLE_Y);
+            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSel].dat, gui.x + GUI_BUTTONS_EXIT, gui.y + GUI_BUTTON_EXIT_TITLE_Y);
             break;
         case GUI_EXIT_DOS_STATE:
             //draw gui contents
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiExit].dat, gui.x + GUI_CONTENT_X, gui.y + GUI_CONTENT_Y);
             //draw button highlighted
-            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiExitDosSel].dat, gui.x + GUI_BUTTONS_EXIT, gui.y + GUI_BUTTON_EXIT_DOS_Y);
+            draw_sprite(buffer, (BITMAP *)gameDataFile[gd_buttonSel].dat, gui.x + GUI_BUTTONS_EXIT, gui.y + GUI_BUTTON_EXIT_DOS_Y);
             break;
         case GUI_MAIN_STATE:
             #ifdef DEBUGMODE
             //draw gui contents
             draw_sprite(buffer, (BITMAP *)gameDataFile[gd_guiDebug].dat, gui.x + GUI_CONTENT_X, gui.y + GUI_CONTENT_Y);
-            #endif
+            #endif            
             break;
     }
+
+    //draw text buttons            
+    game_write(txt(GUI_CARGAR),     gui.x + GUI_TEXT_BUTTONS_X, gui.y + GUI_TEXT_BUTTONS_Y + (GUI_BUTTONS_SPACING * GUI_LOAD_STATE), FONT_GUI, GUI_TEXT_BUTTON_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);
+    game_write(txt(GUI_SALVAR),     gui.x + GUI_TEXT_BUTTONS_X, gui.y + GUI_TEXT_BUTTONS_Y + (GUI_BUTTONS_SPACING * GUI_SAVE_STATE), FONT_GUI, GUI_TEXT_BUTTON_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);
+    game_write(txt(GUI_OPCIONES),   gui.x + GUI_TEXT_BUTTONS_X, gui.y + GUI_TEXT_BUTTONS_Y + (GUI_BUTTONS_SPACING * GUI_OPTIONS_STATE), FONT_GUI, GUI_TEXT_BUTTON_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);
+    game_write(txt(GUI_ACERCA),     gui.x + GUI_TEXT_BUTTONS_X, gui.y + GUI_TEXT_BUTTONS_Y + (GUI_BUTTONS_SPACING * GUI_ABOUT_STATE), FONT_GUI, GUI_TEXT_BUTTON_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);
+    game_write(txt(GUI_SALIR),      gui.x + GUI_TEXT_BUTTONS_X, gui.y + GUI_TEXT_BUTTONS_Y + (GUI_BUTTONS_SPACING * GUI_EXIT_STATE), FONT_GUI, GUI_TEXT_BUTTON_COLOR, GUI_TEXT_BUTTON_OUTLINE_COLOR);
 }
 
 //function to init dialog system

@@ -1006,7 +1006,12 @@
 #define VERB_NAME_ABRIR                          1002
 #define VERB_NAME_CERRAR                         1003
 #define VERB_NAME_HABLAR_CON                     1004
+#define GUI_CARGAR                               1005
+#define GUI_SALVAR                               1006
+#define GUI_OPCIONES                             1007
+#define GUI_ACERCA                               1008
+#define GUI_SALIR                                1009
 
-#define TEXT_COUNT 1004
+#define TEXT_COUNT 1009
 
 #endif
