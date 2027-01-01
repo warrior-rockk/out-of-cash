@@ -70,8 +70,6 @@ int main(int argc, char *argv[])
                 cursor_update();
                 game_update();
 
-                //game_write(txt(GAME_TXT_OUT_OF_CASH_SIN), C_X, C_Y-10, 4, 31, 0);
-                //game_write("E: English\nS: Spanish", C_X, C_Y, FONT_BIG, 118, 31);
                 cursor_draw();
             break;
             case PROLOGUE_STATE:
@@ -523,12 +521,16 @@ void game_update()
             if (key[KEY_2]) 
             {
                 lang_set(LANG_ES, (char *)gameDataFile[gd_langES].dat);
+                game_write("2: Espa¤ol", C_X, C_Y + LANG_TEXT_ROW_2_Y, FONT_BIG, LANG_SEL_TEXT_COLOR, LANG_SEL_TEXT_OUTLINE_COLOR);
                 gameLangSelected = true;
+                main_draw();    //forces one frame draw
             }
             if (key[KEY_1])
             {
                 lang_set(LANG_EN, (char *)gameDataFile[gd_langEN].dat);
+                game_write("1: English", C_X, C_Y, FONT_BIG, LANG_SEL_TEXT_COLOR, LANG_SEL_TEXT_OUTLINE_COLOR);
                 gameLangSelected = true;
+                main_draw();    //forces one frame draw
             }
 
             if (gameLangSelected)
@@ -1617,14 +1619,6 @@ void cursor_action_dialog()
 
 void cursor_lang_sel()
 {
-    #define LANG_TEXT_ROW_2_Y               20
-    #define LANG_SEL_X_HOTSPOT              40
-    #define LANG_SEL_Y_HOTSPOT              20
-    #define LANG_TEXT_COLOR                 45 //118
-    #define LANG_TEXT_OUTLINE_COLOR         116
-    #define LANG_SEL_TEXT_COLOR             31
-    #define LANG_SEL_TEXT_OUTLINE_COLOR     118
-
     game_write("1: English", C_X, C_Y, FONT_BIG, LANG_TEXT_COLOR, LANG_TEXT_OUTLINE_COLOR);
     game_write("2: Espa¤ol", C_X, C_Y + LANG_TEXT_ROW_2_Y, FONT_BIG, LANG_TEXT_COLOR, LANG_TEXT_OUTLINE_COLOR);
 

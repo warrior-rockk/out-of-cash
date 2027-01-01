@@ -128,6 +128,15 @@
 #define GUI_SLOTS_Y_SPACING     21
 #define GUI_SEL_SLOT_TEXT_COLOR 179
 
+//lang sel menu
+#define LANG_TEXT_ROW_2_Y               20
+#define LANG_SEL_X_HOTSPOT              40
+#define LANG_SEL_Y_HOTSPOT              20
+#define LANG_TEXT_COLOR                 45 //118
+#define LANG_TEXT_OUTLINE_COLOR         116
+#define LANG_SEL_TEXT_COLOR             31
+#define LANG_SEL_TEXT_OUTLINE_COLOR     118
+
 //Text
 #define MAX_MSG_LENGTH          200
 #define MAX_MSG_LINE_LENGTH     20
