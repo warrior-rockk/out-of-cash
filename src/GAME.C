@@ -520,12 +520,12 @@ void game_update()
             }
         break;
         case LANG_SEL_STATE:
-            if (key[KEY_S]) 
+            if (key[KEY_2]) 
             {
                 lang_set(LANG_ES, (char *)gameDataFile[gd_langES].dat);
                 gameLangSelected = true;
             }
-            if (key[KEY_E])
+            if (key[KEY_1])
             {
                 lang_set(LANG_EN, (char *)gameDataFile[gd_langEN].dat);
                 gameLangSelected = true;
@@ -1617,16 +1617,20 @@ void cursor_action_dialog()
 
 void cursor_lang_sel()
 {
-    #define LANG_TEXT_ROW_2_Y  20
-    #define LANG_SEL_X_HOTSPOT 40
-    #define LANG_SEL_Y_HOTSPOT 20
+    #define LANG_TEXT_ROW_2_Y               20
+    #define LANG_SEL_X_HOTSPOT              40
+    #define LANG_SEL_Y_HOTSPOT              20
+    #define LANG_TEXT_COLOR                 45 //118
+    #define LANG_TEXT_OUTLINE_COLOR         116
+    #define LANG_SEL_TEXT_COLOR             31
+    #define LANG_SEL_TEXT_OUTLINE_COLOR     118
 
-    game_write("E: English", C_X, C_Y, FONT_BIG, 118, 31);
-    game_write("S: Spanish", C_X, C_Y + LANG_TEXT_ROW_2_Y, FONT_BIG, 118, 31);
+    game_write("1: English", C_X, C_Y, FONT_BIG, LANG_TEXT_COLOR, LANG_TEXT_OUTLINE_COLOR);
+    game_write("2: Espa¤ol", C_X, C_Y + LANG_TEXT_ROW_2_Y, FONT_BIG, LANG_TEXT_COLOR, LANG_TEXT_OUTLINE_COLOR);
 
     if (mouse_y < C_Y + LANG_SEL_Y_HOTSPOT && mouse_y > C_Y - LANG_SEL_Y_HOTSPOT && mouse_x > C_X - LANG_SEL_X_HOTSPOT && mouse_x < C_X + LANG_SEL_X_HOTSPOT)
     {
-        game_write("E: English", C_X, C_Y, FONT_BIG, 31, 118);
+        game_write("1: English", C_X, C_Y, FONT_BIG, LANG_SEL_TEXT_COLOR, LANG_SEL_TEXT_OUTLINE_COLOR);
         if (cursor.click) 
         {    
             lang_set(LANG_EN, (char *)gameDataFile[gd_langEN].dat);
@@ -1635,7 +1639,7 @@ void cursor_lang_sel()
     }
     else if (mouse_y < C_Y + LANG_TEXT_ROW_2_Y + LANG_SEL_Y_HOTSPOT && mouse_y > C_Y - LANG_TEXT_ROW_2_Y + LANG_SEL_Y_HOTSPOT && mouse_x > C_X - LANG_SEL_X_HOTSPOT && mouse_x < C_X + LANG_SEL_X_HOTSPOT)
     {
-        game_write("S: Spanish", C_X, C_Y + LANG_TEXT_ROW_2_Y, FONT_BIG, 31, 118);
+        game_write("2: Espa¤ol", C_X, C_Y + LANG_TEXT_ROW_2_Y, FONT_BIG, LANG_SEL_TEXT_COLOR, LANG_SEL_TEXT_OUTLINE_COLOR);
         if (cursor.click) 
         {    
             lang_set(LANG_ES, (char *)gameDataFile[gd_langES].dat);
