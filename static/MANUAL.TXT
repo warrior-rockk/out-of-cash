@@ -1,6 +1,91 @@
-OUT OF CASH 
+OUT OF CASH
 (Sin Blanca)
 ------------
+
+###########
+# ENGLISH #
+###########
+
+Your favorite rock band is coming to town, but you don't have enough money to buy a ticket.
+You'll need to get the money, but not having good califications at school won't help you much in achieving your goal.
+
+When hard work and "studying hard" are already out of your plan, all that's left is to use deception, cunning and cheek to achieve your dream.
+
+Will you be able to do it?
+
+Out of Cash (Sin Blanca) is a point and click graphic adventure in a comedy tone set in the first grades of high school of the 90s and full of cultural references of the time.
+
+HOW TO PLAY
+----------
+
+Mouse movement:
+
+-With the mouse pointer you can select a verb to perform in the lower verb selection area and apply that action to an object in the main game area.
+
+-When you hover over objects in the scene, you will be able to see a description of the object and, by clicking, perform the action on it.
+
+Left click:
+
+-In the main game area: Perform the selected verb on the pointed object or while a character is speaking, allows you to skip the sentence if it has already been read
+
+-In the dialogue line selection: Select a dialogue line
+
+-In the verb area: Select the pointed verb
+
+-In the inventory arrows: Move up and down through the inventory pages
+
+-On the inventory: Perform the selected verb on the pointed inventory object
+
+Right click:
+
+-In the main game area: Perform the default verb of the pointed object or if there is no pointed object, deselect the current verb and select the default GO verb
+
+-In the verb area: Deselect the verb and select the default GO verb
+
+-On the inventory arrows: Move to the first or last page of the inventory respectively
+
+-On the inventory: Perform the default verb of the pointed inventory object
+
+Double click:
+
+-In the main game area: Perform the default verb of the pointed inventory object or if there is no pointed object, deselect the current verb and select the default GO verb
+
+-In the verb area: Deselect the verb and select the default GO verb
+
+-On the inventory arrows: Move to the first or last page of the inventory respectively
+
+-On the inventory: Perform the default verb of the pointed inventory object
+
+Double click:
+
+-In the main game area: Perform the default verb of the pointed inventory object Main game key: With GO verb selected, moves at a faster speed
+
+ESC key during gameplay:
+
+-Displays the game menu to save/save the game, configure options, restart the game or exit the game
+
+SPACE key during gameplay:
+
+-Pauses the game
+
+Quick access key to select verbs:
+	-During gameplay, you can press these keys to select verbs without down to selection verb area:
+	
+	-Key Q: Selects GO
+	-Key W: Selects LOOK
+	-Key E: Selects OPEN
+	-Key A: Selects TAKE
+	-Key S: Selects USE
+	-Key D: Selects CLOSE
+	-Key Z: Selects MOVE
+	-Key X: Selects GIVE
+	-Key C: Selects TALK
+
+----------------------------------------------------------------------------------------
+
+###########
+# ESPA¥OL #
+###########
 
 Tu grupo de rock favorito viene a la ciudad, pero no tienes el dinero 
 suficiente para comprarte la entrada. 
