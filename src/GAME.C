@@ -535,6 +535,7 @@ void game_update()
 
             if (gameLangSelected)
             {
+                sfx_play(sd_cassettePut, SFX_GAME_VOICE, false);
                 game_fade_out(FADE_SLOW_SPEED);
                 game.state = PROLOGUE_STATE;
                 play_music(md_intro, -1);
